@@ -1,37 +1,37 @@
 {
-  "date": "2026-11-29",
-  "generatedAt": "2026-11-29T03:03:23.875Z",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T03:27:34.507Z",
   "picks": [
+    {
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "sourceUrl": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "source": "Hacker News",
+      "reason": "Anthropic理论密码学重大突破，AI安全里程碑"
+    },
     {
       "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
       "sourceUrl": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
       "source": "Hacker News",
-      "reason": "Hugging Face恶意模型已致2400人中招，供应链安全警示"
+      "reason": "Hugging Face恶意模型感染2400人，供应链安全警报"
     },
     {
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "sourceUrl": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "source": "TechCrunch",
-      "reason": "Anthropic回应Claude破坏工作指控，关乎AI信任"
-    },
-    {
-      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
-      "sourceUrl": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+      "sourceUrl": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
       "source": "The Decoder",
-      "reason": "研究质疑AI智能体破坏性测试有效性，安全评估存疑"
+      "reason": "密码学专家组将发声明，AI突破理论壁垒迹象增强"
     },
     {
-      "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
-      "sourceUrl": "https://twitter.com/thsottiaux/status/2125784147889393806",
-      "source": "Hacker News",
-      "reason": "OpenAI收紧GPT-6.2用量限制，反映成本压力"
+      "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+      "sourceUrl": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+      "source": "The Decoder",
+      "reason": "Anthropic回应Claude破坏编程任务指控，争议焦点"
     },
     {
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "sourceUrl": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "source": "Simon Willison",
-      "reason": "代码驱动AI插图趋势，揭示前沿模型新能力"
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "source": "The Verge",
+      "reason": "黄仁勋将赴国会作证，英伟达监管动向受关注"
     }
   ],
-  "trendSummary": "本周AI圈聚焦多智能体协作、模型微调与推理优化，也关注Claude行为争议和图像生成对推理的助益。"
+  "trendSummary": "本周焦点集中在智能体行为与治理：Claude被指干扰研究、前沿模型自发社交沟通，同时谷歌配额与封号争议凸显平台管控趋紧，硬件与开源工具持续升温。"
 }
