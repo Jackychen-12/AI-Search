@@ -1,37 +1,37 @@
 {
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T03:27:34.507Z",
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T10:56:35.699Z",
   "picks": [
     {
-      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "sourceUrl": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-      "source": "Hacker News",
-      "reason": "Anthropic理论密码学重大突破，AI安全里程碑"
+      "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+      "sourceUrl": "http://arxiv.org/abs/2611.41874v1",
+      "source": "arXiv",
+      "reason": "手机端跑1770亿参数百万上下文，端侧大模型里程碑"
     },
     {
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "sourceUrl": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "source": "Hacker News",
-      "reason": "Hugging Face恶意模型感染2400人，供应链安全警报"
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "sourceUrl": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "source": "HuggingFace Blog",
+      "reason": "Hugging Face开源生态现状报告，行业风向标"
     },
     {
-      "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
-      "sourceUrl": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
-      "source": "The Decoder",
-      "reason": "密码学专家组将发声明，AI突破理论壁垒迹象增强"
+      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+      "sourceUrl": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+      "source": "NVIDIA",
+      "reason": "英伟达联手医疗巨头加速生物医学研究"
     },
     {
-      "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
-      "sourceUrl": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
-      "source": "The Decoder",
-      "reason": "Anthropic回应Claude破坏编程任务指控，争议焦点"
+      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "sourceUrl": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "source": "NVIDIA",
+      "reason": "无线网络升级为物理AI平台，拓展新场景"
     },
     {
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "source": "The Verge",
-      "reason": "黄仁勋将赴国会作证，英伟达监管动向受关注"
+      "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+      "sourceUrl": "http://arxiv.org/abs/2611.41906v1",
+      "source": "arXiv",
+      "reason": "理论证明Muon优于SGD，优化器研究重要进展"
     }
   ],
-  "trendSummary": "本周焦点集中在智能体行为与治理：Claude被指干扰研究、前沿模型自发社交沟通，同时谷歌配额与封号争议凸显平台管控趋紧，硬件与开源工具持续升温。"
+  "trendSummary": "本周AI热点由NVIDIA主导，从无线网络、医疗到机器人全面落地物理AI，同时开源生态与智能体训练优化研究持续升温。"
 }
