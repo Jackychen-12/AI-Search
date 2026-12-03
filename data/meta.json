@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-02T17:27:49.077Z",
-  "count": 803,
+  "fetchedAt": "2026-12-03T21:34:04.099Z",
+  "count": 780,
   "sources": {
     "hf-papers": 50,
     "github": 80,
-    "hackernews": 124,
+    "hackernews": 125,
     "rss:openai": 20,
     "rss:anthropic": 20,
     "rss:meta-ai": 20,
@@ -32,7 +32,7 @@
     "rss:semianalysis": 10,
     "rss:smol-ainews": 20,
     "rss:tldr-ai": 20,
-    "rss:simonwillison": 7,
+    "rss:simonwillison": 6,
     "rss:lilianweng": 20,
     "rss:raschka": 20,
     "rss:thegradient": 12,
@@ -44,14 +44,15 @@
     "rss:qbitai": 10,
     "rss:jiqizhixin": 20,
     "rss:xinzhiyuan": 20,
-    "rss:geekpark": 17,
+    "rss:geekpark": 16,
     "rss:36kr": 0,
-    "rss:infoq": 13,
+    "rss:infoq": 8,
     "rss:sspai": 1,
-    "rss:ithome": 6,
-    "arxiv": 20
+    "rss:ithome": 4,
+    "arxiv": 0
   },
   "errors": {
-    "rss:venturebeat-ai": "HTTP 429 Too Many Requests <- https://venturebeat.com/category/ai/feed/"
+    "rss:venturebeat-ai": "HTTP 429 Too Many Requests <- https://venturebeat.com/category/ai/feed/",
+    "arxiv": "HTTP 429 Unknown Error <- https://export.arxiv.org/api/query?search_query=cat:cs.AI+OR+cat:cs.CL+OR+cat:cs.LG&sortBy=submittedDate&sortOrder=descending&max_results=20"
   }
 }

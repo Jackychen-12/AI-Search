@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-02T17:27:51.463Z",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-03T21:34:05.753Z",
   "picks": [
     {
-      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
-      "sourceUrl": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
-      "source": "Berkeley AI Research",
-      "reason": "删论文核心贡献让作者复现，直击科研评测痛点"
+      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "sourceUrl": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "source": "Google Research",
+      "reason": "谷歌最强开源医疗AI模型，健康领域开发者必读"
     },
     {
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Google AI",
+      "reason": "Gemini API支持对话中更新指令与工具，实用升级"
+    },
+    {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "sourceUrl": "https://huggingface.co/blog/allenai/molmo3",
       "source": "HuggingFace Blog",
-      "reason": "开源视觉网页智能体新进展，强化学习路线值得关注"
+      "reason": "开源视觉语言模型引入3D理解与定位，能力突破"
     },
     {
-      "title": "A new form of memory helps robots learn complex skills",
-      "sourceUrl": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
-      "source": "MIT News",
-      "reason": "新记忆机制助机器人学复杂技能，具身智能实用突破"
+      "title": "How we measure alignment",
+      "sourceUrl": "https://openai.com/index/how-we-measure-alignment",
+      "source": "OpenAI",
+      "reason": "OpenAI详解对齐测量方法，安全研究重要参考"
     },
     {
-      "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
-      "sourceUrl": "https://mistral.ai/news/keyrings-textorca-watermark/",
-      "source": "Mistral AI",
-      "reason": "无失真水印兼强检测器，生成内容溯源关键进展"
-    },
-    {
-      "title": "When Budget Forcing Fails: Forced \"Wait\" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise",
-      "sourceUrl": "http://arxiv.org/abs/2612.02436v1",
-      "source": "arXiv",
-      "reason": "质疑预算强制有效性，推理模型方法学重要提醒"
+      "title": "The demand for frontier intelligence",
+      "sourceUrl": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": "OpenAI",
+      "reason": "OpenAI经济研究揭示企业前沿推理模型需求趋势"
     }
   ],
-  "trendSummary": "本周AI圈聚焦智能体视觉能力、多语言评测与内容真实性检测，同时机器人记忆与模型开放接入持续升温。"
+  "trendSummary": "本周AI圈聚焦医疗与安全：Gemma、Molmo等开源模型加速落地，智能体防护与对齐测量成新焦点。"
 }
