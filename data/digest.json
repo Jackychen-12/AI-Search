@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-03T21:34:05.753Z",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T03:39:50.588Z",
   "picks": [
     {
-      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
-      "sourceUrl": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
-      "source": "Google Research",
-      "reason": "谷歌最强开源医疗AI模型，健康领域开发者必读"
+      "title": "Measuring model capabilities for pacing the frontier",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5",
+      "source": "Anthropic",
+      "reason": "Anthropic提出前沿模型能力测度框架，关乎AI治理节奏"
     },
     {
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "source": "Google AI",
-      "reason": "Gemini API支持对话中更新指令与工具，实用升级"
-    },
-    {
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "sourceUrl": "https://huggingface.co/blog/allenai/molmo3",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "sourceUrl": "https://huggingface.co/blog/qwen4",
       "source": "HuggingFace Blog",
-      "reason": "开源视觉语言模型引入3D理解与定位，能力突破"
+      "reason": "Qwen 4发布，端侧前沿智能，开源生态重要进展"
     },
     {
-      "title": "How we measure alignment",
-      "sourceUrl": "https://openai.com/index/how-we-measure-alignment",
-      "source": "OpenAI",
-      "reason": "OpenAI详解对齐测量方法，安全研究重要参考"
+      "title": "Commitment tuning: Training reasoning models without annotated rationales",
+      "sourceUrl": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+      "source": "Google Research",
+      "reason": "无需标注推理链训练推理模型，方法学突破"
     },
     {
-      "title": "The demand for frontier intelligence",
-      "sourceUrl": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "source": "OpenAI",
-      "reason": "OpenAI经济研究揭示企业前沿推理模型需求趋势"
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "HuggingFace Blog",
+      "reason": "面向边缘设备的物理AI模型，具身智能落地信号"
+    },
+    {
+      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "sourceUrl": "http://arxiv.org/abs/2612.06312v1",
+      "source": "arXiv",
+      "reason": "不到50 GPU小时训练视频扩散世界模型，成本大降"
     }
   ],
-  "trendSummary": "本周AI圈聚焦医疗与安全：Gemma、Molmo等开源模型加速落地，智能体防护与对齐测量成新焦点。"
+  "trendSummary": "本周AI圈聚焦模型能力评估与推理训练新方法，同时端侧和边缘智能加速落地，企业级应用与公共部门普及也在提速。"
 }
