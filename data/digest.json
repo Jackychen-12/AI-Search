@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T03:39:50.588Z",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T03:16:38.624Z",
   "picks": [
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Hacker News",
+      "reason": "Anthropic与OpenAI联合声明，密码学突破信号重大"
+    },
+    {
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "sourceUrl": "https://an.dywa.ng/ecc.html",
+      "source": "Hacker News",
+      "reason": "AI是否重现NSA旧密码攻击，安全议题高热"
+    },
     {
       "title": "Measuring model capabilities for pacing the frontier",
       "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5",
       "source": "Anthropic",
-      "reason": "Anthropic提出前沿模型能力测度框架，关乎AI治理节奏"
-    },
-    {
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "sourceUrl": "https://huggingface.co/blog/qwen4",
-      "source": "HuggingFace Blog",
-      "reason": "Qwen 4发布，端侧前沿智能，开源生态重要进展"
+      "reason": "Anthropic谈能力测量与前沿节奏，治理关键"
     },
     {
       "title": "Commitment tuning: Training reasoning models without annotated rationales",
       "sourceUrl": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
       "source": "Google Research",
-      "reason": "无需标注推理链训练推理模型，方法学突破"
+      "reason": "无需标注理由训练推理模型，方法有普适价值"
     },
     {
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "sourceUrl": "https://huggingface.co/blog/qwen4",
       "source": "HuggingFace Blog",
-      "reason": "面向边缘设备的物理AI模型，具身智能落地信号"
-    },
-    {
-      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
-      "sourceUrl": "http://arxiv.org/abs/2612.06312v1",
-      "source": "arXiv",
-      "reason": "不到50 GPU小时训练视频扩散世界模型，成本大降"
+      "reason": "Qwen 4端侧智能发布，开源模型重要进展"
     }
   ],
-  "trendSummary": "本周AI圈聚焦模型能力评估与推理训练新方法，同时端侧和边缘智能加速落地，企业级应用与公共部门普及也在提速。"
+  "trendSummary": "本周AI圈聚焦模型能力评估与安全对齐，前沿推理训练和边缘物理模型并进，公共部门应用也在加速落地。"
 }
