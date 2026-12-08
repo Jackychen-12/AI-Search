@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-07T03:32:19.597Z",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T07:44:28.195Z",
   "picks": [
     {
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "source": "Hacker News",
-      "reason": "Anthropic与OpenAI罕见联合声明，密码学进展信号重大"
+      "title": "What does it mean to be a scientist in a world with AI?",
+      "sourceUrl": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+      "source": "MIT News",
+      "reason": "诺奖得主Demis Hassabis谈AI时代科学家定义，思想性重磅"
     },
     {
-      "title": "Measuring model capabilities for pacing the frontier",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5",
+      "title": "Can coding agents accelerate social science?",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOU9uZFo5SmlPNk8xSElwMmlvNkJocGRtNFZZdmYwYUc2OTd2R01PeWZDenZKcWQ5ZFl3eFZpQm9YV3dOeEVWTnVya1pRZW9tMkt4ZTRsbDRxdlJlWFpfRFZ6Zw?oc=5",
       "source": "Anthropic",
-      "reason": "Anthropic谈能力测量与前沿节奏，治理视角关键"
+      "reason": "Anthropic探讨编码智能体加速社会科学，跨界前沿"
     },
     {
-      "title": "Commitment tuning: Training reasoning models without annotated rationales",
-      "sourceUrl": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
-      "source": "Google Research",
-      "reason": "无需标注理由训练推理模型，方法创新实用"
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "sourceUrl": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "source": "NVIDIA",
+      "reason": "英伟达开放模型邀研究者跨领域突破，生态信号强"
     },
     {
-      "title": "What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks",
-      "sourceUrl": "http://arxiv.org/abs/2612.06911v1",
-      "source": "arXiv",
-      "reason": "揭示Agent基准测试框架敏感性问题，值得警惕"
+      "title": "Post-quantum SSH on the Hub",
+      "sourceUrl": "https://huggingface.co/blog/ssh-post-quantum",
+      "source": "HuggingFace Blog",
+      "reason": "HuggingFace Hub部署后量子SSH，安全实践值得关注"
     },
     {
-      "title": "LLM UI smells and how to avoid them",
-      "sourceUrl": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "source": "Hacker News",
-      "reason": "LLM界面设计反模式总结，产品落地直接可用"
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source": "Google AI",
+      "reason": "谷歌与Kaggle推出AI评估强化课程，实用资源"
     }
   ],
-  "trendSummary": "本周AI圈聚焦模型评测与安全对齐，同时关注推理训练新方法和边缘物理模型落地。"
+  "trendSummary": "本周AI圈聚焦于开源模型与智能体应用落地，同时学界正深入探讨AI如何重塑科研范式与训练效率。"
 }
