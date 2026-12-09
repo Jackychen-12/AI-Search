@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T07:44:28.195Z",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T06:46:53.290Z",
   "picks": [
     {
-      "title": "What does it mean to be a scientist in a world with AI?",
-      "sourceUrl": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
-      "source": "MIT News",
-      "reason": "诺奖得主Demis Hassabis谈AI时代科学家定义，思想性重磅"
-    },
-    {
-      "title": "Can coding agents accelerate social science?",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOU9uZFo5SmlPNk8xSElwMmlvNkJocGRtNFZZdmYwYUc2OTd2R01PeWZDenZKcWQ5ZFl3eFZpQm9YV3dOeEVWTnVya1pRZW9tMkt4ZTRsbDRxdlJlWFpfRFZ6Zw?oc=5",
+      "title": "Using Claude to find a new dwarf planet candidate in public telescope data",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00T3NmSHpsdzdIQzRzQWF5eml0bDAtdU1ETzI2YWluM0thcWE2QWFyUE01cmZablJLQkR0cE5BRmJ1SkFVSjRuMDlsVnhIQXVMZ0gxbkJqOXVpeHZtZno5R2hoZWFGRVJuRnFhRkN2XzMtczZNMXhSU0VtYl80UQ?oc=5",
       "source": "Anthropic",
-      "reason": "Anthropic探讨编码智能体加速社会科学，跨界前沿"
+      "reason": "Anthropic用Claude发现矮行星候选，AI科学发现标志性案例"
     },
     {
-      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-      "sourceUrl": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
-      "source": "NVIDIA",
-      "reason": "英伟达开放模型邀研究者跨领域突破，生态信号强"
+      "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
+      "sourceUrl": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+      "source": "MIT News",
+      "reason": "MIT卫星观测数据中心污染，AI基建环境代价重磅研究"
     },
     {
-      "title": "Post-quantum SSH on the Hub",
-      "sourceUrl": "https://huggingface.co/blog/ssh-post-quantum",
-      "source": "HuggingFace Blog",
-      "reason": "HuggingFace Hub部署后量子SSH，安全实践值得关注"
+      "title": "Designing deep-learning models that require less memory and power when deployed",
+      "sourceUrl": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+      "source": "MIT News",
+      "reason": "MIT新法降低深度学习内存与功耗，部署效率关键突破"
     },
     {
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "source": "Google AI",
-      "reason": "谷歌与Kaggle推出AI评估强化课程，实用资源"
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "sourceUrl": "http://arxiv.org/abs/2612.13673v1",
+      "source": "arXiv",
+      "reason": "评估AI智能体说服与谈判能力，对齐与安全前沿议题"
+    },
+    {
+      "title": "Why Does Deep Learning Generalize? Coherent Fitting",
+      "sourceUrl": "http://arxiv.org/abs/2612.13660v1",
+      "source": "arXiv",
+      "reason": "探究深度学习泛化之谜，一致性拟合理论受关注"
     }
   ],
-  "trendSummary": "本周AI圈聚焦于开源模型与智能体应用落地，同时学界正深入探讨AI如何重塑科研范式与训练效率。"
+  "trendSummary": "本周AI研究更关注落地代价与可信度，从数据中心污染监测、低功耗模型到科学发现与智能体谈判评估，都在追问能力之外的现实影响。"
 }
