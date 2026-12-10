@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-09T06:46:48.732Z",
-  "count": 808,
+  "fetchedAt": "2026-12-10T10:26:30.330Z",
+  "count": 805,
   "sources": {
     "hf-papers": 50,
     "github": 80,
-    "hackernews": 124,
+    "hackernews": 119,
     "rss:openai": 20,
     "rss:anthropic": 20,
     "rss:meta-ai": 20,
@@ -32,7 +32,7 @@
     "rss:semianalysis": 10,
     "rss:smol-ainews": 20,
     "rss:tldr-ai": 20,
-    "rss:simonwillison": 8,
+    "rss:simonwillison": 11,
     "rss:lilianweng": 20,
     "rss:raschka": 20,
     "rss:thegradient": 12,
@@ -46,9 +46,9 @@
     "rss:xinzhiyuan": 20,
     "rss:geekpark": 13,
     "rss:36kr": 0,
-    "rss:infoq": 14,
+    "rss:infoq": 13,
     "rss:sspai": 2,
-    "rss:ithome": 5,
+    "rss:ithome": 8,
     "arxiv": 20
   },
   "errors": {
