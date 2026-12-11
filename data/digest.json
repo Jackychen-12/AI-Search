@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T10:26:33.024Z",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T11:35:09.002Z",
   "picks": [
     {
-      "title": "Pretraining Data Can Play a Large Role in Misalignment",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UTHN4dlctdGYtYUtXWWU1WlMyUml3Mkl3QWtaY2dhdXhsTlVmTVJpdFJWdDZ3blRNbGpMZ1hWVUs2S3pxSlR0YVBpVW13VGpUZlpvRnhFMmo1R0czelpQMU84QWViN2pMX3lxT3dDOA?oc=5",
+      "title": "Recursive Self-Improvement and the Pace of AI Progress",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rVWF0cTZXOWViN2dSTUs5MVlnMkw0OFc1ZFpFN1dfOWJRQU1pbFJUVWI2MFo2cFVjM3p2d3YtbE5Jdmkzd0V6aFZoLWwzS3NyYURPanZXVGVTZUVhMU9GTUFqeURtbXFx?oc=5",
       "source": "Anthropic",
-      "reason": "Anthropic揭示预训练数据与模型对齐失配的关联，影响深远"
+      "reason": "Anthropic探讨递归自我改进，直击AI进展核心议题"
     },
     {
-      "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
-      "sourceUrl": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
-      "source": "MIT News",
-      "reason": "MIT提出AlgoPilot引导LLM选最优解题策略，方法新颖"
+      "title": "Understanding the acceleration in AI capabilities",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51QTRxWnJTTHRGM29tMWU3Q3BGX1p6S0JUNzVfSmRZa19WcTJqMjZ2U2Y0UnkybkExQk5CbVRNTHdUQWx0RC1qYlp0TFk5MU16b1lRUTdzT3pJeTlIeDQtekd6RWN6X09iaU1adUtLNHU0STFR?oc=5",
+      "source": "Anthropic",
+      "reason": "解析AI能力加速成因，行业趋势必读"
     },
     {
-      "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
-      "sourceUrl": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
-      "source": "MIT News",
-      "reason": "MIT用卫星探测数据中心污染，AI环境代价首次可量化"
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "sourceUrl": "http://arxiv.org/abs/2612.17333v1",
+      "source": "arXiv",
+      "reason": "智能体能否自动化AI研究，前沿且具冲击力"
     },
     {
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "source": "Google AI",
-      "reason": "Google AI Ultra接入多家编码代理，生态扩展值得关注"
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5",
+      "source": "Anthropic",
+      "reason": "Anthropic更新对齐与研发风险评估，安全风向标"
     },
     {
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "sourceUrl": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "source": "HuggingFace Blog",
-      "reason": "QVAC多语言语音识别从手机到GPU，落地价值高"
+      "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+      "sourceUrl": "http://arxiv.org/abs/2612.17319v1",
+      "source": "arXiv",
+      "reason": "揭示推理模型思维崩塌机制，训练实践警示"
     }
   ],
-  "trendSummary": "本周AI圈聚焦多语言语音识别、推理策略优化与模型对齐风险，同时关注数据中心污染及小模型落地应用。"
+  "trendSummary": "本周AI圈聚焦能力加速与自我改进，同时推进对齐风险评估，开源数据与智能体自动化研究持续升温。"
 }
