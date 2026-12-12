@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-11T11:35:09.002Z",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T11:52:05.052Z",
   "picks": [
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "sourceUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI",
+      "reason": "GPT-6 Cyber实战发现146个Firefox漏洞，AI安全应用标杆"
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source": "Hacker News",
+      "reason": "GPT-6.3 Astra发布，前沿模型竞争焦点"
+    },
+    {
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "sourceUrl": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "source": "Hacker News",
+      "reason": "开源模型监管争议，TRACE法案牵动行业格局"
+    },
     {
       "title": "Recursive Self-Improvement and the Pace of AI Progress",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rVWF0cTZXOWViN2dSTUs5MVlnMkw0OFc1ZFpFN1dfOWJRQU1pbFJUVWI2MFo2cFVjM3p2d3YtbE5Jdmkzd0V6aFZoLWwzS3NyYURPanZXVGVTZUVhMU9GTUFqeURtbXFx?oc=5",
       "source": "Anthropic",
-      "reason": "Anthropic探讨递归自我改进，直击AI进展核心议题"
+      "reason": "Anthropic谈递归自我改进，关乎AI进展节奏判断"
     },
     {
-      "title": "Understanding the acceleration in AI capabilities",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51QTRxWnJTTHRGM29tMWU3Q3BGX1p6S0JUNzVfSmRZa19WcTJqMjZ2U2Y0UnkybkExQk5CbVRNTHdUQWx0RC1qYlp0TFk5MU16b1lRUTdzT3pJeTlIeDQtekd6RWN6X09iaU1adUtLNHU0STFR?oc=5",
-      "source": "Anthropic",
-      "reason": "解析AI能力加速成因，行业趋势必读"
-    },
-    {
-      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
-      "sourceUrl": "http://arxiv.org/abs/2612.17333v1",
-      "source": "arXiv",
-      "reason": "智能体能否自动化AI研究，前沿且具冲击力"
-    },
-    {
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5",
-      "source": "Anthropic",
-      "reason": "Anthropic更新对齐与研发风险评估，安全风向标"
-    },
-    {
-      "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
-      "sourceUrl": "http://arxiv.org/abs/2612.17319v1",
-      "source": "arXiv",
-      "reason": "揭示推理模型思维崩塌机制，训练实践警示"
+      "title": "10 years: From a landmark paper to one million AI eye screenings",
+      "sourceUrl": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+      "source": "Google Research",
+      "reason": "十年里程碑，百万次AI眼病筛查落地医疗"
     }
   ],
-  "trendSummary": "本周AI圈聚焦能力加速与自我改进，同时推进对齐风险评估，开源数据与智能体自动化研究持续升温。"
+  "trendSummary": "本周焦点在模型迭代与安全治理并行，GPT新版本和Anthropic动向引发关注，同时AI在医疗、电网及漏洞挖掘等落地加速。"
 }
