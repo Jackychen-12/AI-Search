@@ -13892,7 +13892,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 19,
+    "heat": 20,
     "firstSeen": "2026-11-06T02:28:47.676Z",
     "fetchedAt": null,
     "tier": 2
@@ -31980,7 +31980,7 @@
     "aiSelected": true,
     "origin": "rss:msr",
     "aiNote": null,
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-11-25T04:54:03.881Z",
     "fetchedAt": null,
     "tier": 1
@@ -32472,7 +32472,7 @@
     "aiSelected": true,
     "origin": "rss:deepmind",
     "aiNote": null,
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-11-13T02:38:45.752Z",
     "fetchedAt": null,
     "tier": 1
@@ -37789,7 +37789,7 @@
     "origin": "github",
     "aiNote": "通用智能体走向沙箱化执行，工具调用安全与能力边界值得关注。",
     "image": null,
-    "heat": 23,
+    "heat": 22,
     "firstSeen": "2026-11-15T01:57:09.267Z",
     "fetchedAt": null,
     "tier": 2
@@ -38801,7 +38801,7 @@
     "origin": "github",
     "aiNote": "检测代理配置能否稳定访问Gemini，跨平台且带反审查，实用性强。",
     "image": null,
-    "heat": 25,
+    "heat": 24,
     "firstSeen": "2026-11-16T02:11:17.700Z",
     "fetchedAt": null,
     "tier": 2
@@ -38926,7 +38926,7 @@
     "origin": "github",
     "aiNote": "跨平台检测代理配置能否稳定访问 Gemini，直击开发者实际痛点。",
     "image": null,
-    "heat": 25,
+    "heat": 24,
     "firstSeen": "2026-11-16T02:11:17.700Z",
     "fetchedAt": null,
     "tier": 2
@@ -39267,7 +39267,7 @@
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 23,
+    "heat": 22,
     "firstSeen": "2026-11-16T02:11:17.700Z",
     "fetchedAt": null,
     "tier": 2
@@ -41381,7 +41381,7 @@
       "worktrees",
       "Rust"
     ],
-    "engagement": 443,
+    "engagement": 444,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -44270,7 +44270,7 @@
     "aiSelected": true,
     "origin": "rss:bensbites",
     "aiNote": null,
-    "heat": 24,
+    "heat": 23,
     "firstSeen": "2026-11-18T03:43:25.248Z",
     "fetchedAt": null,
     "tier": 2
@@ -47012,7 +47012,7 @@
     "aiSelected": true,
     "origin": "rss:deepmind",
     "aiNote": null,
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-11-19T03:31:30.177Z",
     "fetchedAt": null,
     "tier": 1
@@ -47475,7 +47475,7 @@
     "aiSelected": true,
     "origin": "rss:deepmind",
     "aiNote": null,
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-11-19T03:31:30.177Z",
     "fetchedAt": null,
     "tier": 1
@@ -47594,7 +47594,7 @@
     "aiSelected": true,
     "origin": "rss:google-ai",
     "aiNote": null,
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-11-19T03:31:30.177Z",
     "fetchedAt": null,
     "tier": 1
@@ -49036,7 +49036,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 24,
+    "heat": 23,
     "firstSeen": "2026-11-19T03:31:30.177Z",
     "fetchedAt": null,
     "tier": 2
@@ -49101,7 +49101,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 20,
+    "heat": 21,
     "firstSeen": "2026-11-19T03:31:30.177Z",
     "fetchedAt": null,
     "tier": 2
@@ -49517,7 +49517,7 @@
       "inference",
       "Python"
     ],
-    "engagement": 3363,
+    "engagement": 3373,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -58575,7 +58575,7 @@
       "antigravity-cli",
       "TypeScript"
     ],
-    "engagement": 5481,
+    "engagement": 5543,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -58647,7 +58647,7 @@
       "antigravity",
       "JavaScript"
     ],
-    "engagement": 209,
+    "engagement": 213,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -60912,7 +60912,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 25,
+    "heat": 24,
     "firstSeen": "2026-11-24T06:05:41.084Z",
     "fetchedAt": null,
     "tier": 2
@@ -61630,7 +61630,7 @@
       "image-generation",
       "Python"
     ],
-    "engagement": 226,
+    "engagement": 240,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -61808,7 +61808,7 @@
       "android",
       "Python"
     ],
-    "engagement": 4378,
+    "engagement": 4427,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -62466,7 +62466,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": "物理旋钮重获可编程性，让创作回归触觉直觉，交互设计或迎回潮。",
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-11-25T04:54:03.881Z",
     "fetchedAt": null,
     "tier": 1
@@ -64585,7 +64585,7 @@
       "ai-team",
       "TypeScript"
     ],
-    "engagement": 961,
+    "engagement": 967,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -68104,12 +68104,12 @@
       "deepseek",
       "Python"
     ],
-    "engagement": 209,
+    "engagement": 210,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 22,
+    "heat": 21,
     "firstSeen": "2026-11-26T04:09:54.056Z",
     "fetchedAt": null,
     "tier": 2
@@ -69160,7 +69160,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 26,
+    "heat": 25,
     "firstSeen": "2026-11-27T04:16:58.636Z",
     "fetchedAt": null,
     "tier": 2
@@ -71877,12 +71877,12 @@
       "gpu",
       "Assembly"
     ],
-    "engagement": 7089,
+    "engagement": 7231,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-11-28T03:55:04.876Z",
     "fetchedAt": null,
     "tier": 2
@@ -74591,7 +74591,7 @@
       "llm",
       "Python"
     ],
-    "engagement": 1317,
+    "engagement": 1321,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
