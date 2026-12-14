@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-13",
-  "generatedAt": "2026-12-13T09:40:33.156Z",
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T09:59:51.151Z",
   "picks": [
-    {
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "sourceUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "source": "OpenAI",
-      "reason": "GPT-6 Cyber实战发现146个Firefox漏洞，AI安全落地标杆"
-    },
-    {
-      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "sourceUrl": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "source": "Hacker News",
-      "reason": "TRACE法案争议，开放权重模型存亡引行业激辩"
-    },
     {
       "title": "GPT-6.3 Astra",
       "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "source": "Hacker News",
-      "reason": "GPT-6.3 Astra发布，头部模型迭代最受关注"
+      "reason": "GPT-6.3 Astra发布，头部模型迭代，行业影响最大"
     },
     {
-      "title": "Recursive Self-Improvement and the Pace of AI Progress",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rVWF0cTZXOWViN2dSTUs5MVlnMkw0OFc1ZFpFN1dfOWJRQU1pbFJUVWI2MFo2cFVjM3p2d3YtbE5Jdmkzd0V6aFZoLWwzS3NyYURPanZXVGVTZUVhMU9GTUFqeURtbXFx?oc=5",
-      "source": "Anthropic",
-      "reason": "Anthropic谈递归自我改进，直指AI进展核心议题"
+      "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+      "sourceUrl": "http://arxiv.org/abs/2612.19037v1",
+      "source": "arXiv",
+      "reason": "VLM用于可验证PCB原理图重建，工程落地价值高"
     },
     {
-      "title": "10 years: From a landmark paper to one million AI eye screenings",
-      "sourceUrl": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
-      "source": "Google Research",
-      "reason": "十年里程碑：AI眼底筛查突破百万例，医疗落地典范"
+      "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+      "sourceUrl": "http://arxiv.org/abs/2612.19026v1",
+      "source": "arXiv",
+      "reason": "多智能体经济交互基准，契合智能体商业化趋势"
+    },
+    {
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "sourceUrl": "http://arxiv.org/abs/2612.19018v1",
+      "source": "arXiv",
+      "reason": "超图记忆做LLM上下文工程，直击长上下文痛点"
+    },
+    {
+      "title": "EigenMark : Robust and Undetectable Image Watermarking",
+      "sourceUrl": "http://arxiv.org/abs/2612.19030v1",
+      "source": "arXiv",
+      "reason": "扩散模型图像水印兼顾鲁棒与不可检测，实用性强"
     }
   ],
-  "trendSummary": "本周焦点在模型能力跃升与安全治理并行：GPT新版本和AI找漏洞进展抢眼，Anthropic动向与开源监管争议升温，电网、医疗等落地场景也在加速拓展。"
+  "trendSummary": "本周AI圈聚焦多智能体协作与基准评测，从经济交互到机器人长程操作，同时图像水印、科学发现和模型迭代持续升温。"
 }

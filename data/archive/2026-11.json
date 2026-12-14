@@ -15297,7 +15297,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 14,
+    "heat": 15,
     "firstSeen": "2026-11-10T04:07:58.804Z",
     "fetchedAt": null,
     "tier": 2
@@ -29059,7 +29059,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 18,
+    "heat": 19,
     "firstSeen": "2026-11-12T03:02:00.792Z",
     "fetchedAt": null,
     "tier": 2
@@ -38801,7 +38801,7 @@
     "origin": "github",
     "aiNote": "检测代理配置能否稳定访问Gemini，跨平台且带反审查，实用性强。",
     "image": null,
-    "heat": 24,
+    "heat": 23,
     "firstSeen": "2026-11-16T02:11:17.700Z",
     "fetchedAt": null,
     "tier": 2
@@ -38826,7 +38826,7 @@
     "origin": "github",
     "aiNote": "跨平台代理配置检测直击 Gemini 登录门槛，实用性与合规风险并存。",
     "image": null,
-    "heat": 24,
+    "heat": 23,
     "firstSeen": "2026-11-16T02:11:17.700Z",
     "fetchedAt": null,
     "tier": 2
@@ -38901,7 +38901,7 @@
     "origin": "github",
     "aiNote": "跨平台代理配置检测工具直击 Gemini 访问痛点，实用性强但需留意合规风险。",
     "image": null,
-    "heat": 24,
+    "heat": 23,
     "firstSeen": "2026-11-16T02:11:17.700Z",
     "fetchedAt": null,
     "tier": 2
@@ -38926,7 +38926,7 @@
     "origin": "github",
     "aiNote": "跨平台检测代理配置能否稳定访问 Gemini，直击开发者实际痛点。",
     "image": null,
-    "heat": 24,
+    "heat": 23,
     "firstSeen": "2026-11-16T02:11:17.700Z",
     "fetchedAt": null,
     "tier": 2
@@ -41381,12 +41381,12 @@
       "worktrees",
       "Rust"
     ],
-    "engagement": 444,
+    "engagement": 446,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 27,
+    "heat": 26,
     "firstSeen": "2026-11-17T04:31:02.319Z",
     "fetchedAt": null,
     "tier": 2
@@ -49517,7 +49517,7 @@
       "inference",
       "Python"
     ],
-    "engagement": 3373,
+    "engagement": 3386,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -50960,7 +50960,7 @@
     "aiSelected": true,
     "origin": "rss:google-ai",
     "aiNote": null,
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-11-20T03:20:12.226Z",
     "fetchedAt": null,
     "tier": 1
@@ -51104,7 +51104,7 @@
     "aiSelected": true,
     "origin": "rss:google-ai",
     "aiNote": null,
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-11-20T03:20:12.226Z",
     "fetchedAt": null,
     "tier": 1
@@ -52444,7 +52444,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 24,
+    "heat": 23,
     "firstSeen": "2026-11-20T03:20:12.226Z",
     "fetchedAt": null,
     "tier": 2
@@ -57222,7 +57222,7 @@
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 17,
+    "heat": 16,
     "firstSeen": "2026-11-22T02:15:51.321Z",
     "fetchedAt": null,
     "tier": 2
@@ -58575,12 +58575,12 @@
       "antigravity-cli",
       "TypeScript"
     ],
-    "engagement": 5543,
+    "engagement": 5609,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-11-23T02:48:24.808Z",
     "fetchedAt": null,
     "tier": 2
@@ -59350,7 +59350,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-11-24T06:05:41.084Z",
     "fetchedAt": null,
     "tier": 1
@@ -59728,7 +59728,7 @@
     "aiSelected": true,
     "origin": "rss:google-research",
     "aiNote": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-11-24T06:05:41.084Z",
     "fetchedAt": null,
     "tier": 1
@@ -59800,7 +59800,7 @@
     "aiSelected": true,
     "origin": "rss:google-ai",
     "aiNote": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-11-24T06:05:41.084Z",
     "fetchedAt": null,
     "tier": 1
@@ -59817,7 +59817,7 @@
     "aiSelected": true,
     "origin": "rss:deepmind",
     "aiNote": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-11-24T06:05:41.084Z",
     "fetchedAt": null,
     "tier": 1
@@ -60055,7 +60055,7 @@
     "aiSelected": true,
     "origin": "rss:importai",
     "aiNote": null,
-    "heat": 25,
+    "heat": 24,
     "firstSeen": "2026-11-24T06:05:41.084Z",
     "fetchedAt": null,
     "tier": 2
@@ -60861,7 +60861,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-11-24T06:05:41.084Z",
     "fetchedAt": null,
     "tier": 1
@@ -61630,7 +61630,7 @@
       "image-generation",
       "Python"
     ],
-    "engagement": 240,
+    "engagement": 262,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -61808,7 +61808,7 @@
       "android",
       "Python"
     ],
-    "engagement": 4427,
+    "engagement": 4475,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -63819,7 +63819,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 25,
+    "heat": 24,
     "firstSeen": "2026-11-25T04:54:03.881Z",
     "fetchedAt": null,
     "tier": 2
@@ -64585,7 +64585,7 @@
       "ai-team",
       "TypeScript"
     ],
-    "engagement": 967,
+    "engagement": 973,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -65846,7 +65846,7 @@
     "aiSelected": true,
     "origin": "rss:google-research",
     "aiNote": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-11-26T04:09:54.056Z",
     "fetchedAt": null,
     "tier": 1
@@ -66831,7 +66831,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 25,
+    "heat": 24,
     "firstSeen": "2026-11-26T04:09:54.056Z",
     "fetchedAt": null,
     "tier": 2
@@ -68014,7 +68014,7 @@
       "langfuse",
       "Python"
     ],
-    "engagement": 18,
+    "engagement": 19,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -68104,12 +68104,12 @@
       "deepseek",
       "Python"
     ],
-    "engagement": 210,
+    "engagement": 211,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 21,
+    "heat": 22,
     "firstSeen": "2026-11-26T04:09:54.056Z",
     "fetchedAt": null,
     "tier": 2
@@ -70195,7 +70195,7 @@
       "diffusion-models",
       "Python"
     ],
-    "engagement": 59,
+    "engagement": 60,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -70657,12 +70657,12 @@
       "diffusion-models",
       "Python"
     ],
-    "engagement": 298,
+    "engagement": 299,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 26,
+    "heat": 25,
     "firstSeen": "2026-11-27T04:16:58.636Z",
     "fetchedAt": null,
     "tier": 2
@@ -71794,7 +71794,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 26,
+    "heat": 25,
     "firstSeen": "2026-11-28T03:55:04.876Z",
     "fetchedAt": null,
     "tier": 2
@@ -71877,7 +71877,7 @@
       "gpu",
       "Assembly"
     ],
-    "engagement": 7231,
+    "engagement": 7791,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -71903,7 +71903,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 22,
+    "heat": 23,
     "firstSeen": "2026-11-28T03:55:04.876Z",
     "fetchedAt": null,
     "tier": 2
@@ -72932,7 +72932,7 @@
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 23,
+    "heat": 22,
     "firstSeen": "2026-11-29T03:03:15.975Z",
     "fetchedAt": null,
     "tier": 2
@@ -72957,7 +72957,7 @@
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 23,
+    "heat": 22,
     "firstSeen": "2026-11-29T03:03:15.975Z",
     "fetchedAt": null,
     "tier": 2
@@ -73620,7 +73620,7 @@
     "origin": "hackernews",
     "aiNote": "账号因用Gemini被封，暴露AI服务与账户体系强绑定的风险。",
     "image": null,
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-11-30T03:27:24.005Z",
     "fetchedAt": null,
     "tier": 2
@@ -74591,7 +74591,7 @@
       "llm",
       "Python"
     ],
-    "engagement": 1321,
+    "engagement": 1328,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
