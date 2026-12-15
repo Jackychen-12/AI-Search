@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T09:59:51.151Z",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-15T16:02:12.218Z",
   "picks": [
     {
-      "title": "GPT-6.3 Astra",
-      "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "source": "Hacker News",
-      "reason": "GPT-6.3 Astra发布，头部模型迭代，行业影响最大"
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "sourceUrl": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "OpenAI",
+      "reason": "企业AI使用量翻倍，行业差距拉大，最具商业信号"
     },
     {
-      "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
-      "sourceUrl": "http://arxiv.org/abs/2612.19037v1",
-      "source": "arXiv",
-      "reason": "VLM用于可验证PCB原理图重建，工程落地价值高"
+      "title": "3 things we learned from 60 million AI interactions",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "source": "Google AI",
+      "reason": "6000万次交互数据揭示AI渗透八成职业"
     },
     {
-      "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
-      "sourceUrl": "http://arxiv.org/abs/2612.19026v1",
-      "source": "arXiv",
-      "reason": "多智能体经济交互基准，契合智能体商业化趋势"
+      "title": "How scientists really use AI, according to new data",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "Google AI",
+      "reason": "谷歌与MIT实证研究科学家真实使用AI方式"
     },
     {
-      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-      "sourceUrl": "http://arxiv.org/abs/2612.19018v1",
-      "source": "arXiv",
-      "reason": "超图记忆做LLM上下文工程，直击长上下文痛点"
+      "title": "Evidence from scaling agents at Anthropic",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdzhJazZSRGJlSjZpa0IwRFdDRi1RWWJZUUdoM3lKT0dCdGs0ZTlsV1dvbkM5SFZ4R2VuYjl5OGJIU1lYTUtUZHZ5Njk3SjFOMEJEVXRQMm1XaGQ0OW00?oc=5",
+      "source": "Anthropic",
+      "reason": "Anthropic规模化智能体的一手工程证据"
     },
     {
-      "title": "EigenMark : Robust and Undetectable Image Watermarking",
-      "sourceUrl": "http://arxiv.org/abs/2612.19030v1",
-      "source": "arXiv",
-      "reason": "扩散模型图像水印兼顾鲁棒与不可检测，实用性强"
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "HuggingFace Blog",
+      "reason": "8GB Jetson真机机械臂，仿真到现实落地"
     }
   ],
-  "trendSummary": "本周AI圈聚焦多智能体协作与基准评测，从经济交互到机器人长程操作，同时图像水印、科学发现和模型迭代持续升温。"
+  "trendSummary": "本周AI热点：小模型与机器人落地加速，企业AI应用差距拉大，真实使用数据成焦点。"
 }
