@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-15T16:02:12.218Z",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T02:28:57.964Z",
   "picks": [
     {
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "sourceUrl": "https://openai.com/index/enterprise-ai-in-2027",
-      "source": "OpenAI",
-      "reason": "企业AI使用量翻倍，行业差距拉大，最具商业信号"
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "sourceUrl": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind",
+      "reason": "Gemini Live 双模型升级，实时自然对话体验是消费级 AI 焦点"
     },
     {
-      "title": "3 things we learned from 60 million AI interactions",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "source": "Google AI",
-      "reason": "6000万次交互数据揭示AI渗透八成职业"
+      "reason": "首个前沿网络安全模型，AI 攻防能力边界值得关注"
     },
     {
-      "title": "How scientists really use AI, according to new data",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "source": "Google AI",
-      "reason": "谷歌与MIT实证研究科学家真实使用AI方式"
-    },
-    {
-      "title": "Evidence from scaling agents at Anthropic",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdzhJazZSRGJlSjZpa0IwRFdDRi1RWWJZUUdoM3lKT0dCdGs0ZTlsV1dvbkM5SFZ4R2VuYjl5OGJIU1lYTUtUZHZ5Njk3SjFOMEJEVXRQMm1XaGQ0OW00?oc=5",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OUVhEeENQSkExVFVNajBZVGFBSHNEbEZwMzFpZ2trSVRrOTkzTG5hbFFyVFBLcFY3UEVGWDZ4RGVoMXpBNXktQmlqelVPVzJnQ0pTbGo5SzJlWVpwTWI1eEdZektMam8wLTJKeDZCSk1OMXdaQ2k4?oc=5",
       "source": "Anthropic",
-      "reason": "Anthropic规模化智能体的一手工程证据"
+      "reason": "独立评估机制政策原则，直击前沿 AI 治理核心议题"
     },
     {
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "title": "Active concealment of information",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QU3U2a1Y4Y0p6eFIwTS00bVloeTVrOHU2Ykc4NWJ0LVB6WnE3b3QwTEVaOXJ5ck5uNHB0U2hqcXNRQVZmd2F4V01sUG13elpNVlpjMVdfaHRVdnBIT1E2cGVPbEVQeC1yMFp1dnFUTV8wS0RVQVAyU2lUZWdjSkU?oc=5",
+      "source": "Anthropic",
+      "reason": "Anthropic 对齐博客讨论主动隐瞒信息，安全研究重要视角"
+    },
+    {
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "sourceUrl": "https://huggingface.co/blog/tokenizers-v1-release",
       "source": "HuggingFace Blog",
-      "reason": "8GB Jetson真机机械臂，仿真到现实落地"
+      "reason": "tokenizers v1.0 发布，开发者基础设施重大更新"
     }
   ],
-  "trendSummary": "本周AI热点：小模型与机器人落地加速，企业AI应用差距拉大，真实使用数据成焦点。"
+  "trendSummary": "本周AI圈聚焦对话交互升级、前沿安全防御与模型硬件标准，同时行业正推动独立评估机制落地。"
 }
