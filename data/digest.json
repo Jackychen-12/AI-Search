@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T02:28:57.964Z",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T01:30:40.503Z",
   "picks": [
     {
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "sourceUrl": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
       "source": "Google DeepMind",
-      "reason": "Gemini Live 双模型升级，实时自然对话体验是消费级 AI 焦点"
+      "reason": "Gemini Live 双版本升级，实时语音对话体验再进一步"
     },
     {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
       "source": "Google AI",
-      "reason": "首个前沿网络安全模型，AI 攻防能力边界值得关注"
+      "reason": "EmbeddingGemma 生物医学版，私有化多模态检索落地"
     },
     {
-      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OUVhEeENQSkExVFVNajBZVGFBSHNEbEZwMzFpZ2trSVRrOTkzTG5hbFFyVFBLcFY3UEVGWDZ4RGVoMXpBNXktQmlqelVPVzJnQ0pTbGo5SzJlWVpwTWI1eEdZektMam8wLTJKeDZCSk1OMXdaQ2k4?oc=5",
-      "source": "Anthropic",
-      "reason": "独立评估机制政策原则，直击前沿 AI 治理核心议题"
+      "title": "Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation",
+      "sourceUrl": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
+      "source": "Apple ML Research",
+      "reason": "MoE 结合投机解码，推理效率优化有实用价值"
     },
     {
-      "title": "Active concealment of information",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QU3U2a1Y4Y0p6eFIwTS00bVloeTVrOHU2Ykc4NWJ0LVB6WnE3b3QwTEVaOXJ5ck5uNHB0U2hqcXNRQVZmd2F4V01sUG13elpNVlpjMVdfaHRVdnBIT1E2cGVPbEVQeC1yMFp1dnFUTV8wS0RVQVAyU2lUZWdjSkU?oc=5",
-      "source": "Anthropic",
-      "reason": "Anthropic 对齐博客讨论主动隐瞒信息，安全研究重要视角"
+      "title": "To adapt an AI model to a small device, keep its training notes concise",
+      "sourceUrl": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+      "source": "MIT News",
+      "reason": "MIT 新法压缩训练笔记，小设备适配更省资源"
     },
     {
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "sourceUrl": "https://huggingface.co/blog/tokenizers-v1-release",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "sourceUrl": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
       "source": "HuggingFace Blog",
-      "reason": "tokenizers v1.0 发布，开发者基础设施重大更新"
+      "reason": "梳理 AI 评测生态，开放性与专业性视角稀缺"
     }
   ],
-  "trendSummary": "本周AI圈聚焦对话交互升级、前沿安全防御与模型硬件标准，同时行业正推动独立评估机制落地。"
+  "trendSummary": "本周AI圈聚焦模型微调与端侧适配、多模态能力扩展，以及智能体在仿真与创意工具中的落地。"
 }
