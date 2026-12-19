@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-18",
-  "generatedAt": "2026-12-18T01:30:40.503Z",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T01:20:35.319Z",
   "picks": [
     {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "sourceUrl": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source": "Google DeepMind",
-      "reason": "Gemini Live 双版本升级，实时语音对话体验再进一步"
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "reason": "GPT-Live-1.2全双工视频，实时多模态交互新里程碑"
     },
     {
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "title": "Mathematical proof discovery with Gemini",
+      "sourceUrl": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "source": "Google Research",
+      "reason": "Gemini自动发现数学证明，AI科研范式突破"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "reason": "OpenAI量化人类对AI科研代理的监督，关乎安全治理"
+    },
+    {
+      "title": "From better models to faster inference with Etched",
+      "sourceUrl": "https://openai.com/index/faster-inference-with-etched",
+      "source": "OpenAI",
+      "reason": "OpenAI模型在Etched芯片上28小时完成优化，推理加速"
+    },
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
       "source": "Google AI",
-      "reason": "EmbeddingGemma 生物医学版，私有化多模态检索落地"
-    },
-    {
-      "title": "Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation",
-      "sourceUrl": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
-      "source": "Apple ML Research",
-      "reason": "MoE 结合投机解码，推理效率优化有实用价值"
-    },
-    {
-      "title": "To adapt an AI model to a small device, keep its training notes concise",
-      "sourceUrl": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
-      "source": "MIT News",
-      "reason": "MIT 新法压缩训练笔记，小设备适配更省资源"
-    },
-    {
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "sourceUrl": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "source": "HuggingFace Blog",
-      "reason": "梳理 AI 评测生态，开放性与专业性视角稀缺"
+      "reason": "Google年度回顾，梳理智能体时代研究进展"
     }
   ],
-  "trendSummary": "本周AI圈聚焦模型微调与端侧适配、多模态能力扩展，以及智能体在仿真与创意工具中的落地。"
+  "trendSummary": "本周 AI 圈正从模型能力竞赛转向落地：智能体进入科研与业务流程，实时多模态与高效推理成为新焦点，人机协作的监督与可靠性也被摆上台面。"
 }
