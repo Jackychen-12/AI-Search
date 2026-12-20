@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T01:20:35.319Z",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T01:02:00.929Z",
   "picks": [
-    {
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source": "OpenAI",
-      "reason": "GPT-Live-1.2全双工视频，实时多模态交互新里程碑"
-    },
     {
       "title": "Mathematical proof discovery with Gemini",
       "sourceUrl": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
       "source": "Google Research",
-      "reason": "Gemini自动发现数学证明，AI科研范式突破"
+      "reason": "Gemini数学证明发现，科研范式突破最值得关注"
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+      "source": "Anthropic",
+      "reason": "Anthropic收紧AI研究防护，涉及科研自由争议"
     },
     {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research",
       "source": "OpenAI",
-      "reason": "OpenAI量化人类对AI科研代理的监督，关乎安全治理"
+      "reason": "OpenAI量化人类对AI科研代理的监督，治理关键"
     },
     {
-      "title": "From better models to faster inference with Etched",
-      "sourceUrl": "https://openai.com/index/faster-inference-with-etched",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2",
       "source": "OpenAI",
-      "reason": "OpenAI模型在Etched芯片上28小时完成优化，推理加速"
+      "reason": "GPT-Live-1.2全双工视频，多模态交互重大升级"
     },
     {
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "source": "Google AI",
-      "reason": "Google年度回顾，梳理智能体时代研究进展"
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "sourceUrl": "https://twitter.com/mark_k/status/2134189805395120497",
+      "source": "Hacker News",
+      "reason": "LeCun炮轰Anthropic威胁科学自由，舆论焦点"
     }
   ],
-  "trendSummary": "本周 AI 圈正从模型能力竞赛转向落地：智能体进入科研与业务流程，实时多模态与高效推理成为新焦点，人机协作的监督与可靠性也被摆上台面。"
+  "trendSummary": "本周AI圈聚焦科研自由与安全管控的博弈，模型推理能力、数学证明与智能体研究加速推进，人机协同监管成新议题。"
 }
