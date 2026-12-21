@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-20T01:01:59.531Z",
-  "count": 779,
+  "fetchedAt": "2026-12-21T01:18:02.686Z",
+  "count": 776,
   "sources": {
     "hf-papers": 50,
     "github": 80,
-    "hackernews": 123,
+    "hackernews": 119,
     "rss:openai": 20,
     "rss:anthropic": 20,
     "rss:meta-ai": 20,
@@ -44,11 +44,11 @@
     "rss:qbitai": 10,
     "rss:jiqizhixin": 20,
     "rss:xinzhiyuan": 20,
-    "rss:geekpark": 14,
+    "rss:geekpark": 15,
     "rss:36kr": 0,
-    "rss:infoq": 11,
+    "rss:infoq": 13,
     "rss:sspai": 2,
-    "rss:ithome": 8,
+    "rss:ithome": 6,
     "arxiv": 20
   },
   "errors": {

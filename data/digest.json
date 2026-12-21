@@ -1,25 +1,7 @@
 {
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T01:02:00.929Z",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T01:18:06.653Z",
   "picks": [
-    {
-      "title": "Mathematical proof discovery with Gemini",
-      "sourceUrl": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
-      "source": "Google Research",
-      "reason": "Gemini数学证明发现，科研范式突破最值得关注"
-    },
-    {
-      "title": "Expanding our safeguards on AI research",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
-      "source": "Anthropic",
-      "reason": "Anthropic收紧AI研究防护，涉及科研自由争议"
-    },
-    {
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research",
-      "source": "OpenAI",
-      "reason": "OpenAI量化人类对AI科研代理的监督，治理关键"
-    },
     {
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
       "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2",
@@ -27,11 +9,29 @@
       "reason": "GPT-Live-1.2全双工视频，多模态交互重大升级"
     },
     {
+      "title": "Mathematical proof discovery with Gemini",
+      "sourceUrl": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "source": "Google Research",
+      "reason": "Gemini自动发现数学证明，科研范式突破"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "reason": "OpenAI量化人类对AI研究代理的监督机制"
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+      "source": "Anthropic",
+      "reason": "Anthropic收紧AI研究安全护栏，政策风向标"
+    },
+    {
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "sourceUrl": "https://twitter.com/mark_k/status/2134189805395120497",
       "source": "Hacker News",
-      "reason": "LeCun炮轰Anthropic威胁科学自由，舆论焦点"
+      "reason": "Anthropic被指威胁科学自由，争议声量大"
     }
   ],
-  "trendSummary": "本周AI圈聚焦科研自由与安全管控的博弈，模型推理能力、数学证明与智能体研究加速推进，人机协同监管成新议题。"
+  "trendSummary": "本周AI圈围绕Anthropic的争议升温，网站封禁、科研自由担忧与替代方案频出，同时模型推理能力、数学证明和代理时代研究持续突破。"
 }
