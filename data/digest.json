@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T01:18:06.653Z",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T03:20:36.823Z",
   "picks": [
     {
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source": "OpenAI",
-      "reason": "GPT-Live-1.2全双工视频，多模态交互重大升级"
-    },
-    {
-      "title": "Mathematical proof discovery with Gemini",
-      "sourceUrl": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
-      "source": "Google Research",
-      "reason": "Gemini自动发现数学证明，科研范式突破"
-    },
-    {
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research",
-      "source": "OpenAI",
-      "reason": "OpenAI量化人类对AI研究代理的监督机制"
-    },
-    {
-      "title": "Expanding our safeguards on AI research",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
-      "source": "Anthropic",
-      "reason": "Anthropic收紧AI研究安全护栏，政策风向标"
-    },
-    {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "sourceUrl": "https://twitter.com/mark_k/status/2134189805395120497",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "source": "Hacker News",
-      "reason": "Anthropic被指威胁科学自由，争议声量大"
+      "reason": "Opus 5.6 与 Sonnet 5.6 发布，系统卡同步公开，最值得关注"
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI",
+      "reason": "GPT-6.2 Cyber 面向网络安全，模型能力边界新信号"
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "sourceUrl": "https://openai.com/index/voyager",
+      "source": "OpenAI",
+      "reason": "OpenAI Voyager 开放前沿模型访问，影响科研与企业"
+    },
+    {
+      "title": "Updating Claude’s constitution",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5",
+      "source": "Anthropic",
+      "reason": "Claude 宪法更新，AI 价值观对齐的纲领性文件"
+    },
+    {
+      "title": "Piloting a speed limit on AI self-improvement",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5",
+      "source": "Anthropic",
+      "reason": "为 AI 自我改进设限，首次试点治理思路值得关注"
     }
   ],
-  "trendSummary": "本周AI圈围绕Anthropic的争议升温，网站封禁、科研自由担忧与替代方案频出，同时模型推理能力、数学证明和代理时代研究持续突破。"
+  "trendSummary": "本周AI圈聚焦自我改进的边界与安全对齐，同时发力端侧提速和太空场景加固。"
 }

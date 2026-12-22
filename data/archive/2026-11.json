@@ -10257,7 +10257,7 @@
     "aiSelected": true,
     "origin": "rss:google-research",
     "aiNote": null,
-    "heat": 31,
+    "heat": 30,
     "firstSeen": "2026-11-05T02:28:58.224Z",
     "fetchedAt": null,
     "tier": 1
@@ -13892,7 +13892,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 21,
+    "heat": 20,
     "firstSeen": "2026-11-06T02:28:47.676Z",
     "fetchedAt": null,
     "tier": 2
@@ -14096,7 +14096,7 @@
     "aiSelected": true,
     "origin": "rss:msr",
     "aiNote": null,
-    "heat": 31,
+    "heat": 30,
     "firstSeen": "2026-11-25T04:54:03.881Z",
     "fetchedAt": null,
     "tier": 1
@@ -14419,7 +14419,7 @@
     "aiSelected": true,
     "origin": "rss:mistral",
     "aiNote": null,
-    "heat": 31,
+    "heat": 30,
     "firstSeen": "2026-11-06T02:28:47.676Z",
     "fetchedAt": null,
     "tier": 1
@@ -20810,7 +20810,7 @@
     "origin": "hackernews",
     "aiNote": "284B模型在64GB内存无GPU运行，内存优化突破值得关注。",
     "image": null,
-    "heat": 26,
+    "heat": 25,
     "firstSeen": "2026-11-09T01:44:50.235Z",
     "fetchedAt": null,
     "tier": 2
@@ -25207,7 +25207,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 25,
+    "heat": 24,
     "firstSeen": "2026-11-11T01:57:04.197Z",
     "fetchedAt": null,
     "tier": 2
@@ -29148,7 +29148,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 24,
+    "heat": 23,
     "firstSeen": "2026-11-12T03:02:00.792Z",
     "fetchedAt": null,
     "tier": 2
@@ -30336,7 +30336,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 16,
+    "heat": 15,
     "firstSeen": "2026-11-12T03:02:00.792Z",
     "fetchedAt": null,
     "tier": 2
@@ -34811,7 +34811,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 23,
+    "heat": 22,
     "firstSeen": "2026-11-14T02:27:27.128Z",
     "fetchedAt": null,
     "tier": 2
@@ -37971,7 +37971,7 @@
     "origin": "hackernews",
     "aiNote": "极简Jax实现大模型，是理解架构与降低复现门槛的绝佳教学范本。",
     "image": null,
-    "heat": 24,
+    "heat": 22,
     "firstSeen": "2026-11-15T01:57:09.267Z",
     "fetchedAt": null,
     "tier": 2
@@ -38424,7 +38424,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 18,
+    "heat": 17,
     "firstSeen": "2026-11-15T01:57:09.267Z",
     "fetchedAt": null,
     "tier": 2
@@ -39107,7 +39107,7 @@
     "aiSelected": true,
     "origin": "rss:raschka",
     "aiNote": null,
-    "heat": 23,
+    "heat": 22,
     "firstSeen": "2026-11-16T02:11:17.700Z",
     "fetchedAt": null,
     "tier": 2
@@ -40102,7 +40102,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 16,
+    "heat": 15,
     "firstSeen": "2026-11-17T04:31:02.319Z",
     "fetchedAt": null,
     "tier": 2
@@ -49101,7 +49101,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 21,
+    "heat": 20,
     "firstSeen": "2026-11-19T03:31:30.177Z",
     "fetchedAt": null,
     "tier": 2
@@ -53766,7 +53766,7 @@
     "aiSelected": true,
     "origin": "rss:google-research",
     "aiNote": "谷歌将电话代拨能力融入Gemini，标志语音助手从演示走向实用，值得关注。",
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-11-21T03:13:46.338Z",
     "fetchedAt": null,
     "tier": 1
@@ -69160,7 +69160,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 24,
+    "heat": 23,
     "firstSeen": "2026-11-27T04:16:58.636Z",
     "fetchedAt": null,
     "tier": 2
@@ -71794,7 +71794,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 24,
+    "heat": 23,
     "firstSeen": "2026-11-28T03:55:04.876Z",
     "fetchedAt": null,
     "tier": 2
@@ -71877,7 +71877,7 @@
       "gpu",
       "Assembly"
     ],
-    "engagement": 9221,
+    "engagement": 9349,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -72932,7 +72932,7 @@
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 21,
+    "heat": 20,
     "firstSeen": "2026-11-29T03:03:15.975Z",
     "fetchedAt": null,
     "tier": 2
@@ -72957,7 +72957,7 @@
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 21,
+    "heat": 20,
     "firstSeen": "2026-11-29T03:03:15.975Z",
     "fetchedAt": null,
     "tier": 2
