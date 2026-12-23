@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-22",
-  "generatedAt": "2026-12-22T03:20:36.823Z",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T02:25:26.275Z",
   "picks": [
-    {
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "source": "Hacker News",
-      "reason": "Opus 5.6 与 Sonnet 5.6 发布，系统卡同步公开，最值得关注"
-    },
-    {
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "source": "OpenAI",
-      "reason": "GPT-6.2 Cyber 面向网络安全，模型能力边界新信号"
-    },
-    {
-      "title": "Introducing OpenAI Voyager",
-      "sourceUrl": "https://openai.com/index/voyager",
-      "source": "OpenAI",
-      "reason": "OpenAI Voyager 开放前沿模型访问，影响科研与企业"
-    },
-    {
-      "title": "Updating Claude’s constitution",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5",
-      "source": "Anthropic",
-      "reason": "Claude 宪法更新，AI 价值观对齐的纲领性文件"
-    },
     {
       "title": "Piloting a speed limit on AI self-improvement",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5",
       "source": "Anthropic",
-      "reason": "为 AI 自我改进设限，首次试点治理思路值得关注"
+      "reason": "首次试点限制AI自我改进速度，治理议题重要"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "sourceUrl": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI",
+      "reason": "OpenAI公开安全案例机制，训练启停决策透明化"
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "sourceUrl": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind",
+      "reason": "为AI智能体提供实时安全监督，落地评估"
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "sourceUrl": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
+      "reason": "GPT-6.3 Astra进入金融场景，模型能力升级"
+    },
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "sourceUrl": "https://mistral.ai/news/mistral-discovery/",
+      "source": "Mistral AI",
+      "reason": "Mistral成立科学团队，开放模型与数据集"
     }
   ],
-  "trendSummary": "本周AI圈聚焦自我改进的边界与安全对齐，同时发力端侧提速和太空场景加固。"
+  "trendSummary": "本周AI圈聚焦安全治理与科研落地，模型能力向金融等垂直场景渗透，AI智能体安全监管成新热点。"
 }
