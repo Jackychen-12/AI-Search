@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T02:41:14.858Z",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T02:36:31.240Z",
   "picks": [
     {
       "title": "Tools for building a golden library for all of mathematics",
       "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PYTBJcUhWZ2Jlel85TmhwRl9ya2pZMVBURms4R0Z3LXh2N3Y1LU9aakpYVXVHZ0RnTVkxS3ZNTmpFNUlxR2FfdUpHVU9tSEQtRno0c3ZWM1NSSE83ajh5bks1MDNMXzZCR1VmYnZn?oc=5",
       "source": "Anthropic",
-      "reason": "Anthropic推数学形式化工具库，影响深远"
+      "reason": "Anthropic 用 AI 构建数学形式化库，基础科研价值高"
     },
     {
-      "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
-      "sourceUrl": "http://arxiv.org/abs/2612.38306v1",
+      "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+      "sourceUrl": "http://arxiv.org/abs/2612.39749v1",
       "source": "arXiv",
-      "reason": "零样本机器人智能体结合世界模型，具身智能新思路"
+      "reason": "AI 智能体刷新 FeMoCo 能量证书，科学计算突破"
     },
     {
-      "title": "Route by Think, Not Just Semantics: LLM Routing via Cognitive Embeddings",
-      "sourceUrl": "http://arxiv.org/abs/2612.38295v1",
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "sourceUrl": "http://arxiv.org/abs/2612.39754v1",
       "source": "arXiv",
-      "reason": "LLM路由引入认知嵌入，超越纯语义匹配"
+      "reason": "揭示网页智能体有用与无害冲突，安全议题关键"
     },
     {
-      "title": "CTLR-Bench: Evaluating Large Language Models Across Clinical Trial Lifecycle Research",
-      "sourceUrl": "http://arxiv.org/abs/2612.38250v1",
+      "title": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
+      "sourceUrl": "http://arxiv.org/abs/2612.39708v1",
       "source": "arXiv",
-      "reason": "临床试验全周期评测基准，医疗LLM落地关键"
+      "reason": "审计被训练否认行为的模型，关乎 AI 可信度"
     },
     {
-      "title": "When Should LLM Reasoning Consult Another Model? Uncertainty-Guided Cross-Source Response Acquisition",
-      "sourceUrl": "http://arxiv.org/abs/2612.38239v1",
+      "title": "ResearchTree: Measuring the Research Horizon of Language Models",
+      "sourceUrl": "http://arxiv.org/abs/2612.39702v1",
       "source": "arXiv",
-      "reason": "不确定性引导跨模型求助，推理协作新范式"
+      "reason": "量化语言模型研究边界，评估能力的新视角"
     }
   ],
-  "trendSummary": "本周AI圈聚焦数学工具库建设、机器人零样本操控与LLM路由优化，同时关注长上下文编辑和垂直领域模型算力分配。"
+  "trendSummary": "本周焦点转向智能体的实用化：从工作场景中的行为评估到统一行动框架，同时AI加速科学计算与数学基础设施建设。"
 }
