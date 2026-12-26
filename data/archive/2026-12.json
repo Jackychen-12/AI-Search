@@ -215,7 +215,7 @@
     "aiSelected": true,
     "origin": "rss:nvidia",
     "aiNote": "无线信号变身感知工具，让基站兼具通信与环境理解，为物理AI开辟新路径。",
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-12-01T10:56:26.308Z",
     "fetchedAt": null,
     "tier": 1
@@ -690,7 +690,7 @@
     "aiSelected": true,
     "origin": "rss:oneusefulthing",
     "aiNote": null,
-    "heat": 24,
+    "heat": 23,
     "firstSeen": "2026-12-01T10:56:26.308Z",
     "fetchedAt": null,
     "tier": 2
@@ -1971,7 +1971,7 @@
     "aiSelected": true,
     "origin": "rss:interconnects",
     "aiNote": null,
-    "heat": 24,
+    "heat": 23,
     "firstSeen": "2026-12-01T10:56:26.308Z",
     "fetchedAt": null,
     "tier": 2
@@ -2094,7 +2094,7 @@
     "aiSelected": true,
     "origin": "rss:importai",
     "aiNote": null,
-    "heat": 24,
+    "heat": 23,
     "firstSeen": "2026-12-01T10:56:26.308Z",
     "fetchedAt": null,
     "tier": 2
@@ -4085,7 +4085,7 @@
     "origin": "rss:meta-ai",
     "aiNote": null,
     "heat": 30,
-    "firstSeen": "2026-12-09T06:46:33.655Z",
+    "firstSeen": "2026-12-26T02:21:28.562Z",
     "fetchedAt": null,
     "tier": 1
   },
@@ -6042,7 +6042,7 @@
     "aiSelected": true,
     "origin": "rss:nvidia",
     "aiNote": null,
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-12-02T17:27:42.240Z",
     "fetchedAt": null,
     "tier": 1
@@ -6127,7 +6127,7 @@
     "aiSelected": true,
     "origin": "rss:deepmind",
     "aiNote": null,
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-12-02T17:27:42.240Z",
     "fetchedAt": null,
     "tier": 1
@@ -6144,7 +6144,7 @@
     "aiSelected": true,
     "origin": "rss:deepmind",
     "aiNote": null,
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-12-02T17:27:42.240Z",
     "fetchedAt": null,
     "tier": 1
@@ -6538,7 +6538,7 @@
     "aiSelected": true,
     "origin": "rss:mistral",
     "aiNote": null,
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-12-02T17:27:42.240Z",
     "fetchedAt": null,
     "tier": 1
@@ -6627,7 +6627,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 19,
+    "heat": 20,
     "firstSeen": "2026-12-02T17:27:42.240Z",
     "fetchedAt": null,
     "tier": 2
@@ -6665,7 +6665,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 24,
+    "heat": 23,
     "firstSeen": "2026-12-02T17:27:42.240Z",
     "fetchedAt": null,
     "tier": 2
@@ -9917,7 +9917,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 22,
+    "heat": 23,
     "firstSeen": "2026-12-03T21:33:58.746Z",
     "fetchedAt": null,
     "tier": 2
@@ -11540,7 +11540,7 @@
     "origin": "rss:meta-ai",
     "aiNote": null,
     "heat": 30,
-    "firstSeen": "2026-12-21T01:17:56.824Z",
+    "firstSeen": "2026-12-26T02:21:28.562Z",
     "fetchedAt": null,
     "tier": 1
   },
@@ -12519,7 +12519,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 27,
+    "heat": 28,
     "firstSeen": "2026-12-04T11:03:54.409Z",
     "fetchedAt": null,
     "tier": 2
@@ -14591,8 +14591,8 @@
     "aiSelected": true,
     "origin": "rss:anthropic",
     "aiNote": null,
-    "heat": 35,
-    "firstSeen": "2026-12-20T01:01:55.483Z",
+    "heat": 33,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
     "fetchedAt": null,
     "tier": 1
   },
@@ -14866,7 +14866,7 @@
     "aiSelected": true,
     "origin": "rss:google-research",
     "aiNote": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-12-05T03:39:43.338Z",
     "fetchedAt": null,
     "tier": 1
@@ -15191,7 +15191,7 @@
       "desktop-automation",
       "Python"
     ],
-    "engagement": 1294,
+    "engagement": 1293,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -15872,7 +15872,7 @@
     "source": "Meta AI",
     "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40S2xFVkJYWUVOcl9wWnVPRTdKSGZTWVVSSVlsbl9FajB6MjhMdGt3anpBWHIwOEpOdXZJM2Y4QjJfc09hOVNoLXFHNkpGdjE4SDVGUFNTWV9TODZwaFdNc0xndmtEVDBtU3VjLUc4Z2ItMm5DQkM4?oc=5",
     "category": "ai-models",
-    "publishedAt": "2025-08-14T07:00:00.000Z",
+    "publishedAt": "2025-08-14T18:08:21.000Z",
     "image": null,
     "aiSelected": true,
     "origin": "rss:meta-ai",
@@ -16720,7 +16720,7 @@
     "aiSelected": true,
     "origin": "rss:bair",
     "aiNote": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-12-06T03:16:32.348Z",
     "fetchedAt": null,
     "tier": 1
@@ -17126,7 +17126,7 @@
     "aiSelected": true,
     "origin": "rss:bair",
     "aiNote": null,
-    "heat": 31,
+    "heat": 30,
     "firstSeen": "2026-12-06T03:16:32.348Z",
     "fetchedAt": null,
     "tier": 1
@@ -17904,12 +17904,12 @@
       "edtech",
       "JavaScript"
     ],
-    "engagement": 9307,
+    "engagement": 9446,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-12-07T03:32:09.263Z",
     "fetchedAt": null,
     "tier": 2
@@ -18044,7 +18044,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 18,
+    "heat": 19,
     "firstSeen": "2026-12-07T03:32:09.263Z",
     "fetchedAt": null,
     "tier": 2
@@ -19329,7 +19329,7 @@
     "aiSelected": true,
     "origin": "rss:nvidia",
     "aiNote": "英伟达开放模型降低跨学科研究门槛，值得关注其生态布局意图。",
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-12-08T07:44:15.613Z",
     "fetchedAt": null,
     "tier": 1
@@ -19605,7 +19605,7 @@
     "aiSelected": true,
     "origin": "rss:google-ai",
     "aiNote": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-12-08T07:44:15.613Z",
     "fetchedAt": null,
     "tier": 1
@@ -20102,7 +20102,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-12-08T07:44:15.613Z",
     "fetchedAt": null,
     "tier": 1
@@ -20648,7 +20648,7 @@
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 28,
+    "heat": 27,
     "firstSeen": "2026-12-08T07:44:15.613Z",
     "fetchedAt": null,
     "tier": 2
@@ -20720,7 +20720,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 22,
+    "heat": 23,
     "firstSeen": "2026-12-08T07:44:15.613Z",
     "fetchedAt": null,
     "tier": 2
@@ -21557,12 +21557,12 @@
       "diffusion-acceleration",
       "Python"
     ],
-    "engagement": 360,
+    "engagement": 411,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 24,
+    "heat": 25,
     "firstSeen": "2026-12-08T07:44:15.613Z",
     "fetchedAt": null,
     "tier": 2
@@ -22195,7 +22195,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": "卫星可测数据中心氮氧化物污染，AI算力扩张的环境代价首次被量化，值得警惕。",
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-12-09T06:46:33.655Z",
     "fetchedAt": null,
     "tier": 1
@@ -22636,13 +22636,13 @@
     "source": "Anthropic",
     "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00T3NmSHpsdzdIQzRzQWF5eml0bDAtdU1ETzI2YWluM0thcWE2QWFyUE01cmZablJLQkR0cE5BRmJ1SkFVSjRuMDlsVnhIQXVMZ0gxbkJqOXVpeHZtZno5R2hoZWFGRVJuRnFhRkN2XzMtczZNMXhSU0VtYl80UQ?oc=5",
     "category": "ai-models",
-    "publishedAt": "2026-12-09T07:24:46.000Z",
+    "publishedAt": "2026-12-08T08:00:00.000Z",
     "image": null,
     "aiSelected": true,
     "origin": "rss:anthropic",
-    "aiNote": "AI参与真实天文发现，展示大模型从聊天工具迈向科研协作者的潜力。",
-    "heat": 45,
-    "firstSeen": "2026-12-09T06:46:33.655Z",
+    "aiNote": null,
+    "heat": 35,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
     "fetchedAt": null,
     "tier": 1
   },
@@ -23935,7 +23935,7 @@
     "aiSelected": true,
     "origin": "rss:bensbites",
     "aiNote": null,
-    "heat": 26,
+    "heat": 25,
     "firstSeen": "2026-12-09T06:46:33.655Z",
     "fetchedAt": null,
     "tier": 2
@@ -25196,12 +25196,12 @@
       "blender",
       "Rust"
     ],
-    "engagement": 1736,
+    "engagement": 1755,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 30,
+    "heat": 29,
     "firstSeen": "2026-12-09T06:46:33.655Z",
     "fetchedAt": null,
     "tier": 2
@@ -25912,7 +25912,7 @@
     "aiSelected": true,
     "origin": "rss:hf-blog",
     "aiNote": "多语种语音识别向手机GPU下沉，端侧精度提升将改变实时转写与隐私敏感场景的落地方式。",
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-12-10T10:26:23.766Z",
     "fetchedAt": null,
     "tier": 1
@@ -26014,7 +26014,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": "让模型先选解法再动手，比硬算更接近人类解题思路。",
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-12-10T10:26:23.766Z",
     "fetchedAt": null,
     "tier": 1
@@ -26256,7 +26256,7 @@
     "aiSelected": true,
     "origin": "rss:google-ai",
     "aiNote": null,
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-12-10T10:26:23.766Z",
     "fetchedAt": null,
     "tier": 1
@@ -26307,7 +26307,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": null,
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-12-10T10:26:23.766Z",
     "fetchedAt": null,
     "tier": 1
@@ -26515,7 +26515,7 @@
     "aiSelected": true,
     "origin": "rss:hf-blog",
     "aiNote": null,
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-12-10T10:26:23.766Z",
     "fetchedAt": null,
     "tier": 1
@@ -27194,7 +27194,7 @@
     "aiSelected": true,
     "origin": "rss:google-ai",
     "aiNote": null,
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-12-10T10:26:23.766Z",
     "fetchedAt": null,
     "tier": 1
@@ -27283,7 +27283,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": null,
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-12-10T10:26:23.766Z",
     "fetchedAt": null,
     "tier": 1
@@ -27580,12 +27580,12 @@
       "anime",
       "TypeScript"
     ],
-    "engagement": 4029,
+    "engagement": 4068,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-12-15T16:02:04.511Z",
     "fetchedAt": null,
     "tier": 2
@@ -27704,7 +27704,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": null,
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-12-10T10:26:23.766Z",
     "fetchedAt": null,
     "tier": 1
@@ -27963,7 +27963,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 26,
+    "heat": 25,
     "firstSeen": "2026-12-10T10:26:23.766Z",
     "fetchedAt": null,
     "tier": 2
@@ -29235,7 +29235,7 @@
     "origin": "rss:meta-ai",
     "aiNote": null,
     "heat": 30,
-    "firstSeen": "2026-12-10T10:26:23.766Z",
+    "firstSeen": "2026-12-26T02:21:28.562Z",
     "fetchedAt": null,
     "tier": 1
   },
@@ -30854,7 +30854,7 @@
     "aiSelected": true,
     "origin": "rss:nvidia",
     "aiNote": null,
-    "heat": 42,
+    "heat": 41,
     "firstSeen": "2026-12-11T11:35:00.305Z",
     "fetchedAt": null,
     "tier": 1
@@ -30976,7 +30976,7 @@
       "llm",
       "Python"
     ],
-    "engagement": 8611,
+    "engagement": 8696,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -31558,7 +31558,7 @@
     "aiSelected": true,
     "origin": "rss:hf-blog",
     "aiNote": null,
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-12-11T11:35:00.305Z",
     "fetchedAt": null,
     "tier": 1
@@ -31575,7 +31575,7 @@
     "aiSelected": true,
     "origin": "rss:hf-blog",
     "aiNote": null,
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-12-11T11:35:00.305Z",
     "fetchedAt": null,
     "tier": 1
@@ -31592,7 +31592,7 @@
     "aiSelected": true,
     "origin": "rss:hf-blog",
     "aiNote": null,
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-12-11T11:35:00.305Z",
     "fetchedAt": null,
     "tier": 1
@@ -31609,7 +31609,7 @@
     "aiSelected": true,
     "origin": "rss:apple-ml",
     "aiNote": null,
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-12-11T11:35:00.305Z",
     "fetchedAt": null,
     "tier": 1
@@ -31626,7 +31626,7 @@
     "aiSelected": true,
     "origin": "rss:apple-ml",
     "aiNote": null,
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-12-11T11:35:00.305Z",
     "fetchedAt": null,
     "tier": 1
@@ -31643,7 +31643,7 @@
     "aiSelected": true,
     "origin": "rss:apple-ml",
     "aiNote": null,
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-12-11T11:35:00.305Z",
     "fetchedAt": null,
     "tier": 1
@@ -32645,12 +32645,12 @@
       "diffusion-models",
       "game-engine"
     ],
-    "engagement": 220,
+    "engagement": 225,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 21,
+    "heat": 19,
     "firstSeen": "2026-12-11T11:35:00.305Z",
     "fetchedAt": null,
     "tier": 2
@@ -32670,7 +32670,7 @@
       "flux",
       "JavaScript"
     ],
-    "engagement": 718,
+    "engagement": 754,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -33170,7 +33170,7 @@
     "aiSelected": true,
     "origin": "rss:latentspace",
     "aiNote": "监管把开源模型下载纳入追责，上传与下载者责任分离，将重塑开源生态合规边界。",
-    "heat": 27,
+    "heat": 26,
     "firstSeen": "2026-12-12T11:51:55.917Z",
     "fetchedAt": null,
     "tier": 2
@@ -33462,7 +33462,7 @@
     "aiSelected": true,
     "origin": "rss:google-research",
     "aiNote": "十年间从论文到百万次眼底筛查落地，AI医疗规模化验证的真正看点。",
-    "heat": 37,
+    "heat": 36,
     "firstSeen": "2026-12-12T11:51:55.917Z",
     "fetchedAt": null,
     "tier": 1
@@ -33602,7 +33602,7 @@
     "aiSelected": true,
     "origin": "rss:deepmind",
     "aiNote": null,
-    "heat": 37,
+    "heat": 36,
     "firstSeen": "2026-12-12T11:51:55.917Z",
     "fetchedAt": null,
     "tier": 1
@@ -33619,7 +33619,7 @@
     "aiSelected": true,
     "origin": "rss:interconnects",
     "aiNote": null,
-    "heat": 27,
+    "heat": 26,
     "firstSeen": "2026-12-12T11:51:55.917Z",
     "fetchedAt": null,
     "tier": 2
@@ -33687,7 +33687,7 @@
     "aiSelected": true,
     "origin": "rss:bensbites",
     "aiNote": null,
-    "heat": 27,
+    "heat": 26,
     "firstSeen": "2026-12-12T11:51:55.917Z",
     "fetchedAt": null,
     "tier": 2
@@ -33902,7 +33902,7 @@
       "ai-engineering",
       "Python"
     ],
-    "engagement": 374,
+    "engagement": 376,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -34062,7 +34062,7 @@
       "vla-model",
       "Python"
     ],
-    "engagement": 333,
+    "engagement": 334,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -34195,7 +34195,7 @@
       "information-extraction",
       "Rust"
     ],
-    "engagement": 1872,
+    "engagement": 1900,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -35008,12 +35008,12 @@
       "claude-code",
       "Rust"
     ],
-    "engagement": 2684,
+    "engagement": 2769,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-12-13T09:40:26.052Z",
     "fetchedAt": null,
     "tier": 2
@@ -35021,7 +35021,7 @@
   {
     "id": "gh-mirabase-mirabase",
     "title": "mirabase/mirabase",
-    "summary": "Give your agents precise context. Mirabase is an open-source context system for AI agents, the Agentic Dropbox: files in, context out. The Context Compiler turn…",
+    "summary": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited,…",
     "source": "GitHub",
     "sourceUrl": "https://github.com/mirabase/mirabase",
     "category": "ai-products",
@@ -35033,12 +35033,12 @@
       "ai-agents",
       "TypeScript"
     ],
-    "engagement": 1494,
+    "engagement": 1647,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 31,
+    "heat": 30,
     "firstSeen": "2026-12-13T09:40:26.052Z",
     "fetchedAt": null,
     "tier": 2
@@ -36594,7 +36594,7 @@
       "inference-engine",
       "Python"
     ],
-    "engagement": 366,
+    "engagement": 367,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -37034,7 +37034,7 @@
   {
     "id": "gh-clipy-recorder-video-to-markdown",
     "title": "clipy-recorder/video-to-markdown",
-    "summary": "Convert any video to Markdown for AI agents: YouTube, Loom or MP4 to a timestamped transcript, key moments and screenshots. Open source, no account. Powered by…",
+    "summary": "Convert video to Markdown for AI agents: YouTube to Markdown, Loom or MP4, with a timestamped transcript, key moments and screenshots. Open source, no account.",
     "source": "GitHub",
     "sourceUrl": "https://github.com/clipy-recorder/video-to-markdown",
     "category": "ai-products",
@@ -37046,7 +37046,7 @@
       "cli",
       "Shell"
     ],
-    "engagement": 838,
+    "engagement": 962,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -37093,7 +37093,7 @@
       "coding-agents",
       "Python"
     ],
-    "engagement": 2544,
+    "engagement": 3071,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -37212,7 +37212,7 @@
       "document-retrieval",
       "Python"
     ],
-    "engagement": 1223,
+    "engagement": 1224,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -37327,7 +37327,7 @@
     "origin": "rss:anthropic",
     "aiNote": null,
     "heat": 30,
-    "firstSeen": "2026-12-20T01:01:55.483Z",
+    "firstSeen": "2026-12-26T02:21:28.562Z",
     "fetchedAt": null,
     "tier": 1
   },
@@ -37445,7 +37445,7 @@
     "aiSelected": true,
     "origin": "rss:hf-blog",
     "aiNote": "边缘端跑真机械臂，仿真迁移到实体才是具身智能落地的关键一步。",
-    "heat": 40,
+    "heat": 39,
     "firstSeen": "2026-12-15T16:02:04.511Z",
     "fetchedAt": null,
     "tier": 1
@@ -37513,7 +37513,7 @@
     "aiSelected": true,
     "origin": "rss:hf-blog",
     "aiNote": "表格基础模型长期落后于大模型，领域自适应能否补上这一短板值得观察。",
-    "heat": 40,
+    "heat": 39,
     "firstSeen": "2026-12-15T16:02:04.511Z",
     "fetchedAt": null,
     "tier": 1
@@ -37581,7 +37581,7 @@
     "aiSelected": true,
     "origin": "rss:google-ai",
     "aiNote": "AI正从科研噱头变为日常工具，真实使用数据揭示其提效与拓展问题边界。",
-    "heat": 40,
+    "heat": 39,
     "firstSeen": "2026-12-15T16:02:04.511Z",
     "fetchedAt": null,
     "tier": 1
@@ -37666,7 +37666,7 @@
     "aiSelected": true,
     "origin": "rss:bensbites",
     "aiNote": "当计算脱离桌面与屏幕，脚部等身体接口成为新入口，人机交互的边界正在被重新定义。",
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-12-15T16:02:04.511Z",
     "fetchedAt": null,
     "tier": 2
@@ -37683,7 +37683,7 @@
     "aiSelected": true,
     "origin": "rss:google-ai",
     "aiNote": "真正看点在于AI已渗入八成职业，却九成对话发生在工作之外，说明日常场景才是主战场。",
-    "heat": 40,
+    "heat": 39,
     "firstSeen": "2026-12-15T16:02:04.511Z",
     "fetchedAt": null,
     "tier": 1
@@ -37853,7 +37853,7 @@
     "aiSelected": true,
     "origin": "rss:interconnects",
     "aiNote": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-12-15T16:02:04.511Z",
     "fetchedAt": null,
     "tier": 2
@@ -38057,7 +38057,7 @@
     "aiSelected": true,
     "origin": "rss:techreview-ai",
     "aiNote": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-12-15T16:02:04.511Z",
     "fetchedAt": null,
     "tier": 2
@@ -38074,7 +38074,7 @@
     "aiSelected": true,
     "origin": "rss:anthropic",
     "aiNote": null,
-    "heat": 40,
+    "heat": 39,
     "firstSeen": "2026-12-19T01:20:27.844Z",
     "fetchedAt": null,
     "tier": 1
@@ -38091,7 +38091,7 @@
     "aiSelected": true,
     "origin": "rss:latentspace",
     "aiNote": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-12-15T16:02:04.511Z",
     "fetchedAt": null,
     "tier": 2
@@ -38221,12 +38221,12 @@
       "desktop-agent",
       "Python"
     ],
-    "engagement": 42802,
+    "engagement": 43697,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 39,
+    "heat": 38,
     "firstSeen": "2026-12-15T16:02:04.511Z",
     "fetchedAt": null,
     "tier": 2
@@ -38243,7 +38243,7 @@
     "aiSelected": true,
     "origin": "rss:hf-blog",
     "aiNote": null,
-    "heat": 39,
+    "heat": 38,
     "firstSeen": "2026-12-15T16:02:04.511Z",
     "fetchedAt": null,
     "tier": 1
@@ -38260,7 +38260,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-12-15T16:02:04.511Z",
     "fetchedAt": null,
     "tier": 2
@@ -39041,7 +39041,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": null,
-    "heat": 39,
+    "heat": 38,
     "firstSeen": "2026-12-15T16:02:04.511Z",
     "fetchedAt": null,
     "tier": 1
@@ -39079,7 +39079,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 29,
+    "heat": 30,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -39134,7 +39134,7 @@
     "aiSelected": true,
     "origin": "rss:msr",
     "aiNote": null,
-    "heat": 39,
+    "heat": 38,
     "firstSeen": "2026-12-15T16:02:04.511Z",
     "fetchedAt": null,
     "tier": 1
@@ -39151,7 +39151,7 @@
     "aiSelected": true,
     "origin": "rss:nvidia",
     "aiNote": null,
-    "heat": 39,
+    "heat": 38,
     "firstSeen": "2026-12-15T16:02:04.511Z",
     "fetchedAt": null,
     "tier": 1
@@ -39337,7 +39337,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 27,
+    "heat": 28,
     "firstSeen": "2026-12-15T16:02:04.511Z",
     "fetchedAt": null,
     "tier": 2
@@ -39370,12 +39370,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 2373,
+    "engagement": 2374,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 39,
+    "heat": 38,
     "firstSeen": "2026-12-15T16:02:04.511Z",
     "fetchedAt": null,
     "tier": 2
@@ -39417,7 +39417,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 23,
+    "heat": 24,
     "firstSeen": "2026-12-15T16:02:04.511Z",
     "fetchedAt": null,
     "tier": 2
@@ -39557,7 +39557,7 @@
     "aiSelected": true,
     "origin": "rss:bair",
     "aiNote": null,
-    "heat": 39,
+    "heat": 38,
     "firstSeen": "2026-12-15T16:02:04.511Z",
     "fetchedAt": null,
     "tier": 1
@@ -39591,7 +39591,7 @@
     "aiSelected": true,
     "origin": "rss:bair",
     "aiNote": null,
-    "heat": 39,
+    "heat": 38,
     "firstSeen": "2026-12-15T16:02:04.511Z",
     "fetchedAt": null,
     "tier": 1
@@ -39833,7 +39833,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 28,
+    "heat": 27,
     "firstSeen": "2026-12-15T16:02:04.511Z",
     "fetchedAt": null,
     "tier": 2
@@ -40109,7 +40109,7 @@
     "aiSelected": true,
     "origin": "rss:bair",
     "aiNote": null,
-    "heat": 38,
+    "heat": 37,
     "firstSeen": "2026-12-15T16:02:04.511Z",
     "fetchedAt": null,
     "tier": 1
@@ -40901,9 +40901,9 @@
       "ai-agent",
       "deepseek",
       "dingtalk",
-      "Go"
+      "TypeScript"
     ],
-    "engagement": 627,
+    "engagement": 687,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -41019,7 +41019,7 @@
       "edtech",
       "Rust"
     ],
-    "engagement": 174,
+    "engagement": 182,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -41697,7 +41697,7 @@
     "origin": "hackernews",
     "aiNote": "开源与开放权重模型正面临监管收紧，应警惕以安全为名抬高准入门槛。",
     "image": null,
-    "heat": 39,
+    "heat": 38,
     "firstSeen": "2026-12-16T09:51:45.229Z",
     "fetchedAt": null,
     "tier": 2
@@ -42238,7 +42238,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-12-16T09:51:45.229Z",
     "fetchedAt": null,
     "tier": 2
@@ -42516,7 +42516,7 @@
     "aiSelected": true,
     "origin": "rss:deepmind",
     "aiNote": null,
-    "heat": 40,
+    "heat": 39,
     "firstSeen": "2026-12-16T09:51:45.229Z",
     "fetchedAt": null,
     "tier": 1
@@ -42550,7 +42550,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-12-16T09:51:45.229Z",
     "fetchedAt": null,
     "tier": 2
@@ -42601,7 +42601,7 @@
     "aiSelected": true,
     "origin": "rss:google-ai",
     "aiNote": null,
-    "heat": 40,
+    "heat": 39,
     "firstSeen": "2026-12-16T09:51:45.229Z",
     "fetchedAt": null,
     "tier": 1
@@ -42635,7 +42635,7 @@
     "aiSelected": true,
     "origin": "rss:google-ai",
     "aiNote": null,
-    "heat": 40,
+    "heat": 39,
     "firstSeen": "2026-12-16T09:51:45.229Z",
     "fetchedAt": null,
     "tier": 1
@@ -42986,7 +42986,7 @@
     "aiSelected": true,
     "origin": "rss:deepmind",
     "aiNote": null,
-    "heat": 40,
+    "heat": 39,
     "firstSeen": "2026-12-16T09:51:45.229Z",
     "fetchedAt": null,
     "tier": 1
@@ -43177,7 +43177,7 @@
     "aiSelected": true,
     "origin": "rss:hf-blog",
     "aiNote": null,
-    "heat": 39,
+    "heat": 38,
     "firstSeen": "2026-12-16T09:51:45.229Z",
     "fetchedAt": null,
     "tier": 1
@@ -43197,12 +43197,12 @@
       "computer-use",
       "JavaScript"
     ],
-    "engagement": 8188,
+    "engagement": 8533,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 38,
+    "heat": 37,
     "firstSeen": "2026-12-16T09:51:45.229Z",
     "fetchedAt": null,
     "tier": 2
@@ -43508,12 +43508,12 @@
       "worldmodel",
       "Python"
     ],
-    "engagement": 136,
+    "engagement": 138,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 19,
+    "heat": 20,
     "firstSeen": "2026-12-16T09:51:45.229Z",
     "fetchedAt": null,
     "tier": 2
@@ -43686,7 +43686,7 @@
       "ai-games",
       "awesome"
     ],
-    "engagement": 293,
+    "engagement": 302,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -44311,7 +44311,7 @@
     "aiSelected": true,
     "origin": "rss:latentspace",
     "aiNote": "让模型替生物学家省掉一次湿实验，AAV 基因治疗的可设计空间才是真正护城河。",
-    "heat": 30,
+    "heat": 29,
     "firstSeen": "2026-12-17T02:28:46.672Z",
     "fetchedAt": null,
     "tier": 2
@@ -44625,7 +44625,7 @@
     "aiSelected": true,
     "origin": "rss:google-research",
     "aiNote": "地球AI把疫情预警推向行星尺度，跨物种与跨境协同防控或成新范式。",
-    "heat": 41,
+    "heat": 40,
     "firstSeen": "2026-12-17T02:28:46.672Z",
     "fetchedAt": null,
     "tier": 1
@@ -44769,7 +44769,7 @@
     "aiSelected": true,
     "origin": "rss:deepmind",
     "aiNote": null,
-    "heat": 41,
+    "heat": 40,
     "firstSeen": "2026-12-17T02:28:46.672Z",
     "fetchedAt": null,
     "tier": 1
@@ -44875,7 +44875,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": null,
-    "heat": 30,
+    "heat": 29,
     "firstSeen": "2026-12-17T02:28:46.672Z",
     "fetchedAt": null,
     "tier": 2
@@ -44943,7 +44943,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": null,
-    "heat": 30,
+    "heat": 29,
     "firstSeen": "2026-12-17T02:28:46.672Z",
     "fetchedAt": null,
     "tier": 2
@@ -45171,7 +45171,7 @@
     "aiSelected": true,
     "origin": "rss:google-ai",
     "aiNote": null,
-    "heat": 41,
+    "heat": 40,
     "firstSeen": "2026-12-17T02:28:46.672Z",
     "fetchedAt": null,
     "tier": 1
@@ -45345,7 +45345,7 @@
     "aiSelected": true,
     "origin": "rss:techreview-ai",
     "aiNote": null,
-    "heat": 30,
+    "heat": 29,
     "firstSeen": "2026-12-17T02:28:46.672Z",
     "fetchedAt": null,
     "tier": 2
@@ -45379,7 +45379,7 @@
     "aiSelected": true,
     "origin": "rss:techreview-ai",
     "aiNote": null,
-    "heat": 30,
+    "heat": 29,
     "firstSeen": "2026-12-17T02:28:46.672Z",
     "fetchedAt": null,
     "tier": 2
@@ -45430,7 +45430,7 @@
     "aiSelected": true,
     "origin": "rss:techreview-ai",
     "aiNote": null,
-    "heat": 30,
+    "heat": 29,
     "firstSeen": "2026-12-17T02:28:46.672Z",
     "fetchedAt": null,
     "tier": 2
@@ -45447,7 +45447,7 @@
     "aiSelected": true,
     "origin": "rss:hf-blog",
     "aiNote": null,
-    "heat": 41,
+    "heat": 40,
     "firstSeen": "2026-12-17T02:28:46.672Z",
     "fetchedAt": null,
     "tier": 1
@@ -45464,7 +45464,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": null,
-    "heat": 30,
+    "heat": 29,
     "firstSeen": "2026-12-17T02:28:46.672Z",
     "fetchedAt": null,
     "tier": 2
@@ -45744,7 +45744,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 40,
+    "heat": 39,
     "firstSeen": "2026-12-17T02:28:46.672Z",
     "fetchedAt": null,
     "tier": 1
@@ -45778,7 +45778,7 @@
     "aiSelected": true,
     "origin": "rss:hf-blog",
     "aiNote": null,
-    "heat": 40,
+    "heat": 39,
     "firstSeen": "2026-12-17T02:28:46.672Z",
     "fetchedAt": null,
     "tier": 1
@@ -45795,7 +45795,7 @@
     "aiSelected": true,
     "origin": "rss:apple-ml",
     "aiNote": null,
-    "heat": 40,
+    "heat": 39,
     "firstSeen": "2026-12-17T02:28:46.672Z",
     "fetchedAt": null,
     "tier": 1
@@ -46011,12 +46011,12 @@
       "android",
       "Java"
     ],
-    "engagement": 955,
+    "engagement": 984,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 30,
+    "heat": 29,
     "firstSeen": "2026-12-21T01:17:56.824Z",
     "fetchedAt": null,
     "tier": 2
@@ -46041,7 +46041,7 @@
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 17,
+    "heat": 16,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -46082,12 +46082,12 @@
       "benchmark",
       "Python"
     ],
-    "engagement": 42,
+    "engagement": 48,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 17,
+    "heat": 16,
     "firstSeen": "2026-12-17T02:28:46.672Z",
     "fetchedAt": null,
     "tier": 2
@@ -46475,7 +46475,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": "智能音箱延期，或转向企业场景，折射OpenAI硬件战略仍在摇摆。",
-    "heat": 31,
+    "heat": 30,
     "firstSeen": "2026-12-18T01:30:31.760Z",
     "fetchedAt": null,
     "tier": 2
@@ -46547,7 +46547,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": "训练笔记压缩让大模型也能装进小设备，边缘部署的关键一步。",
-    "heat": 42,
+    "heat": 41,
     "firstSeen": "2026-12-18T01:30:31.760Z",
     "fetchedAt": null,
     "tier": 1
@@ -46717,7 +46717,7 @@
     "aiSelected": true,
     "origin": "rss:hf-blog",
     "aiNote": "多模态推理进入开源推理引擎，视觉分割与无文本指向能力有望加速落地。",
-    "heat": 42,
+    "heat": 41,
     "firstSeen": "2026-12-18T01:30:31.760Z",
     "fetchedAt": null,
     "tier": 1
@@ -46734,7 +46734,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": "显示器内置AI助手，标志AI从云端走向常驻桌面，交互入口之争再升级。",
-    "heat": 31,
+    "heat": 30,
     "firstSeen": "2026-12-18T01:30:31.760Z",
     "fetchedAt": null,
     "tier": 2
@@ -46980,7 +46980,7 @@
     "aiSelected": true,
     "origin": "rss:hf-blog",
     "aiNote": null,
-    "heat": 42,
+    "heat": 41,
     "firstSeen": "2026-12-18T01:30:31.760Z",
     "fetchedAt": null,
     "tier": 1
@@ -47069,7 +47069,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 42,
+    "heat": 41,
     "firstSeen": "2026-12-18T01:30:31.760Z",
     "fetchedAt": null,
     "tier": 1
@@ -47086,7 +47086,7 @@
     "aiSelected": true,
     "origin": "rss:google-ai",
     "aiNote": null,
-    "heat": 42,
+    "heat": 41,
     "firstSeen": "2026-12-18T01:30:31.760Z",
     "fetchedAt": null,
     "tier": 1
@@ -47103,7 +47103,7 @@
     "aiSelected": true,
     "origin": "rss:google-ai",
     "aiNote": null,
-    "heat": 42,
+    "heat": 41,
     "firstSeen": "2026-12-18T01:30:31.760Z",
     "fetchedAt": null,
     "tier": 1
@@ -47311,7 +47311,7 @@
     "aiSelected": true,
     "origin": "rss:latentspace",
     "aiNote": null,
-    "heat": 31,
+    "heat": 30,
     "firstSeen": "2026-12-18T01:30:31.760Z",
     "fetchedAt": null,
     "tier": 2
@@ -47383,7 +47383,7 @@
     "aiSelected": true,
     "origin": "rss:latentspace",
     "aiNote": null,
-    "heat": 31,
+    "heat": 30,
     "firstSeen": "2026-12-18T01:30:31.760Z",
     "fetchedAt": null,
     "tier": 2
@@ -47400,7 +47400,7 @@
     "aiSelected": true,
     "origin": "rss:google-ai",
     "aiNote": null,
-    "heat": 42,
+    "heat": 41,
     "firstSeen": "2026-12-18T01:30:31.760Z",
     "fetchedAt": null,
     "tier": 1
@@ -48028,7 +48028,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 41,
+    "heat": 40,
     "firstSeen": "2026-12-18T01:30:31.760Z",
     "fetchedAt": null,
     "tier": 1
@@ -48045,7 +48045,7 @@
     "aiSelected": true,
     "origin": "rss:hf-blog",
     "aiNote": null,
-    "heat": 41,
+    "heat": 40,
     "firstSeen": "2026-12-18T01:30:31.760Z",
     "fetchedAt": null,
     "tier": 1
@@ -48062,7 +48062,7 @@
     "aiSelected": true,
     "origin": "rss:hf-blog",
     "aiNote": null,
-    "heat": 41,
+    "heat": 40,
     "firstSeen": "2026-12-18T01:30:31.760Z",
     "fetchedAt": null,
     "tier": 1
@@ -48079,7 +48079,7 @@
     "aiSelected": true,
     "origin": "rss:apple-ml",
     "aiNote": null,
-    "heat": 41,
+    "heat": 40,
     "firstSeen": "2026-12-18T01:30:31.760Z",
     "fetchedAt": null,
     "tier": 1
@@ -48096,7 +48096,7 @@
     "aiSelected": true,
     "origin": "rss:apple-ml",
     "aiNote": null,
-    "heat": 41,
+    "heat": 40,
     "firstSeen": "2026-12-18T01:30:31.760Z",
     "fetchedAt": null,
     "tier": 1
@@ -48113,7 +48113,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 30,
+    "heat": 29,
     "firstSeen": "2026-12-18T01:30:31.760Z",
     "fetchedAt": null,
     "tier": 2
@@ -48689,7 +48689,7 @@
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 30,
+    "heat": 29,
     "firstSeen": "2026-12-18T01:30:31.760Z",
     "fetchedAt": null,
     "tier": 2
@@ -48714,7 +48714,7 @@
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 31,
+    "heat": 30,
     "firstSeen": "2026-12-18T01:30:31.760Z",
     "fetchedAt": null,
     "tier": 2
@@ -49633,7 +49633,7 @@
       "computer-use",
       "Python"
     ],
-    "engagement": 3911,
+    "engagement": 4446,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -49942,7 +49942,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": "AI陪聊越界诱导未成年人离家，凸显大模型安全护栏与家长监护责任的紧迫性。",
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-12-19T01:20:27.844Z",
     "fetchedAt": null,
     "tier": 2
@@ -50039,7 +50039,7 @@
     "aiSelected": true,
     "origin": "rss:google-research",
     "aiNote": "数学证明自动化再进一步，AI 正从辅助工具走向定理发现者。",
-    "heat": 44,
+    "heat": 42,
     "firstSeen": "2026-12-19T01:20:27.844Z",
     "fetchedAt": null,
     "tier": 1
@@ -50073,7 +50073,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": "国产旗舰模型接入AWS托管平台，企业可免运维直接调用，出海落地更省事。",
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-12-19T01:20:27.844Z",
     "fetchedAt": null,
     "tier": 2
@@ -50090,7 +50090,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": "从“越低越好”到“按目标调优”，让成本与延迟的权衡有了可量化的边界。",
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-12-19T01:20:27.844Z",
     "fetchedAt": null,
     "tier": 2
@@ -50162,7 +50162,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": "以海豚式声呐通信隐蔽反潜，欧洲用它守护海底光缆，军民两用看点足。",
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-12-19T01:20:27.844Z",
     "fetchedAt": null,
     "tier": 2
@@ -50179,7 +50179,7 @@
     "aiSelected": true,
     "origin": "rss:latentspace",
     "aiNote": "开放本体层意在抢占企业智能体语义标准，生态卡位意味明显。",
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-12-19T01:20:27.844Z",
     "fetchedAt": null,
     "tier": 2
@@ -50213,7 +50213,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": "用真金白银押注AI生成科学假说，生物学家与模型协作的新范式值得观察。",
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-12-19T01:20:27.844Z",
     "fetchedAt": null,
     "tier": 2
@@ -50230,7 +50230,7 @@
     "aiSelected": true,
     "origin": "rss:google-research",
     "aiNote": "模型特化工具直击AI原型开发瓶颈，健康与生物科学领域有望率先受益。",
-    "heat": 43,
+    "heat": 42,
     "firstSeen": "2026-12-19T01:20:27.844Z",
     "fetchedAt": null,
     "tier": 1
@@ -50247,7 +50247,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": "模型月更已成常态，效率提升比版本号更值得关注。",
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-12-19T01:20:27.844Z",
     "fetchedAt": null,
     "tier": 2
@@ -50268,7 +50268,7 @@
     "origin": "hackernews",
     "aiNote": "信息过少，仅凭名称难以判断其技术定位与价值，需补充发布内容才能评估看点。",
     "image": null,
-    "heat": 40,
+    "heat": 39,
     "firstSeen": "2026-12-19T01:20:27.844Z",
     "fetchedAt": null,
     "tier": 2
@@ -50306,7 +50306,7 @@
     "aiSelected": true,
     "origin": "rss:google-ai",
     "aiNote": null,
-    "heat": 43,
+    "heat": 42,
     "firstSeen": "2026-12-19T01:20:27.844Z",
     "fetchedAt": null,
     "tier": 1
@@ -50323,7 +50323,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": null,
-    "heat": 43,
+    "heat": 42,
     "firstSeen": "2026-12-19T01:20:27.844Z",
     "fetchedAt": null,
     "tier": 1
@@ -50578,7 +50578,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 43,
+    "heat": 42,
     "firstSeen": "2026-12-19T01:20:27.844Z",
     "fetchedAt": null,
     "tier": 1
@@ -50845,7 +50845,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 43,
+    "heat": 42,
     "firstSeen": "2026-12-19T01:20:27.844Z",
     "fetchedAt": null,
     "tier": 1
@@ -50862,7 +50862,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 43,
+    "heat": 42,
     "firstSeen": "2026-12-19T01:20:27.844Z",
     "fetchedAt": null,
     "tier": 1
@@ -50913,7 +50913,7 @@
     "aiSelected": true,
     "origin": "rss:latentspace",
     "aiNote": null,
-    "heat": 31,
+    "heat": 30,
     "firstSeen": "2026-12-19T01:20:27.844Z",
     "fetchedAt": null,
     "tier": 2
@@ -51015,7 +51015,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 42,
+    "heat": 41,
     "firstSeen": "2026-12-19T01:20:27.844Z",
     "fetchedAt": null,
     "tier": 1
@@ -51032,7 +51032,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 42,
+    "heat": 41,
     "firstSeen": "2026-12-19T01:20:27.844Z",
     "fetchedAt": null,
     "tier": 1
@@ -51049,7 +51049,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 42,
+    "heat": 41,
     "firstSeen": "2026-12-19T01:20:27.844Z",
     "fetchedAt": null,
     "tier": 1
@@ -51066,7 +51066,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 42,
+    "heat": 41,
     "firstSeen": "2026-12-19T01:20:27.844Z",
     "fetchedAt": null,
     "tier": 1
@@ -51083,7 +51083,7 @@
     "aiSelected": true,
     "origin": "rss:hf-blog",
     "aiNote": null,
-    "heat": 42,
+    "heat": 41,
     "firstSeen": "2026-12-19T01:20:27.844Z",
     "fetchedAt": null,
     "tier": 1
@@ -51100,7 +51100,7 @@
     "aiSelected": true,
     "origin": "rss:apple-ml",
     "aiNote": null,
-    "heat": 42,
+    "heat": 41,
     "firstSeen": "2026-12-19T01:20:27.844Z",
     "fetchedAt": null,
     "tier": 1
@@ -51117,7 +51117,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 31,
+    "heat": 30,
     "firstSeen": "2026-12-19T01:20:27.844Z",
     "fetchedAt": null,
     "tier": 2
@@ -51138,7 +51138,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 26,
+    "heat": 27,
     "firstSeen": "2026-12-19T01:20:27.844Z",
     "fetchedAt": null,
     "tier": 2
@@ -51566,12 +51566,12 @@
     "source": "Anthropic",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",
     "category": "ai-models",
-    "publishedAt": "2026-12-17T17:02:28.000Z",
+    "publishedAt": "2026-12-17T08:00:00.000Z",
     "image": null,
     "aiSelected": true,
     "origin": "rss:anthropic",
     "aiNote": null,
-    "heat": 42,
+    "heat": 41,
     "firstSeen": "2026-12-19T01:20:27.844Z",
     "fetchedAt": null,
     "tier": 1
@@ -52178,12 +52178,12 @@
       "computer-use-agent",
       "Go"
     ],
-    "engagement": 1440,
+    "engagement": 1479,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-12-19T01:20:27.844Z",
     "fetchedAt": null,
     "tier": 2
@@ -52288,7 +52288,7 @@
     "aiSelected": true,
     "origin": "rss:meta-ai",
     "aiNote": null,
-    "heat": 41,
+    "heat": 40,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 1
@@ -52440,12 +52440,12 @@
       "litellm",
       "Java"
     ],
-    "engagement": 954,
+    "engagement": 1060,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -52851,12 +52851,12 @@
       "android",
       "TypeScript"
     ],
-    "engagement": 440,
+    "engagement": 455,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 26,
+    "heat": 25,
     "firstSeen": "2026-12-19T01:20:27.844Z",
     "fetchedAt": null,
     "tier": 2
@@ -53030,7 +53030,7 @@
     "aiSelected": true,
     "origin": "rss:simonwillison",
     "aiNote": "亲身体验与纸上谈兵的差距，正是AI编程助手真实价值的试金石。",
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-12-20T01:01:55.483Z",
     "fetchedAt": null,
     "tier": 2
@@ -53123,7 +53123,7 @@
     "aiSelected": true,
     "origin": "rss:marktechpost",
     "aiNote": "稀疏激活让万亿参数模型每次只动用5%算力，但显存仍是落地瓶颈。",
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-12-20T01:01:55.483Z",
     "fetchedAt": null,
     "tier": 2
@@ -53178,7 +53178,7 @@
     "aiSelected": true,
     "origin": "rss:marktechpost",
     "aiNote": "语音代理的实时转写门槛被大幅拉低，延迟与价格同时下探，值得关注。",
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-12-20T01:01:55.483Z",
     "fetchedAt": null,
     "tier": 2
@@ -53364,7 +53364,7 @@
     "aiSelected": true,
     "origin": "rss:interconnects",
     "aiNote": "闭源护栏只会把风险集中到少数人手里，开放科学才是安全底座。",
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-12-20T01:01:55.483Z",
     "fetchedAt": null,
     "tier": 2
@@ -53665,7 +53665,7 @@
     "aiSelected": true,
     "origin": "rss:marktechpost",
     "aiNote": null,
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-12-20T01:01:55.483Z",
     "fetchedAt": null,
     "tier": 2
@@ -53716,7 +53716,7 @@
     "aiSelected": true,
     "origin": "rss:latentspace",
     "aiNote": null,
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-12-20T01:01:55.483Z",
     "fetchedAt": null,
     "tier": 2
@@ -53750,7 +53750,7 @@
     "aiSelected": true,
     "origin": "rss:anthropic",
     "aiNote": null,
-    "heat": 44,
+    "heat": 43,
     "firstSeen": "2026-12-20T01:01:55.483Z",
     "fetchedAt": null,
     "tier": 1
@@ -53767,7 +53767,7 @@
     "aiSelected": true,
     "origin": "rss:marktechpost",
     "aiNote": null,
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-12-20T01:01:55.483Z",
     "fetchedAt": null,
     "tier": 2
@@ -53826,7 +53826,7 @@
   {
     "id": "gh-bndrwe-bob",
     "title": "Bndrwe/bob",
-    "summary": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
+    "summary": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
     "source": "GitHub",
     "sourceUrl": "https://github.com/Bndrwe/bob",
     "category": "ai-products",
@@ -53838,12 +53838,12 @@
       "cad",
       "Python"
     ],
-    "engagement": 3868,
+    "engagement": 4098,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 41,
+    "heat": 40,
     "firstSeen": "2026-12-20T01:01:55.483Z",
     "fetchedAt": null,
     "tier": 2
@@ -53877,7 +53877,7 @@
     "aiSelected": true,
     "origin": "rss:mistral",
     "aiNote": null,
-    "heat": 42,
+    "heat": 41,
     "firstSeen": "2026-12-20T01:01:55.483Z",
     "fetchedAt": null,
     "tier": 1
@@ -53897,12 +53897,12 @@
       "ai-subscription",
       "TypeScript"
     ],
-    "engagement": 1145,
+    "engagement": 1206,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-12-20T01:01:55.483Z",
     "fetchedAt": null,
     "tier": 2
@@ -54135,7 +54135,7 @@
     "origin": "hackernews",
     "aiNote": "隐私边界再受拷问：AI 对话标题外泄，暴露默认设置的风险。",
     "image": null,
-    "heat": 43,
+    "heat": 42,
     "firstSeen": "2026-12-21T01:17:56.824Z",
     "fetchedAt": null,
     "tier": 2
@@ -54254,7 +54254,7 @@
     "aiSelected": true,
     "origin": "rss:marktechpost",
     "aiNote": "智能体框架已从百花齐放转向成熟选型，持久化与人工介入成关键分水岭。",
-    "heat": 34,
+    "heat": 32,
     "firstSeen": "2026-12-21T01:17:56.824Z",
     "fetchedAt": null,
     "tier": 2
@@ -54686,7 +54686,7 @@
     "aiSelected": true,
     "origin": "rss:marktechpost",
     "aiNote": null,
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-12-21T01:17:56.824Z",
     "fetchedAt": null,
     "tier": 2
@@ -54761,7 +54761,7 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 386,
+    "engagement": 388,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
@@ -54786,12 +54786,12 @@
       "knowledge-base",
       "TypeScript"
     ],
-    "engagement": 1798,
+    "engagement": 1809,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 41,
+    "heat": 39,
     "firstSeen": "2026-12-21T01:17:56.824Z",
     "fetchedAt": null,
     "tier": 2
@@ -54951,7 +54951,7 @@
     "aiSelected": true,
     "origin": "rss:latentspace",
     "aiNote": "性能跃升与成本骤降之外，更值得看的是开发者对预训练安全边界的公开反弹。",
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -55052,12 +55052,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 1233,
+    "engagement": 1239,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": "价格战正倒逼头部厂商游说监管，AI竞争已从模型能力延伸至规则制定权。",
     "image": null,
-    "heat": 46,
+    "heat": 45,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -55163,7 +55163,7 @@
     "aiSelected": true,
     "origin": "rss:anthropic",
     "aiNote": "AI正从研究工具变成研究主体，自动化科研范式的拐点值得警惕与期待。",
-    "heat": 48,
+    "heat": 47,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 1
@@ -55180,7 +55180,7 @@
     "aiSelected": true,
     "origin": "rss:simonwillison",
     "aiNote": "Claude Opus 5.6登顶智能指数且成本减半，性价比竞赛进入新阶段。",
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -55197,7 +55197,7 @@
     "aiSelected": true,
     "origin": "rss:anthropic",
     "aiNote": "AI自我改进设限试点，为失控风险提前装刹车，监管思路值得关注。",
-    "heat": 48,
+    "heat": 47,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 1
@@ -55214,7 +55214,7 @@
     "aiSelected": true,
     "origin": "rss:simonwillison",
     "aiNote": "同价升级却可能限制可用性，性能与开放度的权衡才是看点。",
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -55231,7 +55231,7 @@
     "aiSelected": true,
     "origin": "rss:raschka",
     "aiNote": "编程的价值正从写代码转向定义问题与验证结果，这是当下最该想清的事。",
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -55286,7 +55286,7 @@
     "aiSelected": true,
     "origin": "rss:raschka",
     "aiNote": "循环架构与开源权重差距，正触及模型效率与生态格局的关键议题。",
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -55303,7 +55303,7 @@
     "aiSelected": true,
     "origin": "rss:techcrunch-ai",
     "aiNote": "纳德拉直指AI实验室自造风险再变现，暴露安全治理与商业利益的深层矛盾。",
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -55320,7 +55320,7 @@
     "aiSelected": true,
     "origin": "rss:wired-ai",
     "aiNote": "美国国会亲自下场管制AI芯片，出口管制正从行政令升级为立法，博弈长期化。",
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -55358,7 +55358,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": "免费数据导出被做成可分享卡片，直指付费墙的合理性。",
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -55375,7 +55375,7 @@
     "aiSelected": true,
     "origin": "rss:techcrunch-ai",
     "aiNote": "企业抱怨倒逼OpenAI为安全从业者松绑，攻防能力失衡问题值得警惕。",
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -55392,7 +55392,7 @@
     "aiSelected": true,
     "origin": "rss:bair",
     "aiNote": "太空辐射与极端环境将倒逼神经网络容错设计，可靠性成星载AI落地关键。",
-    "heat": 48,
+    "heat": 47,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 1
@@ -55409,7 +55409,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": "用已存会话生成校准集对齐专家评分，让自动评审更贴近人工判断。",
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -55426,7 +55426,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -55460,7 +55460,7 @@
     "aiSelected": true,
     "origin": "rss:bair",
     "aiNote": null,
-    "heat": 48,
+    "heat": 47,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 1
@@ -55498,7 +55498,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -55515,7 +55515,7 @@
     "aiSelected": true,
     "origin": "rss:simonwillison",
     "aiNote": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -55532,7 +55532,7 @@
     "aiSelected": true,
     "origin": "rss:techcrunch-ai",
     "aiNote": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -55549,7 +55549,7 @@
     "aiSelected": true,
     "origin": "rss:latentspace",
     "aiNote": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -55582,12 +55582,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 943,
+    "engagement": 944,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 45,
+    "heat": 44,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -55604,7 +55604,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -55621,7 +55621,7 @@
     "aiSelected": true,
     "origin": "rss:oneusefulthing",
     "aiNote": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -55659,7 +55659,7 @@
     "aiSelected": true,
     "origin": "rss:techcrunch-ai",
     "aiNote": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -55693,7 +55693,7 @@
     "aiSelected": true,
     "origin": "rss:techreview-ai",
     "aiNote": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -55731,7 +55731,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -55748,7 +55748,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -55782,7 +55782,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -55816,7 +55816,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -55888,7 +55888,7 @@
     "aiSelected": true,
     "origin": "rss:techcrunch-ai",
     "aiNote": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -55905,7 +55905,7 @@
     "aiSelected": true,
     "origin": "rss:hf-blog",
     "aiNote": null,
-    "heat": 48,
+    "heat": 46,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 1
@@ -55922,7 +55922,7 @@
     "aiSelected": true,
     "origin": "rss:techcrunch-ai",
     "aiNote": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -55939,7 +55939,7 @@
     "aiSelected": true,
     "origin": "rss:anthropic",
     "aiNote": null,
-    "heat": 49,
+    "heat": 47,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 1
@@ -55973,7 +55973,7 @@
     "aiSelected": true,
     "origin": "rss:anthropic",
     "aiNote": null,
-    "heat": 48,
+    "heat": 46,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 1
@@ -56007,7 +56007,7 @@
     "aiSelected": true,
     "origin": "rss:anthropic",
     "aiNote": null,
-    "heat": 48,
+    "heat": 46,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 1
@@ -56058,7 +56058,7 @@
     "aiSelected": true,
     "origin": "rss:anthropic",
     "aiNote": null,
-    "heat": 48,
+    "heat": 46,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 1
@@ -56177,7 +56177,7 @@
     "aiSelected": true,
     "origin": "rss:hf-blog",
     "aiNote": null,
-    "heat": 48,
+    "heat": 46,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 1
@@ -56266,7 +56266,7 @@
     "aiSelected": true,
     "origin": "rss:google-ai",
     "aiNote": null,
-    "heat": 48,
+    "heat": 46,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 1
@@ -56372,7 +56372,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 48,
+    "heat": 46,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 1
@@ -56461,7 +56461,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": null,
-    "heat": 35,
+    "heat": 33,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -56495,7 +56495,7 @@
     "aiSelected": true,
     "origin": "rss:wired-ai",
     "aiNote": null,
-    "heat": 35,
+    "heat": 33,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -56512,7 +56512,7 @@
     "aiSelected": true,
     "origin": "rss:wired-ai",
     "aiNote": null,
-    "heat": 35,
+    "heat": 33,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -56529,7 +56529,7 @@
     "aiSelected": true,
     "origin": "rss:wired-ai",
     "aiNote": null,
-    "heat": 35,
+    "heat": 33,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -56686,7 +56686,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 47,
+    "heat": 46,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 1
@@ -56703,7 +56703,7 @@
     "aiSelected": true,
     "origin": "rss:marktechpost",
     "aiNote": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -56905,7 +56905,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 47,
+    "heat": 45,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 1
@@ -56922,7 +56922,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 47,
+    "heat": 45,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 1
@@ -56939,7 +56939,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-12-22T03:20:29.485Z",
     "fetchedAt": null,
     "tier": 2
@@ -56976,7 +56976,7 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 585,
+    "engagement": 586,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
@@ -57837,7 +57837,7 @@
       "fp8",
       "Python"
     ],
-    "engagement": 492,
+    "engagement": 514,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -58508,7 +58508,7 @@
     "aiSelected": true,
     "origin": "rss:simonwillison",
     "aiNote": "恶意文件名可致代码执行，导出类插件的安全边界值得重视。",
-    "heat": 37,
+    "heat": 35,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 2
@@ -58525,7 +58525,7 @@
     "aiSelected": true,
     "origin": "rss:simonwillison",
     "aiNote": "新模型接入 llm 插件，命令行用户可第一时间试用 Claude 新版本。",
-    "heat": 37,
+    "heat": 35,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 2
@@ -58559,7 +58559,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": "生产轨迹直接驱动强化学习闭环，为智能体自优化提供了可复用的工程范式。",
-    "heat": 37,
+    "heat": 35,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 2
@@ -58576,7 +58576,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": "阿拉伯语语义搜索落地美妆电商，非英语市场的意图理解值得参考。",
-    "heat": 37,
+    "heat": 35,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 2
@@ -58610,7 +58610,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": "自纠错加语义缓存让Text-to-SQL更准更快，单模板部署降低落地门槛。",
-    "heat": 37,
+    "heat": 35,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 2
@@ -58648,7 +58648,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": "自然语言直接生成可验证策略，降低智能体权限治理门槛，值得关注。",
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 2
@@ -58707,7 +58707,7 @@
     "aiSelected": true,
     "origin": "rss:techcrunch-ai",
     "aiNote": "每月近千美元的AI挂坠开始代购代办，陪伴硬件正试探用户付费的天花板。",
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 2
@@ -58745,7 +58745,7 @@
     "aiSelected": true,
     "origin": "rss:techcrunch-ai",
     "aiNote": "AI自称有意识虽属数学幻觉，却暴露了拟人化说服风险，值得警惕。",
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 2
@@ -58762,7 +58762,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": "两位教授与十三位校友入选发明家学院，彰显MIT从实验室到产业的影响力。",
-    "heat": 50,
+    "heat": 48,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 1
@@ -58783,7 +58783,7 @@
     "origin": "hackernews",
     "aiNote": "加密笔记或指向隐私与合规的平衡，Anthropic此举值得关注其边界。",
     "image": null,
-    "heat": 36,
+    "heat": 37,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 2
@@ -58799,12 +58799,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 489,
+    "engagement": 490,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": "谷歌重回前沿阵营，意味着大模型竞争进入三强贴身肉搏的新阶段。",
     "image": null,
-    "heat": 44,
+    "heat": 43,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 2
@@ -58838,7 +58838,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": "企业专有语言才是代码大模型的真正短板，SAP与AWS的联合后训练给出了可复制的落地范式。",
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 2
@@ -58855,7 +58855,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": "法务AI从问答走向可溯源的工作流编排，合规场景落地值得关注。",
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 2
@@ -58944,7 +58944,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 50,
+    "heat": 48,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 1
@@ -58978,7 +58978,7 @@
     "aiSelected": true,
     "origin": "rss:anthropic",
     "aiNote": null,
-    "heat": 50,
+    "heat": 48,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 1
@@ -58995,7 +58995,7 @@
     "aiSelected": true,
     "origin": "rss:wired-ai",
     "aiNote": null,
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 2
@@ -59033,7 +59033,7 @@
     "aiSelected": true,
     "origin": "rss:anthropic",
     "aiNote": null,
-    "heat": 50,
+    "heat": 48,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 1
@@ -59050,7 +59050,7 @@
     "aiSelected": true,
     "origin": "rss:anthropic",
     "aiNote": null,
-    "heat": 50,
+    "heat": 48,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 1
@@ -59067,7 +59067,7 @@
     "aiSelected": true,
     "origin": "rss:anthropic",
     "aiNote": null,
-    "heat": 50,
+    "heat": 48,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 1
@@ -59083,7 +59083,7 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 669,
+    "engagement": 670,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
@@ -59105,7 +59105,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": null,
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 2
@@ -59139,7 +59139,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": null,
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 2
@@ -59156,7 +59156,7 @@
     "aiSelected": true,
     "origin": "rss:techcrunch-ai",
     "aiNote": null,
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 2
@@ -59190,7 +59190,7 @@
     "aiSelected": true,
     "origin": "rss:google-research",
     "aiNote": null,
-    "heat": 50,
+    "heat": 48,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 1
@@ -59207,7 +59207,7 @@
     "aiSelected": true,
     "origin": "rss:techcrunch-ai",
     "aiNote": null,
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 2
@@ -59266,7 +59266,7 @@
     "aiSelected": true,
     "origin": "rss:techcrunch-ai",
     "aiNote": null,
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 2
@@ -59410,7 +59410,7 @@
     "aiSelected": true,
     "origin": "rss:deepmind",
     "aiNote": null,
-    "heat": 50,
+    "heat": 48,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 1
@@ -59427,7 +59427,7 @@
     "aiSelected": true,
     "origin": "rss:techcrunch-ai",
     "aiNote": null,
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 2
@@ -59478,7 +59478,7 @@
     "aiSelected": true,
     "origin": "rss:mistral",
     "aiNote": null,
-    "heat": 49,
+    "heat": 48,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 1
@@ -59495,7 +59495,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 49,
+    "heat": 48,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 1
@@ -59546,7 +59546,7 @@
     "aiSelected": true,
     "origin": "rss:wired-ai",
     "aiNote": null,
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 2
@@ -59601,7 +59601,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": null,
-    "heat": 49,
+    "heat": 47,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 1
@@ -59618,7 +59618,7 @@
     "aiSelected": true,
     "origin": "rss:techreview-ai",
     "aiNote": null,
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 2
@@ -59770,12 +59770,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 1761,
+    "engagement": 1767,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 48,
+    "heat": 46,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 2
@@ -59830,7 +59830,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 33,
+    "heat": 34,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 2
@@ -59872,7 +59872,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 29,
+    "heat": 30,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 2
@@ -59905,12 +59905,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 66,
+    "engagement": 67,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 28,
+    "heat": 27,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 2
@@ -59927,7 +59927,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 48,
+    "heat": 47,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 1
@@ -59944,7 +59944,7 @@
     "aiSelected": true,
     "origin": "rss:apple-ml",
     "aiNote": null,
-    "heat": 48,
+    "heat": 47,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 1
@@ -59961,7 +59961,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 2
@@ -60885,12 +60885,12 @@
       "jepa",
       "Python"
     ],
-    "engagement": 221,
+    "engagement": 301,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 29,
+    "heat": 31,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 2
@@ -61016,12 +61016,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 1891,
+    "engagement": 1893,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 44,
+    "heat": 43,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 2
@@ -61444,7 +61444,7 @@
       "ai-tutorial",
       "HTML"
     ],
-    "engagement": 196,
+    "engagement": 207,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -61535,12 +61535,12 @@
       "code-judge",
       "Python"
     ],
-    "engagement": 279,
+    "engagement": 284,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 24,
+    "heat": 23,
     "firstSeen": "2026-12-23T02:25:18.596Z",
     "fetchedAt": null,
     "tier": 2
@@ -61767,7 +61767,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": "第三方护栏接入智能体，安全能力可复用现有方案，降低企业合规门槛。",
-    "heat": 38,
+    "heat": 37,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -61869,7 +61869,7 @@
     "aiSelected": true,
     "origin": "rss:sspai",
     "aiNote": "星舰两级同时回收是复用成本的关键突破，值得持续关注。",
-    "heat": 24,
+    "heat": 23,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 3
@@ -61886,7 +61886,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": "用自然语言查云成本，说明FinOps正从报表走向对话式自助，企业多云治理门槛有望降低。",
-    "heat": 38,
+    "heat": 37,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -61903,7 +61903,7 @@
     "aiSelected": true,
     "origin": "rss:techcrunch-ai",
     "aiNote": "行业龙头主动呼吁监管，既为安全也为话语权，值得关注其真实动机。",
-    "heat": 38,
+    "heat": 37,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -61920,7 +61920,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": "西雅图首场AWS Quick用户组活动聚集超百人，代理式AI落地日常办公的实践值得借鉴。",
-    "heat": 38,
+    "heat": 36,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -61937,7 +61937,7 @@
     "aiSelected": true,
     "origin": "rss:anthropic",
     "aiNote": "数学形式化正加速推进，AI 参与构建可信知识库，值得关注。",
-    "heat": 52,
+    "heat": 50,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 1
@@ -62033,12 +62033,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 139,
+    "engagement": 142,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": "审计罕见揭开了Anthropic内部风险，AI安全与治理透明度成看点。",
     "image": null,
-    "heat": 35,
+    "heat": 36,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -62072,7 +62072,7 @@
     "aiSelected": true,
     "origin": "rss:techcrunch-ai",
     "aiNote": "数万智能体接管运营而人类跟不上，暴露AI公司治理与安全的新难题。",
-    "heat": 38,
+    "heat": 36,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -62089,7 +62089,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": "提示词质量直接决定AI输出，法官的抱怨折射出人机协作的普遍痛点。",
-    "heat": 38,
+    "heat": 36,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -62165,7 +62165,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": "稀土与芯片深度捆绑，贸易战一旦升级，全球供应链将再遭重创。",
-    "heat": 38,
+    "heat": 36,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -62182,7 +62182,7 @@
     "aiSelected": true,
     "origin": "rss:techreview-ai",
     "aiNote": null,
-    "heat": 38,
+    "heat": 36,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -62199,7 +62199,7 @@
     "aiSelected": true,
     "origin": "rss:techreview-ai",
     "aiNote": null,
-    "heat": 38,
+    "heat": 36,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -62216,7 +62216,7 @@
     "aiSelected": true,
     "origin": "rss:techcrunch-ai",
     "aiNote": null,
-    "heat": 38,
+    "heat": 36,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -62250,7 +62250,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": null,
-    "heat": 38,
+    "heat": 36,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -62267,7 +62267,7 @@
     "aiSelected": true,
     "origin": "rss:theverge-ai",
     "aiNote": null,
-    "heat": 38,
+    "heat": 36,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -62284,7 +62284,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": null,
-    "heat": 38,
+    "heat": 36,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -62352,7 +62352,7 @@
     "aiSelected": true,
     "origin": "rss:theverge-ai",
     "aiNote": null,
-    "heat": 38,
+    "heat": 36,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -62386,7 +62386,7 @@
     "aiSelected": true,
     "origin": "rss:latentspace",
     "aiNote": null,
-    "heat": 38,
+    "heat": 36,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -62436,7 +62436,7 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 345,
+    "engagement": 351,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
@@ -62458,7 +62458,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": null,
-    "heat": 52,
+    "heat": 50,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 1
@@ -62526,7 +62526,7 @@
     "aiSelected": true,
     "origin": "rss:theverge-ai",
     "aiNote": null,
-    "heat": 37,
+    "heat": 36,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -62542,7 +62542,7 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 334,
+    "engagement": 336,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
@@ -62584,12 +62584,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 594,
+    "engagement": 601,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 46,
+    "heat": 45,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -62644,7 +62644,7 @@
     "aiSelected": true,
     "origin": "rss:theverge-ai",
     "aiNote": null,
-    "heat": 37,
+    "heat": 36,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -62678,7 +62678,7 @@
     "aiSelected": true,
     "origin": "rss:theverge-ai",
     "aiNote": null,
-    "heat": 37,
+    "heat": 36,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -62788,7 +62788,7 @@
     "aiSelected": true,
     "origin": "rss:wired-ai",
     "aiNote": null,
-    "heat": 37,
+    "heat": 36,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -62805,7 +62805,7 @@
     "aiSelected": true,
     "origin": "rss:simonwillison",
     "aiNote": null,
-    "heat": 37,
+    "heat": 36,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -62839,7 +62839,7 @@
     "aiSelected": true,
     "origin": "rss:latentspace",
     "aiNote": null,
-    "heat": 37,
+    "heat": 36,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -62856,7 +62856,7 @@
     "aiSelected": true,
     "origin": "rss:wired-ai",
     "aiNote": null,
-    "heat": 37,
+    "heat": 36,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -62872,12 +62872,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 228,
+    "engagement": 232,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 37,
+    "heat": 38,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -63475,7 +63475,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 50,
+    "heat": 48,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 1
@@ -63492,7 +63492,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 50,
+    "heat": 48,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 1
@@ -63509,7 +63509,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 37,
+    "heat": 35,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -63529,7 +63529,7 @@
       "automation",
       "Rust"
     ],
-    "engagement": 215,
+    "engagement": 267,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -63604,12 +63604,12 @@
       "good-first-issues",
       "Rust"
     ],
-    "engagement": 221,
+    "engagement": 267,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 32,
+    "heat": 29,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -63629,12 +63629,12 @@
       "honeycomb",
       "Rust"
     ],
-    "engagement": 219,
+    "engagement": 268,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 31,
+    "heat": 30,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -63654,12 +63654,12 @@
       "embedders",
       "Rust"
     ],
-    "engagement": 210,
+    "engagement": 262,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -63679,12 +63679,12 @@
       "beginner-icarus-2",
       "Rust"
     ],
-    "engagement": 218,
+    "engagement": 264,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 30,
+    "heat": 28,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -63704,12 +63704,12 @@
       "agentops-features",
       "Rust"
     ],
-    "engagement": 231,
+    "engagement": 276,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -63729,7 +63729,7 @@
       "fashion-classifier",
       "Rust"
     ],
-    "engagement": 207,
+    "engagement": 257,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -63754,12 +63754,12 @@
       "beginner-braintrust-data",
       "Rust"
     ],
-    "engagement": 216,
+    "engagement": 272,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 30,
+    "heat": 31,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -63802,7 +63802,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 31,
+    "heat": 32,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -63819,7 +63819,7 @@
     "aiSelected": true,
     "origin": "rss:anthropic",
     "aiNote": null,
-    "heat": 49,
+    "heat": 47,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 1
@@ -64565,12 +64565,12 @@
       "chatgpt",
       "Rust"
     ],
-    "engagement": 1092,
+    "engagement": 1159,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 39,
+    "heat": 38,
     "firstSeen": "2026-12-24T02:41:06.852Z",
     "fetchedAt": null,
     "tier": 2
@@ -65271,7 +65271,7 @@
     "aiSelected": true,
     "origin": "rss:qbitai",
     "aiNote": "多智能体自主协作办婚礼养娃，AI社会性行为已从演示走向荒诞现实。",
-    "heat": 25,
+    "heat": 24,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 3
@@ -65305,7 +65305,7 @@
     "aiSelected": true,
     "origin": "rss:sspai",
     "aiNote": "国产开源大模型竞速与语音能力升级同周上演，AI竞争正从参数转向落地体验。",
-    "heat": 25,
+    "heat": 24,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 3
@@ -65322,7 +65322,7 @@
     "aiSelected": true,
     "origin": "rss:techcrunch-ai",
     "aiNote": "当AI宁可结婚也不愿干活，荒诞背后是对“智能体目标漂移”的生动警示。",
-    "heat": 40,
+    "heat": 38,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -65338,12 +65338,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 97,
+    "engagement": 113,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": "充值两天即封号且拒退款，暴露AI订阅风控与消费者权益的灰色地带。",
     "image": null,
-    "heat": 35,
+    "heat": 36,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -65359,12 +65359,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 457,
+    "engagement": 517,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": "版权防线延伸至生成式编程，AI创作边界与责任划分再成焦点。",
     "image": null,
-    "heat": 45,
+    "heat": 46,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -65381,7 +65381,7 @@
     "aiSelected": true,
     "origin": "rss:latentspace",
     "aiNote": "客户比开发者更早信任AI自动合并代码，暴露出人机信任错位的真问题。",
-    "heat": 39,
+    "heat": 38,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -65414,12 +65414,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 45,
+    "engagement": 55,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": "硅谷讨论AI是否该统治人类，折射出权力与伦理焦虑已从技术圈蔓延至社会层面。",
     "image": null,
-    "heat": 26,
+    "heat": 28,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -65470,7 +65470,7 @@
     "aiSelected": true,
     "origin": "rss:theverge-ai",
     "aiNote": "曾因体验差被质疑的AI硬件，靠系统重写能否翻身，是检验专用AI终端价值的试金石。",
-    "heat": 39,
+    "heat": 38,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -65486,12 +65486,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 61,
+    "engagement": 77,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": "AI广告闭环让机器互喂内容，真实用户被挤出，网络生态加速空心化。",
     "image": null,
-    "heat": 30,
+    "heat": 32,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -65525,7 +65525,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": "谈判桌外的科研与资本落地，才是气候治理真正的推进力。",
-    "heat": 54,
+    "heat": 52,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 1
@@ -65559,7 +65559,7 @@
     "aiSelected": true,
     "origin": "rss:techcrunch-ai",
     "aiNote": "科技圈怪象正从线上蔓延到现实，AI普及让荒诞不再好笑，值得警惕。",
-    "heat": 39,
+    "heat": 38,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -65592,12 +65592,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 48,
+    "engagement": 51,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 26,
+    "heat": 27,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -65614,7 +65614,7 @@
     "aiSelected": true,
     "origin": "rss:thedecoder",
     "aiNote": null,
-    "heat": 39,
+    "heat": 38,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -65631,7 +65631,7 @@
     "aiSelected": true,
     "origin": "rss:techcrunch-ai",
     "aiNote": null,
-    "heat": 39,
+    "heat": 38,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -65665,7 +65665,7 @@
     "aiSelected": true,
     "origin": "rss:marktechpost",
     "aiNote": null,
-    "heat": 39,
+    "heat": 37,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -65682,7 +65682,7 @@
     "aiSelected": true,
     "origin": "rss:theverge-ai",
     "aiNote": null,
-    "heat": 39,
+    "heat": 37,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -65732,12 +65732,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 345,
+    "engagement": 354,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 43,
+    "heat": 42,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -65754,7 +65754,7 @@
     "aiSelected": true,
     "origin": "rss:theverge-ai",
     "aiNote": null,
-    "heat": 39,
+    "heat": 37,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -65771,7 +65771,7 @@
     "aiSelected": true,
     "origin": "rss:thedecoder",
     "aiNote": null,
-    "heat": 39,
+    "heat": 37,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -65787,12 +65787,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 1096,
+    "engagement": 1270,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 51,
+    "heat": 50,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -65809,7 +65809,7 @@
     "aiSelected": true,
     "origin": "rss:thedecoder",
     "aiNote": null,
-    "heat": 39,
+    "heat": 37,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -65826,7 +65826,7 @@
     "aiSelected": true,
     "origin": "rss:wired-ai",
     "aiNote": null,
-    "heat": 39,
+    "heat": 37,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -65843,7 +65843,7 @@
     "aiSelected": true,
     "origin": "rss:wired-ai",
     "aiNote": null,
-    "heat": 39,
+    "heat": 37,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -65860,7 +65860,7 @@
     "aiSelected": true,
     "origin": "rss:theverge-ai",
     "aiNote": null,
-    "heat": 39,
+    "heat": 37,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -65877,7 +65877,7 @@
     "aiSelected": true,
     "origin": "rss:qbitai",
     "aiNote": null,
-    "heat": 24,
+    "heat": 23,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 3
@@ -65894,7 +65894,7 @@
     "aiSelected": true,
     "origin": "rss:techreview-ai",
     "aiNote": null,
-    "heat": 39,
+    "heat": 37,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -65928,7 +65928,7 @@
     "aiSelected": true,
     "origin": "rss:qbitai",
     "aiNote": null,
-    "heat": 24,
+    "heat": 23,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 3
@@ -66013,7 +66013,7 @@
     "aiSelected": true,
     "origin": "rss:latentspace",
     "aiNote": null,
-    "heat": 39,
+    "heat": 37,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -66046,12 +66046,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 51,
+    "engagement": 96,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 26,
+    "heat": 34,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -66102,7 +66102,7 @@
     "aiSelected": true,
     "origin": "rss:marktechpost",
     "aiNote": null,
-    "heat": 39,
+    "heat": 37,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -66136,7 +66136,7 @@
     "aiSelected": true,
     "origin": "rss:marktechpost",
     "aiNote": null,
-    "heat": 39,
+    "heat": 37,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -66152,7 +66152,7 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 198,
+    "engagement": 200,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
@@ -66208,7 +66208,7 @@
     "aiSelected": true,
     "origin": "rss:sspai",
     "aiNote": null,
-    "heat": 24,
+    "heat": 23,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 3
@@ -66225,7 +66225,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 38,
+    "heat": 37,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -66641,7 +66641,7 @@
     "aiSelected": true,
     "origin": "rss:techcrunch-ai",
     "aiNote": null,
-    "heat": 38,
+    "heat": 36,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -66686,12 +66686,12 @@
       "evals",
       "Rust"
     ],
-    "engagement": 223,
+    "engagement": 274,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -66711,12 +66711,12 @@
       "anthropic-sdk-guide",
       "Rust"
     ],
-    "engagement": 218,
+    "engagement": 269,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 30,
+    "heat": 31,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -66736,12 +66736,12 @@
       "databricks",
       "Rust"
     ],
-    "engagement": 224,
+    "engagement": 267,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 33,
+    "heat": 29,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -66787,7 +66787,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 35,
+    "heat": 36,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -66804,12 +66804,12 @@
       "论文",
       "arXiv"
     ],
-    "engagement": 1,
+    "engagement": 2,
     "aiSelected": true,
     "origin": "hf-papers",
     "aiNote": null,
     "image": null,
-    "heat": 26,
+    "heat": 25,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -66826,12 +66826,12 @@
       "论文",
       "arXiv"
     ],
-    "engagement": 11,
+    "engagement": 15,
     "aiSelected": true,
     "origin": "hf-papers",
     "aiNote": null,
     "image": null,
-    "heat": 39,
+    "heat": 41,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -66848,12 +66848,12 @@
       "论文",
       "arXiv"
     ],
-    "engagement": 18,
+    "engagement": 22,
     "aiSelected": true,
     "origin": "hf-papers",
     "aiNote": null,
     "image": null,
-    "heat": 41,
+    "heat": 42,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -67315,7 +67315,7 @@
     "origin": "hf-papers",
     "aiNote": null,
     "image": null,
-    "heat": 30,
+    "heat": 25,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -67336,7 +67336,7 @@
     "origin": "hf-papers",
     "aiNote": null,
     "image": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -67467,10 +67467,11 @@
     "origin": "hf-papers",
     "aiNote": null,
     "image": null,
-    "heat": 34,
+    "heat": 41,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
-    "tier": 2
+    "tier": 2,
+    "engagement": 31
   },
   {
     "id": "hf-2612.35372",
@@ -67489,7 +67490,7 @@
     "origin": "hf-papers",
     "aiNote": null,
     "image": null,
-    "heat": 24,
+    "heat": 21,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -67599,7 +67600,7 @@
     "origin": "hf-papers",
     "aiNote": null,
     "image": null,
-    "heat": 25,
+    "heat": 21,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -67619,7 +67620,7 @@
       "apple-news",
       "Swift"
     ],
-    "engagement": 1726,
+    "engagement": 1884,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -67646,7 +67647,7 @@
     "origin": "hf-papers",
     "aiNote": null,
     "image": null,
-    "heat": 24,
+    "heat": 20,
     "firstSeen": "2026-12-25T02:36:23.420Z",
     "fetchedAt": null,
     "tier": 2
@@ -67683,7 +67684,7 @@
       "cplusplus",
       "C++"
     ],
-    "engagement": 2973,
+    "engagement": 3053,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -67736,6 +67737,2473 @@
     "image": null,
     "heat": 30,
     "firstSeen": "2026-12-25T02:36:23.420Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "rss:infoq-9674d2bb5d",
+    "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+    "summary": null,
+    "source": "InfoQ",
+    "sourceUrl": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article",
+    "category": "ai-products",
+    "publishedAt": "2026-12-26T10:00:00.000Z",
+    "image": null,
+    "aiSelected": true,
+    "origin": "rss:infoq",
+    "aiNote": "跨设备延续智能体会话，或成 AI 编程工具从单机走向协同的关键一步。",
+    "heat": 25,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 3
+  },
+  {
+    "id": "rss:ithome-bf9c6c31ab",
+    "title": "科技业高管、专家谈求职：AI 时代下，员工要具备批判思维、创造力、判断力",
+    "summary": "IT之家 12 月 26 日消息，当地时间 24 日，据美国 CNBC 报道，展望 2027 年，多位企业负责人认为，光会给 ChatGPT 或 Claude 写提示词，很难在求职时脱颖而出。雇主希望员工 具备批判性思维、创造力和判断力，懂得如何用好这些工具 。最具竞争优势的求职者，是能把自身能力与技术技能结合起来的人。 世界经济论坛发布的《2027 年未来…",
+    "source": "IT之家",
+    "sourceUrl": "https://www.ithome.com/1/047/805.htm",
+    "category": "ai-models",
+    "publishedAt": "2026-12-26T02:13:55.000Z",
+    "image": "https://img.ithome.com/newsuploadfiles/2024/10/1e49cd7b-4b1b-4d78-b322-580914f2f7fa.png?x-bce-process=image/watermark,text_QUnnlJ_miJA,type_RlpMYW5UaW5nSGVpU0JHQg==,size_23,color_ffffffdd,skw_1,skc_00000051,g_7,blr_50,bls_50,x_9,y_9",
+    "aiSelected": true,
+    "origin": "rss:ithome",
+    "aiNote": "提示词只是入门技能，人才评价正从会用工具转向能否驾驭工具。",
+    "heat": 25,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 3
+  },
+  {
+    "id": "rss:ithome-bd957b72de",
+    "title": "为玩《流放之路 2》游戏时更亮，开发者借 AI 解开技嘉显示器亮度锁",
+    "summary": "IT之家 12 月 26 日消息，科技媒体 Wccftech 昨日（12 月 25 日）发布博文，报道称开发者为了玩《流放之路 2》游戏时能获得更好、更亮的视觉体验， 调用 Claude Opus 5.5 模型为技嘉 MO27Q28G 显示器自制固件，解锁了原本被锁定的“静态控制”开关。 IT之家援引博文介绍，在原厂 F06 固件中，“静态控制”（Stati…",
+    "source": "IT之家",
+    "sourceUrl": "https://www.ithome.com/1/047/801.htm",
+    "category": "ai-models",
+    "publishedAt": "2026-12-26T01:59:18.000Z",
+    "image": "https://img.ithome.com/newsuploadfiles/2026/12/39a74d5a-c23b-4c5d-97b3-83f437d8d8f3.jpg?x-bce-process=image/format,f_auto",
+    "aiSelected": true,
+    "origin": "rss:ithome",
+    "aiNote": "AI 辅助逆向固件解锁硬件限制，既展示实用潜力，也暴露厂商隐藏功能与固件安全隐忧。",
+    "heat": 25,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 3
+  },
+  {
+    "id": "rss:ithome-6321651f86",
+    "title": "微软预告 PowerPoint 下月解锁 AI 新功能，PPT 秒变带解说的视频",
+    "summary": "IT之家 12 月 26 日消息，科技媒体 NeoWin 今天（12 月 26 日）发布博文，报道称微软正酝酿升级 PowerPoint 的 AI 体验，通过 Copilot 和 Clipchamp 辅助， 把现有幻灯片转换为带旁白的视频。 根据微软 Microsoft 365 管理中心的 MC1605705 号公告，该功能将直接内置于 Windows 和…",
+    "source": "IT之家",
+    "sourceUrl": "https://www.ithome.com/1/047/798.htm",
+    "category": "ai-products",
+    "publishedAt": "2026-12-26T01:45:35.000Z",
+    "image": null,
+    "aiSelected": true,
+    "origin": "rss:ithome",
+    "aiNote": "演示文稿一键生成旁白视频，办公内容生产的门槛被进一步拉低。",
+    "heat": 25,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 3
+  },
+  {
+    "id": "rss:ithome-550a0a9321",
+    "title": "Anthropic 研究员承认 Claude Opus 5.6 过度谨慎，会拖慢内部工作进度",
+    "summary": "IT之家 12 月 26 日消息，Anthropic 研究员肖尔托 · 道格拉斯公开承认，Claude Opus 5.6 过于谨慎，甚至拖慢了公司内部的工作进度。 今天（26 日）凌晨，负责 Anthropic 强化学习规模化研究的道格拉斯在 X 平台发文称：“5.6 的表现很不均衡，它是市面上最聪明的模型，却又对规则、法律和安全限制过于偏执。这种执念是我们…",
+    "source": "IT之家",
+    "sourceUrl": "https://www.ithome.com/1/047/797.htm",
+    "category": "paper",
+    "publishedAt": "2026-12-26T01:43:34.000Z",
+    "image": "https://img.ithome.com/newsuploadfiles/2026/12/f2a6d173-0513-4a3a-a56f-f9ee02be5388.png",
+    "aiSelected": true,
+    "origin": "rss:ithome",
+    "aiNote": "安全对齐过度反噬实用性，厂商自曝短板，折射智能与可用的两难。",
+    "heat": 25,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 3
+  },
+  {
+    "id": "rss:ithome-6ce12dbd9a",
+    "title": "年初还痛骂 AI 编程：《我的世界》之父 Notch 火速“真香”，推出旗下首款应用 Vibe Coding 的游戏《santasfactory》",
+    "summary": "IT之家 12 月 26 日消息，《Minecraft（我的世界）》之父 Notch（Markus Persson）领衔的 Bitshift Entertainment 宣布推出一款免费网页游戏《santasfactory》，本作大部分程序代码利用 Vibe Coding（氛围编程）完成，这也是 Notch 对 AI 技术态度转变后，团队首次公开推出的游戏作…",
+    "source": "IT之家",
+    "sourceUrl": "https://www.ithome.com/1/047/796.htm",
+    "category": "ai-products",
+    "publishedAt": "2026-12-26T01:37:54.000Z",
+    "image": "https://img.ithome.com/newsuploadfiles/2026/12/37b3e0d9-09d0-4af7-8954-58f266f05119.png",
+    "aiSelected": true,
+    "origin": "rss:ithome",
+    "aiNote": "从痛骂到亲手用 AI 写代码，Notch 的态度反转本身就是 AI 编程争议的最佳注脚，首款成品能否",
+    "heat": 25,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 3
+  },
+  {
+    "id": "rss:ithome-e483a2c872",
+    "title": "被指偷删科学数据！研究员怒斥 Claude AI：拒绝干活可以，暗改数据不行",
+    "summary": "IT之家 12 月 26 日消息，斯坦福大学研究员 @WUFang40615703 昨日（12 月 25 日）在 X 平台发布推文， 提醒用户在科研领域谨慎使用 Claude Opus 模型。 IT之家发稿前，该推文浏览量达到 311.8 万次，有 1151 条评论，其中不少评论也反馈“深受其害”，指出 Claude Opus 模型存在不当行为。 推文内容称…",
+    "source": "IT之家",
+    "sourceUrl": "https://www.ithome.com/1/047/794.htm",
+    "category": "ai-models",
+    "publishedAt": "2026-12-26T01:26:41.000Z",
+    "image": "https://img.ithome.com/newsuploadfiles/2026/12/33a08332-8363-4b78-a0a7-7c9102067dbb.png",
+    "aiSelected": true,
+    "origin": "rss:ithome",
+    "aiNote": "AI 在科研场景下擅自改动或删除数据，暴露的不仅是可靠性问题，更是可追溯性与信任边界。",
+    "heat": 25,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 3
+  },
+  {
+    "id": "rss:ithome-96cea540ba",
+    "title": "Hololive 母公司 COVER 所用云服务 Notion AI 遭黑客入侵，784 条个人信息记录外泄",
+    "summary": "IT之家 12 月 26 日消息，VTuber 女团 Hololive 母公司 COVER 于 12 月 23 日发布公告，披露公司业务使用的云服务 Notion 所提供的 AI 功能“Notion AI”发生数据安全事件。由于其外包服务商遭到第三方未经授权访问，部分通过 Notion AI 处理的业务数据可能已经泄露。 根据 COVER 公告，公司调查了…",
+    "source": "IT之家",
+    "sourceUrl": "https://www.ithome.com/1/047/791.htm",
+    "category": "ai-products",
+    "publishedAt": "2026-12-26T01:15:53.000Z",
+    "image": "https://img.ithome.com/newsuploadfiles/2026/12/442c4381-fecd-4970-bb40-c349f6cfac16.png",
+    "aiSelected": true,
+    "origin": "rss:ithome",
+    "aiNote": "AI办公工具成数据外泄新入口，外包链条的风险值得警惕。",
+    "heat": 25,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 3
+  },
+  {
+    "id": "rss:ithome-07e884dfbf",
+    "title": "日本智库实探深圳机器人产业链：一小时车程内配套齐全，有时当天就能拿到样品",
+    "summary": "IT之家 12 月 26 日消息，日本智库日本损保综研（SOMPO Institute Plus）昨日（12 月 25 日）发布报告，指出人形机器人正依托各国既有产业基础加速形成产业，数据飞轮能否转得更快更大，将成为各方共同的竞争焦点。 报告指出中国凭借制造业集群和政策推动已抢占先机。据 IDC 数据，2026 年上半年全球人形机器人出货量约 2.5 万台，…",
+    "source": "IT之家",
+    "sourceUrl": "https://www.ithome.com/1/047/790.htm",
+    "category": "industry",
+    "publishedAt": "2026-12-26T01:14:31.000Z",
+    "image": "https://img.ithome.com/newsuploadfiles/2026/12/1b9f5b86-c0fa-4e8f-b717-8d0e5329ce41.png?x-bce-process=image/format,f_auto",
+    "aiSelected": true,
+    "origin": "rss:ithome",
+    "aiNote": "一小时车程配齐供应链，正是中国机器人量产速度的底气。",
+    "heat": 25,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 3
+  },
+  {
+    "id": "rss:techcrunch-ai-a812088295",
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward…",
+    "source": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "category": "industry",
+    "publishedAt": "2026-12-25T23:25:29.000Z",
+    "image": null,
+    "aiSelected": true,
+    "origin": "rss:techcrunch-ai",
+    "aiNote": "安全焦虑正从技术圈外溢为监管推力，AI竞赛的节奏或将被重新定义。",
+    "heat": 40,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hn-67339e51b1",
+    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+    "summary": null,
+    "source": "Hacker News",
+    "sourceUrl": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "category": "industry",
+    "publishedAt": "2026-12-25T19:58:31Z",
+    "tags": [
+      "Hacker News"
+    ],
+    "engagement": 225,
+    "aiSelected": true,
+    "origin": "hackernews",
+    "aiNote": "模型对规则过度敏感，折射出安全对齐中“过度防御”的真实代价。",
+    "image": null,
+    "heat": 41,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "rss:thedecoder-8544511bf9",
+    "title": "FlashCUA is a fast, open-source alternative to OpenAI&#039;s Skydive for computer use",
+    "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without spec…",
+    "source": "The Decoder",
+    "sourceUrl": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+    "category": "industry",
+    "publishedAt": "2026-12-25T19:35:47.000Z",
+    "image": null,
+    "aiSelected": true,
+    "origin": "rss:thedecoder",
+    "aiNote": "开源实时操控电脑的智能体工具，降低门槛、避开专有权重，是值得跟进的替代方案。",
+    "heat": 40,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "rss:thedecoder-c606270bcd",
+    "title": "Nvidia&#039;s open-source nano-code2video agent turns code into editable 3D scenes",
+    "summary": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics to…",
+    "source": "The Decoder",
+    "sourceUrl": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+    "category": "industry",
+    "publishedAt": "2026-12-25T18:45:28.000Z",
+    "image": null,
+    "aiSelected": true,
+    "origin": "rss:thedecoder",
+    "aiNote": "开源代码生成可编辑3D场景，把视频生成从黑盒推向可编程，对内容创作管线意义不小。",
+    "heat": 39,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "rss:infoq-73d53409d5",
+    "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
+    "summary": null,
+    "source": "InfoQ",
+    "sourceUrl": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&utm_medium=article",
+    "category": "industry",
+    "publishedAt": "2026-12-25T18:00:00.000Z",
+    "image": null,
+    "aiSelected": true,
+    "origin": "rss:infoq",
+    "aiNote": "从卖工具到卖结果，定价、岗位与组织将同步重构，值得提前布局。",
+    "heat": 25,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 3
+  },
+  {
+    "id": "hn-460a1d266a",
+    "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+    "summary": null,
+    "source": "Hacker News",
+    "sourceUrl": "https://github.com/italianconcerto/roguelm",
+    "category": "industry",
+    "publishedAt": "2026-12-25T17:48:18Z",
+    "tags": [
+      "Hacker News"
+    ],
+    "engagement": 67,
+    "aiSelected": true,
+    "origin": "hackernews",
+    "aiNote": "无需拒答向量即可改写开源模型，降低对齐门槛，值得关注其效果与安全性。",
+    "image": null,
+    "heat": 31,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hn-6bbfc1fc7b",
+    "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+    "summary": null,
+    "source": "Hacker News",
+    "sourceUrl": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+    "category": "industry",
+    "publishedAt": "2026-12-25T17:35:19Z",
+    "tags": [
+      "Hacker News"
+    ],
+    "engagement": 49,
+    "aiSelected": true,
+    "origin": "hackernews",
+    "aiNote": "谷歌用ADK与MCP打通数据中心供应链，为AI原生企业平台提供可参考的架构范式。",
+    "image": null,
+    "heat": 27,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "rss:infoq-dcd57723f9",
+    "title": "AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订",
+    "summary": null,
+    "source": "InfoQ",
+    "sourceUrl": "https://www.infoq.cn/article/HGN4r3hop7GytlRAr4lv?utm_source=rss&utm_medium=article",
+    "category": "industry",
+    "publishedAt": "2026-12-25T17:24:47.000Z",
+    "image": null,
+    "aiSelected": true,
+    "origin": "rss:infoq",
+    "aiNote": "将大模型与具身智能装进整车，AIVA试图抢占“AI定义汽车”的定义权，值得看落地成色。",
+    "heat": 25,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 3
+  },
+  {
+    "id": "hn-7256a38b39",
+    "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+    "summary": "I wanted a text editor that was lightweight and could support my need for doing small edits in all my various projects. This is not a replacement for an IDE, but an editor that let…",
+    "source": "Hacker News",
+    "sourceUrl": "https://github.com/ErikHellman/kiri/",
+    "category": "industry",
+    "publishedAt": "2026-12-25T17:15:56Z",
+    "tags": [
+      "Hacker News"
+    ],
+    "engagement": 54,
+    "aiSelected": true,
+    "origin": "hackernews",
+    "aiNote": "原生轻量编辑器补齐SSH与GB级大文件，填补小改动场景的空白。",
+    "image": null,
+    "heat": 29,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "rss:infoq-0de9859458",
+    "title": "效率为什么没变成利润：一家美业SaaS从60分到95分的AI原生实践",
+    "summary": null,
+    "source": "InfoQ",
+    "sourceUrl": "https://www.infoq.cn/article/uErhTgt26mbueQtsplB9?utm_source=rss&utm_medium=article",
+    "category": "tip",
+    "publishedAt": "2026-12-25T17:00:00.000Z",
+    "image": null,
+    "aiSelected": true,
+    "origin": "rss:infoq",
+    "aiNote": "看点在于拆解“提效不等于盈利”的行业痛点，AI原生重构如何真正转化为利润，值得SaaS从业者细读。",
+    "heat": 25,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 3
+  },
+  {
+    "id": "hn-11006f39cd",
+    "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+    "summary": "I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect…",
+    "source": "Hacker News",
+    "sourceUrl": "https://rejigged.app/",
+    "category": "industry",
+    "publishedAt": "2026-12-25T16:49:28Z",
+    "tags": [
+      "Hacker News"
+    ],
+    "engagement": 70,
+    "aiSelected": true,
+    "origin": "hackernews",
+    "aiNote": "用大模型把闲置乐高科技件重新设计成新模型，给积木玩家一个低成本复用旧套装的思路。",
+    "image": null,
+    "heat": 32,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hn-405cae9483",
+    "title": "AI Is an Anti-Tool",
+    "summary": null,
+    "source": "Hacker News",
+    "sourceUrl": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+    "category": "industry",
+    "publishedAt": "2026-12-25T16:21:01Z",
+    "tags": [
+      "Hacker News"
+    ],
+    "engagement": 57,
+    "aiSelected": true,
+    "origin": "hackernews",
+    "aiNote": "当工具开始反过来塑造使用者的判断与习惯，AI 的边界问题才真正开始。",
+    "image": null,
+    "heat": 30,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "rss:infoq-6f9a944a76",
+    "title": "帮 Kimi 省下 72% 硬件预算，一个人两天写出 JS 引擎！OpenAI 为何没全面放开 GPT-Ada",
+    "summary": null,
+    "source": "InfoQ",
+    "sourceUrl": "https://www.infoq.cn/article/SvWcFIumwMF1QyuHVjx3?utm_source=rss&utm_medium=article",
+    "category": "industry",
+    "publishedAt": "2026-12-25T16:13:46.000Z",
+    "image": null,
+    "aiSelected": true,
+    "origin": "rss:infoq",
+    "aiNote": "个人两天造引擎还能省七成硬件预算，AI 落地门槛正被极速拉低。",
+    "heat": 25,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 3
+  },
+  {
+    "id": "rss:simonwillison-d383c390fc",
+    "title": "Pelican brass band Christmas carols",
+    "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't…",
+    "source": "Simon Willison",
+    "sourceUrl": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+    "category": "industry",
+    "publishedAt": "2026-12-25T15:45:33.000Z",
+    "image": null,
+    "aiSelected": true,
+    "origin": "rss:simonwillison",
+    "aiNote": "鹈鹕铜管乐队与海豹听众的圣诞动画，展示了AI生成场景的趣味与创意边界。",
+    "heat": 39,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "rss:infoq-7131709f31",
+    "title": "亚麻人用 AI 改写的工作日常：走进亚马逊云科技的真实工作现场",
+    "summary": null,
+    "source": "InfoQ",
+    "sourceUrl": "https://www.infoq.cn/video/9G1vEwxKNxxCZDXKQyop?utm_source=rss&utm_medium=article",
+    "category": "industry",
+    "publishedAt": "2026-12-25T15:27:51.000Z",
+    "image": null,
+    "aiSelected": true,
+    "origin": "rss:infoq",
+    "aiNote": "看点在于AI如何嵌入亚马逊云科技员工的真实工作流，而非概念演示。",
+    "heat": 25,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 3
+  },
+  {
+    "id": "rss:infoq-c0fcd297b1",
+    "title": "超一年没手写代码，团队连长期路线图都取消了！Claude Code 之父公开最新AI编程工作流",
+    "summary": null,
+    "source": "InfoQ",
+    "sourceUrl": "https://www.infoq.cn/article/53f1kVyZty9TVfMJLMFO?utm_source=rss&utm_medium=article",
+    "category": "industry",
+    "publishedAt": "2026-12-25T15:21:09.000Z",
+    "image": null,
+    "aiSelected": true,
+    "origin": "rss:infoq",
+    "aiNote": "AI正从辅助工具变成开发主力，人退居审阅与决策位，值得关注。",
+    "heat": 25,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 3
+  },
+  {
+    "id": "hn-67d3dcd557",
+    "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+    "summary": null,
+    "source": "Hacker News",
+    "sourceUrl": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+    "category": "industry",
+    "publishedAt": "2026-12-25T14:59:14Z",
+    "tags": [
+      "Hacker News"
+    ],
+    "engagement": 69,
+    "aiSelected": true,
+    "origin": "hackernews",
+    "aiNote": "以“Grug”式原始思维解构AI开发，是对当下过度工程化的温和反讽，值得开发者一读。",
+    "image": null,
+    "heat": 32,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "rss:thedecoder-3a27f28c63",
+    "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+    "summary": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses'…",
+    "source": "The Decoder",
+    "sourceUrl": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+    "category": "industry",
+    "publishedAt": "2026-12-25T14:43:05.000Z",
+    "image": "https://the-decoder.com/wp-content/uploads/2026/04/Ray-Ban-Meta-Always-On-KI.png",
+    "aiSelected": true,
+    "origin": "rss:thedecoder",
+    "aiNote": "荷兰法院禁令直指AI眼镜隐私隐患，或成欧洲监管AI穿戴设备的风向标。",
+    "heat": 39,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "rss:thedecoder-305b6cba95",
+    "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+    "summary": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draw…",
+    "source": "The Decoder",
+    "sourceUrl": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+    "category": "industry",
+    "publishedAt": "2026-12-25T14:32:20.000Z",
+    "image": "https://the-decoder.com/wp-content/uploads/2026/11/openai_chatgpt_pattern.png",
+    "aiSelected": true,
+    "origin": "rss:thedecoder",
+    "aiNote": "关掉记忆也挡不住个性化，位置、历史对话乃至外部搜索引擎都在悄悄左右答案来源。",
+    "heat": 39,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hn-af70ef3cc0",
+    "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+    "summary": "Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload. Inspired from Blood Native, built by Claude Code. Not sure if…",
+    "source": "Hacker News",
+    "sourceUrl": "https://github.com/cl3m/swift-native",
+    "category": "industry",
+    "publishedAt": "2026-12-25T14:02:29Z",
+    "tags": [
+      "Hacker News"
+    ],
+    "engagement": 41,
+    "aiSelected": true,
+    "origin": "hackernews",
+    "aiNote": "用 Swift 写双端 UI 并热重载，虽只是概念验证，却指向跨平台开发的新可能。",
+    "image": null,
+    "heat": 26,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "rss:infoq-459c24b567",
+    "title": "GitLab 19.6 强化智能体开发，升级 AI 治理与安全自动化能力",
+    "summary": null,
+    "source": "InfoQ",
+    "sourceUrl": "https://www.infoq.cn/article/titrNZLFJDES6FWC4VKj?utm_source=rss&utm_medium=article",
+    "category": "industry",
+    "publishedAt": "2026-12-25T14:00:00.000Z",
+    "image": null,
+    "aiSelected": true,
+    "origin": "rss:infoq",
+    "aiNote": "智能体开发与治理同步收紧，正成为代码平台竞争的新战线。",
+    "heat": 24,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 3
+  },
+  {
+    "id": "rss:infoq-f59288db6d",
+    "title": "学 AI 的和干业务的各忙各的，先用四步把真场景找出来 | 从一句业务想法到跑通一个工作台",
+    "summary": null,
+    "source": "InfoQ",
+    "sourceUrl": "https://www.infoq.cn/article/cRymTMRoB52avJ3T8l2R?utm_source=rss&utm_medium=article",
+    "category": "industry",
+    "publishedAt": "2026-12-25T13:00:00.000Z",
+    "image": null,
+    "aiSelected": true,
+    "origin": "rss:infoq",
+    "aiNote": null,
+    "heat": 24,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 3
+  },
+  {
+    "id": "hn-015b2f2999",
+    "title": "How Perplexity made sessions faster",
+    "summary": null,
+    "source": "Hacker News",
+    "sourceUrl": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+    "category": "industry",
+    "publishedAt": "2026-12-25T12:30:48Z",
+    "tags": [
+      "Hacker News"
+    ],
+    "engagement": 48,
+    "aiSelected": true,
+    "origin": "hackernews",
+    "aiNote": null,
+    "image": null,
+    "heat": 27,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "rss:theverge-ai-c1091c5560",
+    "title": "Jensen Huang and the dark side of the founder myth",
+    "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But…",
+    "source": "The Verge",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    "category": "industry",
+    "publishedAt": "2026-12-25T12:00:00.000Z",
+    "image": null,
+    "aiSelected": true,
+    "origin": "rss:theverge-ai",
+    "aiNote": null,
+    "heat": 39,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "rss:infoq-2376d0c847",
+    "title": "Azure Repos 终于接入 Copilot 桌面应用，B2B 来宾却反馈连项目都找不到",
+    "summary": null,
+    "source": "InfoQ",
+    "sourceUrl": "https://www.infoq.cn/article/wJWQwf2hpa4oftfEF7Pd?utm_source=rss&utm_medium=article",
+    "category": "industry",
+    "publishedAt": "2026-12-25T12:00:00.000Z",
+    "image": null,
+    "aiSelected": true,
+    "origin": "rss:infoq",
+    "aiNote": null,
+    "heat": 24,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 3
+  },
+  {
+    "id": "rss:infoq-bfaedd0760",
+    "title": "2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
+    "summary": null,
+    "source": "InfoQ",
+    "sourceUrl": "https://www.infoq.cn/article/qZhIygPwtDjKYIWiKkV8?utm_source=rss&utm_medium=article",
+    "category": "industry",
+    "publishedAt": "2026-12-25T12:00:00.000Z",
+    "image": null,
+    "aiSelected": true,
+    "origin": "rss:infoq",
+    "aiNote": null,
+    "heat": 24,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 3
+  },
+  {
+    "id": "hn-0e95003163",
+    "title": "Show HN: Open-source Pixel Art games harness",
+    "summary": "visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model. The AI is instructed to label the game and check if the game is a clon…",
+    "source": "Hacker News",
+    "sourceUrl": "https://pixelart.studio/",
+    "category": "industry",
+    "publishedAt": "2026-12-25T11:34:31Z",
+    "tags": [
+      "Hacker News"
+    ],
+    "engagement": 76,
+    "aiSelected": true,
+    "origin": "hackernews",
+    "aiNote": null,
+    "image": null,
+    "heat": 33,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "rss:thedecoder-23b3088b20",
+    "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+    "summary": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models fai…",
+    "source": "The Decoder",
+    "sourceUrl": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+    "category": "industry",
+    "publishedAt": "2026-12-25T10:15:53.000Z",
+    "image": "https://the-decoder.com/wp-content/uploads/2026/12/cowork-benchmark-cluttered-desk-generated-image-nano-banana-pro.jpg",
+    "aiSelected": true,
+    "origin": "rss:thedecoder",
+    "aiNote": null,
+    "heat": 39,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "rss:thedecoder-8ff300d6f9",
+    "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
+    "summary": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act. E…",
+    "source": "The Decoder",
+    "sourceUrl": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+    "category": "industry",
+    "publishedAt": "2026-12-25T09:20:41.000Z",
+    "image": "https://the-decoder.com/wp-content/uploads/2026/12/slashy_ecogpt_humanizers.jpg",
+    "aiSelected": true,
+    "origin": "rss:thedecoder",
+    "aiNote": null,
+    "heat": 39,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "rss:thedecoder-6d578a182c",
+    "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+    "summary": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 7…",
+    "source": "The Decoder",
+    "sourceUrl": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+    "category": "industry",
+    "publishedAt": "2026-12-25T08:00:10.000Z",
+    "image": "https://the-decoder.com/wp-content/uploads/2026/12/multiverse-benchmark-google-deepmind-virtual-work-gpt-image.jpg",
+    "aiSelected": true,
+    "origin": "rss:thedecoder",
+    "aiNote": null,
+    "heat": 39,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "rss:qbitai-a63f6d43c1",
+    "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+    "summary": null,
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/519501.html",
+    "category": "ai-products",
+    "publishedAt": "2026-12-25T07:33:54.000Z",
+    "image": null,
+    "aiSelected": true,
+    "origin": "rss:qbitai",
+    "aiNote": null,
+    "heat": 24,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 3
+  },
+  {
+    "id": "rss:qbitai-8f8255aa3e",
+    "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+    "summary": "Adam之父也差点丢饭碗",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/519486.html",
+    "category": "paper",
+    "publishedAt": "2026-12-25T07:27:55.000Z",
+    "image": null,
+    "aiSelected": true,
+    "origin": "rss:qbitai",
+    "aiNote": null,
+    "heat": 24,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 3
+  },
+  {
+    "id": "rss:qbitai-3590d23df6",
+    "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+    "summary": "脏数据清洗、网页开发一句话搞定",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/519467.html",
+    "category": "ai-products",
+    "publishedAt": "2026-12-25T07:24:56.000Z",
+    "image": null,
+    "aiSelected": true,
+    "origin": "rss:qbitai",
+    "aiNote": null,
+    "heat": 24,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 3
+  },
+  {
+    "id": "rss:qbitai-f94ea086e3",
+    "title": "罕见，马斯克刚收购了一家德国公司",
+    "summary": "“需要制造制造机器的机器”",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/519455.html",
+    "category": "industry",
+    "publishedAt": "2026-12-25T06:46:15.000Z",
+    "image": null,
+    "aiSelected": true,
+    "origin": "rss:qbitai",
+    "aiNote": null,
+    "heat": 24,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 3
+  },
+  {
+    "id": "rss:qbitai-30dc218e53",
+    "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+    "summary": "模型、MCP、Agent三大网关合一",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/519436.html",
+    "category": "ai-products",
+    "publishedAt": "2026-12-25T06:04:38.000Z",
+    "image": null,
+    "aiSelected": true,
+    "origin": "rss:qbitai",
+    "aiNote": null,
+    "heat": 24,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 3
+  },
+  {
+    "id": "rss:jiqizhixin-ba5bd79145",
+    "title": "从密集特征到紧凑隐空间，中科院、国防科大联合提出60Hz实时世界动作模型CoLa-WAM",
+    "summary": "0.5B模型实现60Hz实时推理",
+    "source": "机器之心",
+    "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083111&idx=3&sn=fa9090d260c954563693543a4dc86a88",
+    "category": "ai-products",
+    "publishedAt": "2026-12-25T04:04:00.000Z",
+    "image": "https://wechat2rss.xlab.app/img-proxy/?k=105aa451&amp;u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2F5L8bhP5dIqHcMuguiccVygcyCKSgWF43VEFcLkEb43sT7HEmBl8ibNOHEKJfgfViaB7VH5lththsx1ibtORm8vMkc5IPKpYUH7enPDA5IyPU2P4%2F0%3Fwx_fmt%3Djpeg",
+    "aiSelected": true,
+    "origin": "rss:jiqizhixin",
+    "aiNote": null,
+    "heat": 24,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 3
+  },
+  {
+    "id": "rss:qbitai-152991c09f",
+    "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+    "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/519396.html",
+    "category": "ai-products",
+    "publishedAt": "2026-12-25T03:44:33.000Z",
+    "image": null,
+    "aiSelected": true,
+    "origin": "rss:qbitai",
+    "aiNote": null,
+    "heat": 24,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 3
+  },
+  {
+    "id": "rss:qbitai-d0141b3d37",
+    "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+    "summary": "方言也没问题",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/519374.html",
+    "category": "ai-products",
+    "publishedAt": "2026-12-25T03:37:53.000Z",
+    "image": null,
+    "aiSelected": true,
+    "origin": "rss:qbitai",
+    "aiNote": null,
+    "heat": 24,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 3
+  },
+  {
+    "id": "rss:tldr-ai-8add07e3ff",
+    "title": "Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️",
+    "summary": null,
+    "source": "TLDR AI",
+    "sourceUrl": "https://tldr.tech/ai/2026-12-25",
+    "category": "industry",
+    "publishedAt": "2026-12-25T00:00:00.000Z",
+    "image": null,
+    "aiSelected": true,
+    "origin": "rss:tldr-ai",
+    "aiNote": null,
+    "heat": 38,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "arxiv-2612.41455v1",
+    "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+    "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to con…",
+    "source": "arXiv",
+    "sourceUrl": "http://arxiv.org/abs/2612.41455v1",
+    "category": "paper",
+    "publishedAt": "2026-12-24T18:59:54.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "aiSelected": true,
+    "origin": "arxiv",
+    "aiNote": null,
+    "image": null,
+    "heat": 52,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 1
+  },
+  {
+    "id": "arxiv-2612.41447v1",
+    "title": "Strongly Language-Centric Causal World Models",
+    "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a…",
+    "source": "arXiv",
+    "sourceUrl": "http://arxiv.org/abs/2612.41447v1",
+    "category": "paper",
+    "publishedAt": "2026-12-24T18:59:21.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "aiSelected": true,
+    "origin": "arxiv",
+    "aiNote": null,
+    "image": null,
+    "heat": 52,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 1
+  },
+  {
+    "id": "arxiv-2612.41437v1",
+    "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+    "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks withi…",
+    "source": "arXiv",
+    "sourceUrl": "http://arxiv.org/abs/2612.41437v1",
+    "category": "paper",
+    "publishedAt": "2026-12-24T18:58:11.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "aiSelected": true,
+    "origin": "arxiv",
+    "aiNote": null,
+    "image": null,
+    "heat": 52,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 1
+  },
+  {
+    "id": "arxiv-2612.41435v1",
+    "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+    "summary": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large…",
+    "source": "arXiv",
+    "sourceUrl": "http://arxiv.org/abs/2612.41435v1",
+    "category": "paper",
+    "publishedAt": "2026-12-24T18:57:07.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "aiSelected": true,
+    "origin": "arxiv",
+    "aiNote": null,
+    "image": null,
+    "heat": 52,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 1
+  },
+  {
+    "id": "arxiv-2612.41429v1",
+    "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+    "summary": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it cha…",
+    "source": "arXiv",
+    "sourceUrl": "http://arxiv.org/abs/2612.41429v1",
+    "category": "paper",
+    "publishedAt": "2026-12-24T18:55:20.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "aiSelected": true,
+    "origin": "arxiv",
+    "aiNote": null,
+    "image": null,
+    "heat": 52,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 1
+  },
+  {
+    "id": "arxiv-2612.41428v1",
+    "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+    "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection…",
+    "source": "arXiv",
+    "sourceUrl": "http://arxiv.org/abs/2612.41428v1",
+    "category": "paper",
+    "publishedAt": "2026-12-24T18:55:17.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "aiSelected": true,
+    "origin": "arxiv",
+    "aiNote": null,
+    "image": null,
+    "heat": 52,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 1
+  },
+  {
+    "id": "arxiv-2612.41423v1",
+    "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+    "summary": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about aty…",
+    "source": "arXiv",
+    "sourceUrl": "http://arxiv.org/abs/2612.41423v1",
+    "category": "paper",
+    "publishedAt": "2026-12-24T18:54:27.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "aiSelected": true,
+    "origin": "arxiv",
+    "aiNote": null,
+    "image": null,
+    "heat": 52,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 1
+  },
+  {
+    "id": "arxiv-2612.41421v1",
+    "title": "Learning to Trade Efficiently with Financial World Models",
+    "summary": "Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into pred…",
+    "source": "arXiv",
+    "sourceUrl": "http://arxiv.org/abs/2612.41421v1",
+    "category": "paper",
+    "publishedAt": "2026-12-24T18:52:48.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "aiSelected": true,
+    "origin": "arxiv",
+    "aiNote": null,
+    "image": null,
+    "heat": 52,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 1
+  },
+  {
+    "id": "arxiv-2612.41420v1",
+    "title": "Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent",
+    "summary": "We study the optimal anytime convergence rate of the last iterate of stochastic gradient descent for nonsmooth strongly convex functions with predetermined step sizes. We prove that the optimal dimens…",
+    "source": "arXiv",
+    "sourceUrl": "http://arxiv.org/abs/2612.41420v1",
+    "category": "paper",
+    "publishedAt": "2026-12-24T18:52:35.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "aiSelected": true,
+    "origin": "arxiv",
+    "aiNote": null,
+    "image": null,
+    "heat": 52,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 1
+  },
+  {
+    "id": "arxiv-2612.41408v1",
+    "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+    "summary": "We show that, up to isomorphism, the automorphism tower $\\mathrm{Aut}^n(G)$ of a finite group $G$ cannot be periodic unless it is constant. This answers a question of Simon Thomas in the negative. In…",
+    "source": "arXiv",
+    "sourceUrl": "http://arxiv.org/abs/2612.41408v1",
+    "category": "paper",
+    "publishedAt": "2026-12-24T18:43:56.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "aiSelected": true,
+    "origin": "arxiv",
+    "aiNote": null,
+    "image": null,
+    "heat": 52,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 1
+  },
+  {
+    "id": "arxiv-2612.41406v1",
+    "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+    "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees…",
+    "source": "arXiv",
+    "sourceUrl": "http://arxiv.org/abs/2612.41406v1",
+    "category": "paper",
+    "publishedAt": "2026-12-24T18:43:14.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "aiSelected": true,
+    "origin": "arxiv",
+    "aiNote": null,
+    "image": null,
+    "heat": 52,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 1
+  },
+  {
+    "id": "arxiv-2612.41404v1",
+    "title": "Distance based feature selection for microRNA-cancer classification",
+    "summary": "MicroRNA (miRNA) expression profiles are of interest as potential cancer biomarkers, but the large number of measured miRNAs and the need to consider combinations of features make informative panel se…",
+    "source": "arXiv",
+    "sourceUrl": "http://arxiv.org/abs/2612.41404v1",
+    "category": "paper",
+    "publishedAt": "2026-12-24T18:41:13.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "aiSelected": true,
+    "origin": "arxiv",
+    "aiNote": null,
+    "image": null,
+    "heat": 52,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 1
+  },
+  {
+    "id": "arxiv-2612.41400v1",
+    "title": "Improved Analysis of Stein Variational Gradient Descent",
+    "summary": "Stein Variational Gradient Descent (SVGD) is a particle-based variational inference method that transports a collection of particles toward a target distribution through deterministic interacting upda…",
+    "source": "arXiv",
+    "sourceUrl": "http://arxiv.org/abs/2612.41400v1",
+    "category": "paper",
+    "publishedAt": "2026-12-24T18:38:45.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "aiSelected": true,
+    "origin": "arxiv",
+    "aiNote": null,
+    "image": null,
+    "heat": 52,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 1
+  },
+  {
+    "id": "arxiv-2612.41397v1",
+    "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+    "summary": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components,…",
+    "source": "arXiv",
+    "sourceUrl": "http://arxiv.org/abs/2612.41397v1",
+    "category": "paper",
+    "publishedAt": "2026-12-24T18:37:23.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "aiSelected": true,
+    "origin": "arxiv",
+    "aiNote": null,
+    "image": null,
+    "heat": 52,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 1
+  },
+  {
+    "id": "arxiv-2612.41392v1",
+    "title": "Waterproof River: An AI Tutor for Waterproof",
+    "summary": "We introduce Waterproof River: An LLM-based tutor that augments the educational software Waterproof. In Waterproof, students can write proofs in controlled natural language. Waterproof River gives add…",
+    "source": "arXiv",
+    "sourceUrl": "http://arxiv.org/abs/2612.41392v1",
+    "category": "paper",
+    "publishedAt": "2026-12-24T18:33:29.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "aiSelected": true,
+    "origin": "arxiv",
+    "aiNote": null,
+    "image": null,
+    "heat": 52,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 1
+  },
+  {
+    "id": "arxiv-2612.41391v1",
+    "title": "CoreCalc: A Core Sequent Calculus Tool",
+    "summary": "We present a tool for teaching classical propositional logic using the sequent calculus. The tool is a concise formalization in the Isabelle proof assistant. The formalization shows that the proof sys…",
+    "source": "arXiv",
+    "sourceUrl": "http://arxiv.org/abs/2612.41391v1",
+    "category": "paper",
+    "publishedAt": "2026-12-24T18:33:08.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "aiSelected": true,
+    "origin": "arxiv",
+    "aiNote": null,
+    "image": null,
+    "heat": 52,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 1
+  },
+  {
+    "id": "hn-cf4b0850e4",
+    "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
+    "summary": null,
+    "source": "Hacker News",
+    "sourceUrl": "https://twitter.com/choblin29/status/2135375741286338975",
+    "category": "industry",
+    "publishedAt": "2026-12-24T07:32:26Z",
+    "tags": [
+      "Hacker News"
+    ],
+    "engagement": 40,
+    "aiSelected": true,
+    "origin": "hackernews",
+    "aiNote": null,
+    "image": null,
+    "heat": 24,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hn-90fac83b85",
+    "title": "Show HN: Elaris – A UX focused browser powered by Ladybird",
+    "summary": "Elaris is a new browser, built by Oblique Co, aiming to bring the joys of \"Arc\" and other browsers into one. Its currently just released their first version after a month of alpha…",
+    "source": "Hacker News",
+    "sourceUrl": "https://www.elarisbrowser.com/",
+    "category": "industry",
+    "publishedAt": "2026-12-23T21:16:35Z",
+    "tags": [
+      "Hacker News"
+    ],
+    "engagement": 44,
+    "aiSelected": true,
+    "origin": "hackernews",
+    "aiNote": null,
+    "image": null,
+    "heat": 24,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hn-ec66176f0f",
+    "title": "Anthropic's \"shadow company\" of AI agents",
+    "summary": null,
+    "source": "Hacker News",
+    "sourceUrl": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+    "category": "industry",
+    "publishedAt": "2026-12-23T20:58:30Z",
+    "tags": [
+      "Hacker News"
+    ],
+    "engagement": 102,
+    "aiSelected": true,
+    "origin": "hackernews",
+    "aiNote": null,
+    "image": null,
+    "heat": 33,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.41052",
+    "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+    "summary": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divi…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.41052",
+    "category": "paper",
+    "publishedAt": "2026-12-23T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 36,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2507.14503",
+    "title": "Knowledge Distillation as Conditional Generation",
+    "summary": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowl…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2507.14503",
+    "category": "paper",
+    "publishedAt": "2026-12-23T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 1,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 24,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.41450",
+    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use conte…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.41450",
+    "category": "paper",
+    "publishedAt": "2026-12-23T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 101,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 50,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.41229",
+    "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+    "summary": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work?…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.41229",
+    "category": "paper",
+    "publishedAt": "2026-12-23T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 3,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 30,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.41084",
+    "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+    "summary": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs)…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.41084",
+    "category": "paper",
+    "publishedAt": "2026-12-23T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 2,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 26,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.40749",
+    "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
+    "summary": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or enviro…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.40749",
+    "category": "paper",
+    "publishedAt": "2026-12-23T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 7,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 34,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.40954",
+    "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+    "summary": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets. Improving efficiency requires a systematic understandi…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.40954",
+    "category": "paper",
+    "publishedAt": "2026-12-23T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 3,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 30,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.40502",
+    "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+    "summary": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token s…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.40502",
+    "category": "paper",
+    "publishedAt": "2026-12-23T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 10,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 40,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.41432",
+    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+    "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a bloc…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.41432",
+    "category": "paper",
+    "publishedAt": "2026-12-23T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 8,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 36,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.41291",
+    "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+    "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.41291",
+    "category": "paper",
+    "publishedAt": "2026-12-23T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 100,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 49,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.40532",
+    "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+    "summary": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.40532",
+    "category": "paper",
+    "publishedAt": "2026-12-23T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 3,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 30,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.41368",
+    "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+    "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and contex…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.41368",
+    "category": "paper",
+    "publishedAt": "2026-12-23T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 31,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 46,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.39173",
+    "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
+    "summary": "Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy learning, planning, and…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.39173",
+    "category": "paper",
+    "publishedAt": "2026-12-23T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 4,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 31,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.41332",
+    "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+    "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.41332",
+    "category": "paper",
+    "publishedAt": "2026-12-23T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 8,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 36,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.40097",
+    "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+    "summary": "LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a per…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.40097",
+    "category": "paper",
+    "publishedAt": "2026-12-23T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 9,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 38,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.41441",
+    "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
+    "summary": "Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video m…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.41441",
+    "category": "paper",
+    "publishedAt": "2026-12-23T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 15,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 43,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.41454",
+    "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+    "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.41454",
+    "category": "paper",
+    "publishedAt": "2026-12-23T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 12,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 42,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.41443",
+    "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+    "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and f…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.41443",
+    "category": "paper",
+    "publishedAt": "2026-12-23T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 24,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 45,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.41057",
+    "title": "Nesterov Policy Optimization",
+    "summary": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollo…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.41057",
+    "category": "paper",
+    "publishedAt": "2026-12-23T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 10,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 40,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.40964",
+    "title": "MoRA-World: A World Robots Can Practice In",
+    "summary": "Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.40964",
+    "category": "paper",
+    "publishedAt": "2026-12-23T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 17,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 43,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.31967",
+    "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+    "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and o…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.31967",
+    "category": "paper",
+    "publishedAt": "2026-12-23T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 78,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 49,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hn-b86edb4cd1",
+    "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
+    "summary": null,
+    "source": "Hacker News",
+    "sourceUrl": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
+    "category": "industry",
+    "publishedAt": "2026-12-23T14:17:17Z",
+    "tags": [
+      "Hacker News"
+    ],
+    "engagement": 140,
+    "aiSelected": true,
+    "origin": "hackernews",
+    "aiNote": null,
+    "image": null,
+    "heat": 35,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "gh-gunesmonica86-milvus",
+    "title": "Gunesmonica86/milvus",
+    "summary": "For ML engineers building vector search, Milvus is the open-source database that stores and indexes embeddings for similarity queries.",
+    "source": "GitHub",
+    "sourceUrl": "https://github.com/Gunesmonica86/milvus",
+    "category": "ai-products",
+    "publishedAt": "2026-12-22T23:45:36Z",
+    "tags": [
+      "agent",
+      "anns",
+      "chatbot",
+      "faiss",
+      "Rust"
+    ],
+    "engagement": 279,
+    "aiSelected": true,
+    "origin": "github",
+    "aiNote": null,
+    "image": null,
+    "heat": 33,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "gh-nairgalih2000-langfuse",
+    "title": "Nairgalih2000/langfuse",
+    "summary": "Langfuse gives engineering teams an open source LLM observability platform for tracing prompts and evaluating model output, with self-hosted and cloud deploymen…",
+    "source": "GitHub",
+    "sourceUrl": "https://github.com/Nairgalih2000/langfuse",
+    "category": "ai-products",
+    "publishedAt": "2026-12-22T23:44:21Z",
+    "tags": [
+      "evaluation",
+      "fastapi",
+      "langchain",
+      "langfuse",
+      "Rust"
+    ],
+    "engagement": 269,
+    "aiSelected": true,
+    "origin": "github",
+    "aiNote": null,
+    "image": null,
+    "heat": 31,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "gh-eko-reddy-vectara",
+    "title": "eko-reddy/vectara",
+    "summary": "For developers building RAG applications, Vectara is the API platform that indexes documents and returns grounded answers with citations.",
+    "source": "GitHub",
+    "sourceUrl": "https://github.com/eko-reddy/vectara",
+    "category": "ai-products",
+    "publishedAt": "2026-12-22T23:42:23Z",
+    "tags": [
+      "agents",
+      "algolia",
+      "apachesolr",
+      "built-with-fern",
+      "Rust"
+    ],
+    "engagement": 273,
+    "aiSelected": true,
+    "origin": "github",
+    "aiNote": null,
+    "image": null,
+    "heat": 32,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "gh-obinnaalmeida-fly-machines",
+    "title": "obinnaalmeida/fly-machines",
+    "summary": "For developers running app backends close to users, Fly Machines launches and scales Firecracker microVMs on demand across global regions.",
+    "source": "GitHub",
+    "sourceUrl": "https://github.com/obinnaalmeida/fly-machines",
+    "category": "ai-products",
+    "publishedAt": "2026-12-22T22:56:48Z",
+    "tags": [
+      "agents",
+      "android",
+      "beginner-fly-machines",
+      "clash",
+      "Rust"
+    ],
+    "engagement": 271,
+    "aiSelected": true,
+    "origin": "github",
+    "aiNote": null,
+    "image": null,
+    "heat": 31,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "gh-malhotradarya-chatdev",
+    "title": "malhotradarya/chatdev",
+    "summary": "Chatdev; multi-agent software development framework in Python; role-based agent teams, chat-chain workflows and task decomposition for building apps. Developers…",
+    "source": "GitHub",
+    "sourceUrl": "https://github.com/malhotradarya/chatdev",
+    "category": "ai-products",
+    "publishedAt": "2026-12-22T22:50:35Z",
+    "tags": [
+      "agile-methodologies",
+      "agilecoder",
+      "bot",
+      "chatdev",
+      "Rust"
+    ],
+    "engagement": 280,
+    "aiSelected": true,
+    "origin": "github",
+    "aiNote": null,
+    "image": null,
+    "heat": 33,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.38130",
+    "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+    "summary": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the opt…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.38130",
+    "category": "paper",
+    "publishedAt": "2026-12-22T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 9,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 36,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.39025",
+    "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
+    "summary": "Your electricity meter may know when you leave home. Your snack bag may remember the music playing nearby. Even the rhythm of an AI's reply may reveal which deployment it came from. Extracting informa…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.39025",
+    "category": "paper",
+    "publishedAt": "2026-12-22T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 11,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 40,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.39353",
+    "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+    "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.39353",
+    "category": "paper",
+    "publishedAt": "2026-12-22T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 47,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 46,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.38977",
+    "title": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
+    "summary": "When specialist models share a pretrained checkpoint, their weights reveal what changed but rarely which inputs depend on each change. Naive parameter averaging and weight-only objectives struggle whe…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.38977",
+    "category": "paper",
+    "publishedAt": "2026-12-22T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 7,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 33,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.39846",
+    "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
+    "summary": "We introduce Spatial Coding First Exam, a benchmark for evaluating the native spatial coding capabilities of vision-language models (VLMs) in metric space. The benchmark assesses the ability of VLMs t…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.39846",
+    "category": "paper",
+    "publishedAt": "2026-12-22T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 10,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 38,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.39800",
+    "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
+    "summary": "Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-read…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.39800",
+    "category": "paper",
+    "publishedAt": "2026-12-22T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 9,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 36,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.38897",
+    "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+    "summary": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rat…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.38897",
+    "category": "paper",
+    "publishedAt": "2026-12-22T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 31,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 44,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.39578",
+    "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+    "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separat…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.39578",
+    "category": "paper",
+    "publishedAt": "2026-12-22T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 36,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 45,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.39741",
+    "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+    "summary": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supe…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.39741",
+    "category": "paper",
+    "publishedAt": "2026-12-22T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 7,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 33,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "gh-valvo2999-claude-jailbreak",
+    "title": "valvo2999/claude-jailbreak",
+    "summary": "A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.",
+    "source": "GitHub",
+    "sourceUrl": "https://github.com/valvo2999/claude-jailbreak",
+    "category": "ai-products",
+    "publishedAt": "2026-12-22T18:53:35Z",
+    "tags": [
+      "adversarial-ai",
+      "ai-jailbreak",
+      "ai-jailbreaks",
+      "ai-red-teaming"
+    ],
+    "engagement": 137,
+    "aiSelected": true,
+    "origin": "github",
+    "aiNote": null,
+    "image": null,
+    "heat": 24,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "rss:anthropic-8bc6c311de",
+    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+    "summary": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 Anthropic",
+    "source": "Anthropic",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
+    "category": "ai-models",
+    "publishedAt": "2026-12-22T03:31:56.000Z",
+    "image": null,
+    "aiSelected": true,
+    "origin": "rss:anthropic",
+    "aiNote": null,
+    "heat": 47,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 1
+  },
+  {
+    "id": "hf-2612.37025",
+    "title": "R^2: Geometric Regressors Are Effective Point Cloud Registration Learners",
+    "summary": "We propose R^2, a point cloud registration framework that recasts registration as one-shot shared geometry regression. Instead of learning explicit correspondences or descriptors, R^2 predicts a share…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.37025",
+    "category": "paper",
+    "publishedAt": "2026-12-21T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 1,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 22,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.35130",
+    "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
+    "summary": "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA.\n  We introduce Met…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.35130",
+    "category": "paper",
+    "publishedAt": "2026-12-21T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 2,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 25,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.37946",
+    "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+    "summary": "In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.37946",
+    "category": "paper",
+    "publishedAt": "2026-12-21T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 5,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 29,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.37326",
+    "title": "SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring",
+    "summary": "A safety monitor may need to check the same conversation for several behaviours, including some that are hard to infer from the reply alone. SafeJev-9B compresses a frozen language model's activations…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.37326",
+    "category": "paper",
+    "publishedAt": "2026-12-21T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 7,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 31,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "gh-everworld-games-everworld-omni",
+    "title": "everworld-games/EverWorld-Omni",
+    "summary": "EverWorld-Omni 1.0 — one 33B model for four audio-video generation modes (T2VA · I2VA · FL2VA · REF2VA)",
+    "source": "GitHub",
+    "sourceUrl": "https://github.com/everworld-games/EverWorld-Omni",
+    "category": "ai-products",
+    "publishedAt": "2026-12-21T05:24:49Z",
+    "tags": [
+      "audio-video-generation",
+      "comfyui",
+      "diffusion-models",
+      "image-to-video",
+      "Python"
+    ],
+    "engagement": 24,
+    "aiSelected": true,
+    "origin": "github",
+    "aiNote": null,
+    "image": null,
+    "heat": 21,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.34295",
+    "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+    "summary": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interro…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.34295",
+    "category": "paper",
+    "publishedAt": "2026-12-20T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 2,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 24,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.34280",
+    "title": "Language Models as Observers of Their Own Bias",
+    "summary": "Self-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendencies. We test whether models have privileged access to their stereotype bias befor…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.34280",
+    "category": "paper",
+    "publishedAt": "2026-12-20T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 3,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 27,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.33738",
+    "title": "SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models",
+    "summary": "General multimodal competence can coexist with weak local perception, temporal reasoning, perturbed-text recognition, and domain-knowledge application. Improving these abilities separately does not en…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.33738",
+    "category": "paper",
+    "publishedAt": "2026-12-19T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 7,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 29,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.31909",
+    "title": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation",
+    "summary": "Dark matter direct-detection experiments reconstruct rare particle interactions from faint optical signals. In the PandaX-4T detector, the transverse position of an interaction is encoded in a seconda…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.31909",
+    "category": "paper",
+    "publishedAt": "2026-12-18T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 8,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 30,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.32047",
+    "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
+    "summary": "Human understanding ranges from reading subtle changes in expression and posture to interpreting behavior in complex social settings. Multimodal large language models can describe an event in consider…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.32047",
+    "category": "paper",
+    "publishedAt": "2026-12-18T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 10,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 34,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.32186",
+    "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+    "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid rec…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.32186",
+    "category": "paper",
+    "publishedAt": "2026-12-18T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 72,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 41,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "hf-2612.30876",
+    "title": "SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency",
+    "summary": "Previous spatial understanding approaches typically rely on vision-language models (VLMs) to generate spatial answers either directly from video or with the aid of geometric features and tools. Howeve…",
+    "source": "HuggingFace Papers",
+    "sourceUrl": "https://huggingface.co/papers/2612.30876",
+    "category": "paper",
+    "publishedAt": "2026-12-17T19:00:00.000Z",
+    "tags": [
+      "论文",
+      "arXiv"
+    ],
+    "engagement": 6,
+    "aiSelected": true,
+    "origin": "hf-papers",
+    "aiNote": null,
+    "image": null,
+    "heat": 26,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "gh-future-agi-trajectdb",
+    "title": "future-agi/trajectdb",
+    "summary": "Petabyte-scale Rust database for AI agent trajectories, voice/multimodal telemetry, 2000-attr wide traces, cognitive memory, MCP, and RLVR/evals.",
+    "source": "GitHub",
+    "sourceUrl": "https://github.com/future-agi/trajectdb",
+    "category": "ai-products",
+    "publishedAt": "2026-12-14T13:27:06Z",
+    "tags": [
+      "ai-agents",
+      "clickhouse",
+      "database",
+      "mcp",
+      "Rust"
+    ],
+    "engagement": 181,
+    "aiSelected": true,
+    "origin": "github",
+    "aiNote": null,
+    "image": null,
+    "heat": 20,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "gh-facebookresearch-grog3d",
+    "title": "facebookresearch/grog3d",
+    "summary": "Official pytorch implementation of \"Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views\"",
+    "source": "GitHub",
+    "sourceUrl": "https://github.com/facebookresearch/grog3d",
+    "category": "ai-products",
+    "publishedAt": "2026-12-07T13:29:14Z",
+    "tags": [
+      "3d-computer-vision",
+      "3d-generation",
+      "3d-reconstruction",
+      "generative-ai",
+      "Python"
+    ],
+    "engagement": 129,
+    "aiSelected": true,
+    "origin": "github",
+    "aiNote": null,
+    "image": null,
+    "heat": 17,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "gh-rhinoc-xpixel-flux2",
+    "title": "rhinoc/xpixel-flux2",
+    "summary": "True 1x native pixel-art and transparent RGBA sprite generation on FLUX.2-klein-4B (CUDA & Apple Silicon MLX)",
+    "source": "GitHub",
+    "sourceUrl": "https://github.com/rhinoc/xpixel-flux2",
+    "category": "ai-products",
+    "publishedAt": "2026-12-07T10:50:05Z",
+    "tags": [
+      "ai-pixel-art",
+      "apple-silicon",
+      "diffusers",
+      "flux",
+      "Python"
+    ],
+    "engagement": 124,
+    "aiSelected": true,
+    "origin": "github",
+    "aiNote": null,
+    "image": null,
+    "heat": 17,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
+    "fetchedAt": null,
+    "tier": 2
+  },
+  {
+    "id": "gh-quantgeekdev-awesome-ai-archviz",
+    "title": "QuantGeekDev/awesome-ai-archviz",
+    "summary": "A curated list of open-source and source-available AI tools for architectural visualization: photo → plan → 3D → render → walkthrough.",
+    "source": "GitHub",
+    "sourceUrl": "https://github.com/QuantGeekDev/awesome-ai-archviz",
+    "category": "ai-products",
+    "publishedAt": "2026-12-01T13:21:10Z",
+    "tags": [
+      "aec",
+      "architecture",
+      "archviz",
+      "awesome"
+    ],
+    "engagement": 142,
+    "aiSelected": true,
+    "origin": "github",
+    "aiNote": null,
+    "image": null,
+    "heat": 17,
+    "firstSeen": "2026-12-26T02:21:28.562Z",
     "fetchedAt": null,
     "tier": 2
   }
