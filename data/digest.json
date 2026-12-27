@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T02:21:35.607Z",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T01:32:48.068Z",
   "picks": [
     {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "sourceUrl": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "sourceUrl": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "source": "Hacker News",
-      "reason": "英伟达宣称转型前沿模型公司，行业格局重大信号"
-    },
-    {
-      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
-      "sourceUrl": "http://arxiv.org/abs/2612.41435v1",
-      "source": "arXiv",
-      "reason": "多智能体持续科研系统，从构思到闭环，值得关注"
-    },
-    {
-      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
-      "sourceUrl": "http://arxiv.org/abs/2612.41455v1",
-      "source": "arXiv",
-      "reason": "免训练场景编辑世界模型，交互式环境生成新进展"
+      "reason": "开源小模型约11个月追平前沿，揭示AI扩散速度"
     },
     {
       "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
       "sourceUrl": "http://arxiv.org/abs/2612.41397v1",
       "source": "arXiv",
-      "reason": "揭示可插拔Agent框架跨载体组合攻击面，安全警示"
+      "reason": "揭示可插拔Agent框架新型跨载体组合攻击面"
+    },
+    {
+      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "sourceUrl": "http://arxiv.org/abs/2612.41435v1",
+      "source": "arXiv",
+      "reason": "多智能体系统实现从构想到结题的长程科研"
     },
     {
       "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
       "sourceUrl": "http://arxiv.org/abs/2612.41429v1",
       "source": "arXiv",
-      "reason": "审计LLM裁判偏见，直击决策模型可信度核心"
+      "reason": "审计LLM裁判偏见，关乎决策模型可靠性"
+    },
+    {
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "sourceUrl": "http://arxiv.org/abs/2612.41437v1",
+      "source": "arXiv",
+      "reason": "异构模拟器强化学习扩展机器人使用智能体"
     }
   ],
-  "trendSummary": "本周AI圈聚焦世界模型与多智能体，强化学习向机器人和金融扩展，同时关注评测偏见与理论优化。"
+  "trendSummary": "本周开源小模型快速追平前沿，世界模型与多智能体研究升温，RL 跨仿真器扩展成新焦点，评测偏见与优化理论亦受关注。"
 }
