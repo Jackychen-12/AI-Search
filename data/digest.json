@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-27T01:32:48.068Z",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T02:11:00.368Z",
   "picks": [
+    {
+      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+      "sourceUrl": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+      "source": "The Decoder",
+      "reason": "OpenAI称AI攻克千禧难题加强版，学术冲击最大"
+    },
     {
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "sourceUrl": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "source": "Hacker News",
-      "reason": "开源小模型约11个月追平前沿，揭示AI扩散速度"
+      "reason": "前沿模型约11个月即下沉到笔记本级开源，趋势关键"
     },
     {
-      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
-      "sourceUrl": "http://arxiv.org/abs/2612.41397v1",
-      "source": "arXiv",
-      "reason": "揭示可插拔Agent框架新型跨载体组合攻击面"
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "sourceUrl": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source": "Hacker News",
+      "reason": "英伟达芯片占全球EUV产能6-9%，供应链信号强"
     },
     {
-      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
-      "sourceUrl": "http://arxiv.org/abs/2612.41435v1",
-      "source": "arXiv",
-      "reason": "多智能体系统实现从构想到结题的长程科研"
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "sourceUrl": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch",
+      "reason": "特朗普警告芯片出口法案或致台海冲突，地缘影响大"
     },
     {
-      "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
-      "sourceUrl": "http://arxiv.org/abs/2612.41429v1",
-      "source": "arXiv",
-      "reason": "审计LLM裁判偏见，关乎决策模型可靠性"
-    },
-    {
-      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
-      "sourceUrl": "http://arxiv.org/abs/2612.41437v1",
-      "source": "arXiv",
-      "reason": "异构模拟器强化学习扩展机器人使用智能体"
+      "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+      "sourceUrl": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+      "source": "The Decoder",
+      "reason": "无需投毒即可植入后门，AI安全新威胁值得关注"
     }
   ],
-  "trendSummary": "本周开源小模型快速追平前沿，世界模型与多智能体研究升温，RL 跨仿真器扩展成新焦点，评测偏见与优化理论亦受关注。"
+  "trendSummary": "前沿模型约11个月后便以笔记本级开源形态落地，AI抢饭碗成日本年度热词，世界模型、机器人智能体与多智能体科研系统密集涌现，评测偏见与医疗异常推理也成新焦点。"
 }
