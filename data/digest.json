@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T02:11:00.368Z",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T04:14:06.340Z",
   "picks": [
     {
-      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
-      "sourceUrl": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
-      "source": "The Decoder",
-      "reason": "OpenAI称AI攻克千禧难题加强版，学术冲击最大"
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "sourceUrl": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "source": "Hacker News",
+      "reason": "Anthropic工程师承认在Claude Desktop植入木马，安全信任危机"
     },
     {
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "sourceUrl": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "sourceUrl": "https://twitter.com/centendwiz/status/2137249654743941211",
       "source": "Hacker News",
-      "reason": "前沿模型约11个月即下沉到笔记本级开源，趋势关键"
+      "reason": "指控Anthropic窃取研究者成果并封号，涉及AI伦理争议"
     },
     {
       "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
       "sourceUrl": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "source": "Hacker News",
-      "reason": "英伟达芯片占全球EUV产能6-9%，供应链信号强"
+      "reason": "英伟达AI芯片占全球EUV产能6-9%，揭示算力供应链瓶颈"
     },
     {
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "sourceUrl": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "sourceUrl": "https://www.nippon.com/en/articles/-/58275",
+      "source": "Hacker News",
+      "reason": "日本年度词“gyurareru”指因AI失业，反映社会焦虑"
+    },
+    {
+      "title": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
+      "sourceUrl": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
       "source": "TechCrunch",
-      "reason": "特朗普警告芯片出口法案或致台海冲突，地缘影响大"
-    },
-    {
-      "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
-      "sourceUrl": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
-      "source": "The Decoder",
-      "reason": "无需投毒即可植入后门，AI安全新威胁值得关注"
+      "reason": "AI让初级程序员承压，2027年或带来更多安全漏洞"
     }
   ],
-  "trendSummary": "前沿模型约11个月后便以笔记本级开源形态落地，AI抢饭碗成日本年度热词，世界模型、机器人智能体与多智能体科研系统密集涌现，评测偏见与医疗异常推理也成新焦点。"
+  "trendSummary": "本周AI圈围绕Anthropic争议不断，用户信任危机与安全质疑升温，同时机器人规划等前沿研究持续推进。"
 }
