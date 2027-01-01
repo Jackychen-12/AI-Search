@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-31",
-  "generatedAt": "2026-12-31T02:46:22.104Z",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T02:46:03.548Z",
   "picks": [
     {
-      "title": "Trojan Workers in Decentralized LLM Inference",
-      "sourceUrl": "http://arxiv.org/abs/2612.47153v1",
-      "source": "arXiv",
-      "reason": "去中心化推理中的木马攻击，安全风险值得警惕"
+      "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+      "sourceUrl": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "source": "MIT News",
+      "reason": "AI模拟微观缺陷，或助力聚变磁体突破"
     },
     {
-      "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
-      "sourceUrl": "http://arxiv.org/abs/2612.47105v1",
+      "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+      "sourceUrl": "http://arxiv.org/abs/2612.49157v1",
       "source": "arXiv",
-      "reason": "计算机使用代理无损加速，工程实用性强"
+      "reason": "人形机器人全身智能新框架，值得关注"
     },
     {
-      "title": "Toner: Improving Muon and AdamW with Input Geometry",
-      "sourceUrl": "http://arxiv.org/abs/2612.47176v1",
+      "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+      "sourceUrl": "http://arxiv.org/abs/2612.49156v1",
       "source": "arXiv",
-      "reason": "改进Muon与AdamW优化器，训练效率新思路"
+      "reason": "跨个体跨物种通用运动解码，脑机接口进展"
     },
     {
-      "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
-      "sourceUrl": "http://arxiv.org/abs/2612.47170v1",
-      "source": "arXiv",
-      "reason": "机器人策略自动评估器的验证难题，评测关键"
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "sourceUrl": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source": "Hacker News",
+      "reason": "ChatGPT桌面端上传本地代码的隐私争议"
     },
     {
-      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-      "sourceUrl": "http://arxiv.org/abs/2612.47164v1",
+      "title": "Loocas: a skillful small looped neural network for global weather forecasting",
+      "sourceUrl": "http://arxiv.org/abs/2612.49145v1",
       "source": "arXiv",
-      "reason": "原生机器人控制结合记忆与推理，具身智能进展"
+      "reason": "轻量循环网络天气预报，小模型高效范式"
     }
   ],
-  "trendSummary": "本周AI圈聚焦模型优化与安全，从Muon、AdamW改进到机器人控制与去中心化推理中的木马风险，研究更贴近实际部署。"
+  "trendSummary": "本周AI圈聚焦大模型产品迭代与安全治理，同时向具身智能、气象预测和核聚变等科学应用延伸。"
 }
