@@ -1,37 +1,37 @@
 {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T02:46:03.548Z",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T02:42:53.385Z",
   "picks": [
     {
-      "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
-      "sourceUrl": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
-      "source": "MIT News",
-      "reason": "AI模拟微观缺陷，或助力聚变磁体突破"
-    },
-    {
-      "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
-      "sourceUrl": "http://arxiv.org/abs/2612.49157v1",
+      "title": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
+      "sourceUrl": "http://arxiv.org/abs/2612.51073v1",
       "source": "arXiv",
-      "reason": "人形机器人全身智能新框架，值得关注"
+      "reason": "持久个人智能体真实环境基准，直击Agent落地痛点"
     },
     {
-      "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
-      "sourceUrl": "http://arxiv.org/abs/2612.49156v1",
+      "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+      "sourceUrl": "http://arxiv.org/abs/2612.51130v1",
       "source": "arXiv",
-      "reason": "跨个体跨物种通用运动解码，脑机接口进展"
+      "reason": "长上下文推理与持续学习混合架构，前沿方向"
     },
     {
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "sourceUrl": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "source": "Hacker News",
-      "reason": "ChatGPT桌面端上传本地代码的隐私争议"
-    },
-    {
-      "title": "Loocas: a skillful small looped neural network for global weather forecasting",
-      "sourceUrl": "http://arxiv.org/abs/2612.49145v1",
+      "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+      "sourceUrl": "http://arxiv.org/abs/2612.51103v1",
       "source": "arXiv",
-      "reason": "轻量循环网络天气预报，小模型高效范式"
+      "reason": "重新审视持续学习真正需求，观点具启发性"
+    },
+    {
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "sourceUrl": "http://arxiv.org/abs/2612.51184v1",
+      "source": "arXiv",
+      "reason": "揭示智能体间隐性上下文影响，多智能体安全相关"
+    },
+    {
+      "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+      "sourceUrl": "http://arxiv.org/abs/2612.51084v1",
+      "source": "arXiv",
+      "reason": "高效LLM推理原理与技巧综述，工程实用性强"
     }
   ],
-  "trendSummary": "本周AI圈聚焦大模型产品迭代与安全治理，同时向具身智能、气象预测和核聚变等科学应用延伸。"
+  "trendSummary": "本周AI圈聚焦长上下文推理、持续学习与世界模型，多模态状态追踪和强化学习信用分配成研究热点。"
 }
